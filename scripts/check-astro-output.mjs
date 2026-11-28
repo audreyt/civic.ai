@@ -143,6 +143,8 @@ const skill = built(".well-known/openclaw/SKILL.md");
 // oxlint-disable-next-line no-control-regex -- intentional full-ASCII range check (control chars are valid ASCII)
 if (!/^[\x00-\x7F]*$/.test(skill))
     throw new Error("OpenClaw skill is not ASCII-only");
+expect("kami/press-prompt.md", "# Kami press instructions, version 1");
+expect("tw/kami/press-prompt.md", "# Kami 報刊編採指示，第 1 版");
 if (!built("CNAME").includes("civic.ai"))
     throw new Error("CNAME missing civic.ai");
 if (!existsSync(join(BUILD_DIR, ".nojekyll")))

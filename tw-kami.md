@@ -55,7 +55,7 @@ Kami 是你已經能使用的 AI 模型，再加上本站的三樣東西：模�
 
 每一條路線都從四個問題開始。接著，選最接近你工作的那一條：
 
-- **分叉這套架構。** 給想動手打造的人：從[選擇用什麼來跑它](#choose-what-to-run-it-on)開始的步驟、Kami 自己要讀的[通用指示](/tw/kami/prompt-v1.md)，以及 [JDD Kami 程式庫](https://github.com/jdd-kami/jdd-kami)。
+- **分叉這套架構。** 給想動手打造的人：從[選擇用什麼來跑它](#choose-what-to-run-it-on)開始的步驟、Kami 自己要讀的[通用指示](/tw/kami/prompt-v1.md)、[JDD Kami 程式庫](https://github.com/jdd-kami/jdd-kami)，以及 [Kami Press](https://github.com/audreyt/kami-press)（零個資報刊工具組，含[聊天助理編採指示](/tw/kami/press-prompt.md)、`SKILL.md`、榆樹街示範與 Bend 核心）。
 - **為我們的場域委建一個 Kami。** 給經營教會、照護機構、安寧病房或學校的人：〈<a href="#讓它屬於大家">讓它屬於大家</a>〉，再讀〈<a href="#何時暫停或退役">何時暫停或退役</a>〉。
 - **設計審議用的 Kami。** 給公民大會的籌辦者、鄉鎮議會的引導者與工會：〈<a href="#讓它屬於大家">讓它屬於大家</a>〉，特別是<a href="#off-switch-and-ledger">否決帳本</a>，再讀〈<a href="#一個網頁教不會的事">一個網頁教不會的事</a>〉。
 - **先理解這個模式。** 給想先想清楚再動手的讀者：〈[地神之內](/tw/inside-the-kami/)〉，以及 Tenzin Yangtso 的姊妹篇〈[⿻輕柔之橋](/tw/gentle-bridge/)〉。
@@ -207,7 +207,7 @@ Ollama 免費，能在 macOS、Windows 和 Linux 上執行，OpenClaw 應用程�
 
 真正的章程，會加上三份筆記無法落實的規則。在長照機構，住民事先表達的選擇必須約束警示系統，但要讓健康警示靜音，還需要臨床人員簽核並訂下複審日期；說不的員工是在保護大家的安全，沒有人會因此丟掉班表或考績。在公民討論的場合，產出是官員必須回應的公開紀錄，並不保證公民的話會變成法律。
 
-在黑客社團，至少兩位具名守護者可以各自單獨關掉 Kami；如果守護者都失聯了，Kami 就依事先設定的計時器暫停或退役。在家庭小報，Kami 只寫聽到的話，引文逐字對照當期來源清單，每個人的同意只及於那一個主題，期號也只從上一份確實送達的期數往上加；存在磁碟上的檔案不算送達。
+在黑客社團，至少兩位具名守護者可以各自單獨關掉 Kami；如果守護者都失聯了，Kami 就依事先設定的計時器暫停或退役。在家庭通訊，Kami 只寫聽到的話，引文逐字對照當期來源清單，每個人的同意只及於那一個主題，期號也只從上一份確實送達的期數往上加；存在磁碟上的檔案不算送達。這套做法的完整參考實作見 [Kami Press](https://github.com/audreyt/kami-press)（也可以直接從[報刊編採指示](/tw/kami/press-prompt.md)在聊天助理開始）。
 
 <h3 id="what-no-kami-can-fix" data-toc-exclude>Kami 修不好的事</h3>
 

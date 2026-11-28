@@ -55,7 +55,7 @@ Installing one may take an afternoon. Earning the group's trust takes many peopl
 
 Every route starts with the four questions. Then take the one closest to your work:
 
-- **Fork the architecture.** For people who want to build: the steps below, from [choosing what to run it on](#choose-what-to-run-it-on); [the portable instructions](/kami/prompt-v1.md) the Kami itself reads; and the [JDD Kami repository](https://github.com/jdd-kami/jdd-kami).
+- **Fork the architecture.** For people who want to build: the steps below, from [choosing what to run it on](#choose-what-to-run-it-on); [the portable instructions](/kami/prompt-v1.md) the Kami itself reads; the [JDD Kami repository](https://github.com/jdd-kami/jdd-kami); and [Kami Press](https://github.com/audreyt/kami-press) (a zero-PII periodical press kit with [chat-assistant prompt](/kami/press-prompt.md), `SKILL.md`, worked Elm Street example and Bend kernel).
 - **Commission a Kami for our room.** For people who run a parish, care home, hospice or school: [Keep it together](#keep-it-together), then [When to pause or retire](#when-to-pause-or-retire).
 - **Design a deliberation Kami.** For organisers of citizens' assemblies, town-council facilitators and union halls: [Keep it together](#keep-it-together), especially [the override ledger](#off-switch-and-ledger), then [What a webpage cannot teach](#what-a-webpage-cannot-teach).
 - **Understand the pattern first.** For readers who want to think before doing: [Inside the Kami](/inside-the-kami/) and Tenzin Yangtso's companion essay ["A Gentle Bridge"](/gentle-bridge/).
@@ -207,7 +207,7 @@ Choose your setup by asking what a breach would cost. An **ephemeral room**, suc
 
 Real charters add rules the three notes cannot enforce. In a care home, a resident's earlier choices must bind the alerting system, but silencing a health alert also needs a clinician's sign-off and a review date; a staff member who says no is keeping people safe, and nobody loses shifts or reviews for it. In a citizens' meeting, the output is a public record officials must answer; it is no promise that citizens' words become law.
 
-In a hacker club, at least two named keepers can each shut the Kami down alone, and if the keepers go quiet, the Kami pauses or retires on a timer set in advance. In a family newsletter, the Kami writes only what was heard, checks each quote word for word against that issue's source list, treats each person's consent as covering that topic only, and numbers each issue from the last one actually delivered; a file saved on disk does not count.
+In a hacker club, at least two named keepers can each shut the Kami down alone, and if the keepers go quiet, the Kami pauses or retires on a timer set in advance. In a family newsletter, the Kami writes only what was heard, checks each quote word for word against that issue's source list, treats each person's consent as covering that topic only, and numbers each issue from the last one actually delivered; a file saved on disk does not count. Our worked reference for that pattern is [Kami Press](https://github.com/audreyt/kami-press) (or start in any chat assistant with its [short press prompt](/kami/press-prompt.md)).
 
 <h3 id="what-no-kami-can-fix" data-toc-exclude>What no Kami can fix</h3>
 

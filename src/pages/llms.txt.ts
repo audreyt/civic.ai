@@ -1,7 +1,7 @@
 import { getPageByUrl, getSitemapPages, hasPublicFile } from "../lib/pages";
 import { navItems, type NavSection } from "../lib/nav";
 import { comics, lang2, openclawBootstrap, site } from "../lib/site";
-import { kamiPromptUrl } from "../lib/kamiPrompt";
+import { kamiPressPromptUrl, kamiPromptUrl } from "../lib/kamiPrompt";
 
 // What each masthead destination is for, in the words a person would be told.
 const destinations: Record<NavSection, string> = {
@@ -51,6 +51,9 @@ export function GET() {
         `- OpenClaw skill: ${site.url}${openclawBootstrap.urls.rawSkill}`,
         `- Extended guide: ${site.url}${openclawBootstrap.urls.guide.en}`,
         `- 華文延伸指南：${site.url}${openclawBootstrap.urls.guide.tw}`,
+        `- Kami Press instructions (copy or download): ${site.url}${kamiPressPromptUrl.en}`,
+        `- 報刊編採指示：${site.url}${kamiPressPromptUrl.tw}`,
+        `- Kami Press kit (SKILL.md, worked Elm Street example, Bend kernel): https://github.com/audreyt/kami-press`,
         "",
         "Optional background for keepers:",
         ...openclawBootstrap.readingOrder.map(

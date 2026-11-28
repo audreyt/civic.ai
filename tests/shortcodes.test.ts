@@ -2,6 +2,7 @@ import { expect, test, vi } from "vite-plus/test";
 import { readFileSync } from "node:fs";
 import { parseFragment } from "parse5";
 import type { ComicsOverlayFrame } from "../src/lib/site";
+import { kamiPressPrompt, kamiPressPromptUrl } from "../src/lib/kamiPrompt";
 
 // `expandShortcodes` unconditionally invokes every `render*` helper in this
 // module on every call (each placeholder is substituted via
@@ -428,3 +429,16 @@ test("renderGlossaryList renders untiered mock entries in instruments tier", () 
         '<dt id=""><span class="glossary-term">詞彙</span><span class="glossary-term-pair" lang="en-GB">Term EN</span></dt><dd>定義</dd>'
     );
 });
+
+test.each([
+    ["en", "/kami/press-prompt.md"],
+    ["tw", "/tw/kami/press-prompt.md"],
+] as const)(
+    "exposes the %s Kami Press prompt matching _data/kami-press-prompt-v1",
+    (lang, url) => {
+        expect(kamiPressPromptUrl[lang]).toBe(url);
+        expect(kamiPressPrompt[lang]).toBe(
+            readFileSync(`_data/kami-press-prompt-v1.${lang}.md`, "utf8")
+        );
+    }
+);
