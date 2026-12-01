@@ -170,7 +170,7 @@ The sixth is **symbiosis**. When the community has more capacity than before, or
 
 ---
 
-I shall conclude with a few salient quotes from outside this room. When my colleague Caroline Green and Tenzin visited Dharamsala, they asked His Holiness the Dalai Lama: _"When AI scales in its capacity but not in its wisdom, what should we do?"_ The Dalai Lama said:
+I shall conclude with a few salient quotes from outside this room. When my colleague Caroline Emmer De Albuquerque Green and Tenzin visited Dharamsala, they asked His Holiness the Dalai Lama: _"When AI scales in its capacity but not in its wisdom, what should we do?"_ The Dalai Lama said:
 
 > AI is a tool for this world. No matter how advanced it becomes, it can never replace the human mind's capacity for instantaneous change.
 >

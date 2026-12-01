@@ -3,7 +3,7 @@ layout: conference
 lang: en-gb
 permalink: /conference/
 title: "Unpacking the 6-Pack of Care"
-meta_description: "The Civic AI Conference at Rhodes House, Oxford, 25 March 2026 — Audrey Tang, Caroline Green, Joan Tronto, Rosalind Picard, Iason Gabriel and more on care ethics and AI alignment."
+meta_description: "The Civic AI Conference at Rhodes House, Oxford, 25 March 2026 — Audrey Tang, Caroline Emmer De Albuquerque Green, Joan Tronto, Rosalind Picard, Iason Gabriel and more on care ethics and AI alignment."
 subtitle: "Civic AI Conference 2026"
 date_line: "25 March 2026 — Rhodes House, Oxford"
 og_description: "25 March 2026 — Rhodes House, Oxford"
@@ -14,7 +14,7 @@ hosts:
       url: "https://cyberambassador.tw/"
       role: "Cyber Ambassador"
       photo: { src: "/img/audrey.jpg", w: 512, h: 512 }
-    - name: "Caroline Green"
+    - name: "Caroline Emmer De Albuquerque Green"
       url: "https://www.oxford-aiethics.ox.ac.uk/caroline-emmer-de-albuquerque-green"
       role: "Oxford Institute for Ethics in AI"
       photo: { src: "/img/caroline.jpg", w: 512, h: 512 }
@@ -29,8 +29,14 @@ agenda_title: "Agenda"
 agenda:
     - time: "09:45"
       title: "Welcome & Framing the Day"
-      speaker: "Caroline Green — The rupture, healthy humanity & relational well-being"
-      photo: { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+      speaker: "Caroline Emmer De Albuquerque Green — The rupture, healthy humanity & relational well-being"
+      photo:
+          {
+              src: "/img/caroline.jpg",
+              alt: "Caroline Emmer De Albuquerque Green",
+              w: 512,
+              h: 512,
+          }
     - time: "10:05"
       title: "Keynote 1"
       speaker: "Joan Tronto — From care loop to solidarity — name the unhealth"
@@ -55,9 +61,14 @@ agenda:
       break: true
     - time: "11:25"
       title: "The 6-Pack Unpacked"
-      speaker: "Caroline Green chairs Peter Danenberg, Joan Tronto, Audrey Tang, Rosalind Picard"
+      speaker: "Caroline Emmer De Albuquerque Green chairs Peter Danenberg, Joan Tronto, Audrey Tang, Rosalind Picard"
       photos:
-          - { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+          - {
+                src: "/img/caroline.jpg",
+                alt: "Caroline Emmer De Albuquerque Green",
+                w: 512,
+                h: 512,
+            }
           - {
                 src: "/img/peter-danenberg.jpg",
                 alt: "Peter Danenberg",
@@ -101,7 +112,12 @@ agenda:
       title: "Welcome Back"
       speaker: "Reflections [Pass the Mic] & introduction to afternoon"
       photos:
-          - { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+          - {
+                src: "/img/caroline.jpg",
+                alt: "Caroline Emmer De Albuquerque Green",
+                w: 512,
+                h: 512,
+            }
           - { src: "/img/audrey.jpg", alt: "Audrey Tang", w: 512, h: 512 }
     - time: "14:10"
       title: "Video: AI With Us, Not Without Us"
@@ -165,9 +181,14 @@ agenda:
       break: true
     - time: "15:30"
       title: "Putting Civic AI into Practice"
-      speaker: "Caroline Green chairs Karina Palyutina, Zarinah Agnew, Audrey Tang"
+      speaker: "Caroline Emmer De Albuquerque Green chairs Karina Palyutina, Zarinah Agnew, Audrey Tang"
       photos:
-          - { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+          - {
+                src: "/img/caroline.jpg",
+                alt: "Caroline Emmer De Albuquerque Green",
+                w: 512,
+                h: 512,
+            }
           - {
                 src: "/img/karina-palyutina.jpg",
                 alt: "Karina Palyutina",

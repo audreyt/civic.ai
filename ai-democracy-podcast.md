@@ -7,14 +7,14 @@ alt_lang_url: "/tw/ai-democracy-podcast/"
 permalink: "/ai-democracy-podcast/"
 date: 2025-08-05
 description: "Originally recorded for Accelerating AI Ethics, University of Oxford Institute for Ethics in AI."
-meta_description: "Audrey Tang and Caroline Green on digital democracy, collective intelligence and plurality over singularity: the first Accelerating AI Ethics episode."
+meta_description: "Audrey Tang and Caroline Emmer De Albuquerque Green on digital democracy, collective intelligence and plurality over singularity: the first Accelerating AI Ethics episode."
 og_image: "/img/ai-democracy-podcast.jpg"
 nav_next:
     url: "/"
     text: "Home"
 ---
 
-<em>Audrey Tang joins Dr Caroline Green for the first episode of Accelerating AI Ethics — recorded on Audrey's first day as an Oxford Accelerator Fellow. Fifty-eight minutes on digital democracy, collective intelligence, plurality as an alternative to singularity, and why AI ethics must be by design, not afterthought.</em>
+<em>Audrey Tang joins Dr Caroline Emmer De Albuquerque Green for the first episode of Accelerating AI Ethics — recorded on Audrey's first day as an Oxford Accelerator Fellow. Fifty-eight minutes on digital democracy, collective intelligence, plurality as an alternative to singularity, and why AI ethics must be by design, not afterthought.</em>
 
 Originally recorded for [Accelerating AI Ethics](https://podcasts.ox.ac.uk/ai-and-democracy-ambassador-audrey-tang-plurality-practice-transparency-and-collective-intelligence), University of Oxford Institute for Ethics in AI.
 
@@ -32,7 +32,7 @@ This earlier conversation supplies the background politics behind the 6-Pack. It
 ## Watch
 
 <div class="video-embed">
-<iframe loading="lazy" src="https://iframe.cloudflarestream.com/977f34c1fd03b2285f368ac43554fad6" title="AI and Democracy — Audrey Tang and Caroline Green" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" src="https://iframe.cloudflarestream.com/977f34c1fd03b2285f368ac43554fad6" title="AI and Democracy — Audrey Tang and Caroline Emmer De Albuquerque Green" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 ## Full transcript

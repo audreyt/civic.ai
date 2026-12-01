@@ -6,7 +6,7 @@ lang: zh-tw
 alt_lang_url: "/reimagining-ai-alignment/"
 permalink: "/tw/reimagining-ai-alignment/"
 date: 2026-06-02
-description: "唐鳳與 Caroline Green 在爐邊對談中介紹「關懷六力」——把 AI 對齊從垂直控制，重新想像為水平的公民協作。"
+description: "唐鳳與 Caroline Emmer De Albuquerque Green 在爐邊對談中介紹「關懷六力」——把 AI 對齊從垂直控制，重新想像為水平的公民協作。"
 thumbnail: "https://customer-07bto6bf9uibrlc3.cloudflarestream.com/31300d382e14451bfa87219f650c7c40/thumbnails/thumbnail.jpg?time=1s"
 nav_next:
     url: "/tw/"

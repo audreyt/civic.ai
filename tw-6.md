@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "六：共生力——關懷的地神"
-meta_description: "仁工智慧的共生力：讓系統保持在地、範圍有限、隨時可退場，不固化為永久統治。唐鳳與 Caroline Green「關懷六力」的第六力。"
+meta_description: "仁工智慧的共生力：讓系統保持在地、範圍有限、隨時可退場，不固化為永久統治。唐鳳與 Caroline Emmer De Albuquerque Green「關懷六力」的第六力。"
 summary: "共生力是讓其他每一種關懷都不至於硬化成永久權力的規則。就像地神只守護一個地方，仁工智慧系統也該保持在地、範圍有限，並隨時準備退場，讓社群保有實際離開的能力。在地範圍是設計選擇，不代表社群掌握了控制權。"
 lang: zh-tw
 alt_lang_url: "/6"

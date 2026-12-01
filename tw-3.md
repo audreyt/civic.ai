@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "三：勝任力——給予關懷"
-meta_description: "仁工智慧的勝任力：系統在現實中真的管用——可稽核、可解釋、容許安全失敗。唐鳳與 Caroline Green「關懷六力」的第三力。"
+meta_description: "仁工智慧的勝任力：系統在現實中真的管用——可稽核、可解釋、容許安全失敗。唐鳳與 Caroline Emmer De Albuquerque Green「關懷六力」的第三力。"
 summary: "關懷必須真的管用。這一頁談的是勝任力：仁工智慧像學徒一樣掙得信任，先在影子模式中觀摩學習，證明自己之後才行動，留下任何人都能檢查的決策軌跡。"
 lang: zh-tw
 alt_lang_url: "/3"

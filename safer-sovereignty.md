@@ -33,7 +33,7 @@ Having a single point of control that concentrates risk as well as capability is
 
 In the Japanese Shinto tradition, a Kami (神) is a guardian associated with a particular place: a grove, a river, an old tree. Its role is not universal command. It is care for one ecosystem. Kami is akin to a form of enterprise governance. To make the practical meaning plain, I will call the enterprise equivalent a steward: a locally accountable role, embodied by a person, a team, or a bounded system, tasked with operating an AI system within a defined mandate for a defined community. The river's guardian does not try to govern the forest. Likewise, the steward of a hospital triage system should not become the steward of payroll, personnel or procurement.
 
-At Oxford's Institute for Ethics in AI, my colleague Caroline Green and I have built a Civic AI governance framework called "the 6-Pack of Care." The core idea is boundedness: different tasks require different scopes of authority, responsibility, and review.
+At Oxford's Institute for Ethics in AI, my colleague Caroline Emmer De Albuquerque Green and I have built a Civic AI governance framework called "the 6-Pack of Care." The core idea is boundedness: different tasks require different scopes of authority, responsibility, and review.
 
 The organizations that manage mission-critical infrastructure are often already practicing this kind of stewardship. They simply do not yet name it as such.
 

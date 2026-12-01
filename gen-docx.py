@@ -407,7 +407,7 @@ footer_p.space_before = Pt(8)
 footer_p.space_after = Pt(0)
 add_border_top(footer_p, color_hex="002147", size="4")
 run = footer_p.add_run(
-    "© 2025 AUDREY TANG & CAROLINE GREEN  ·  OXFORD INSTITUTE FOR ETHICS IN AI  ·  UNIVERSITY OF OXFORD"
+    "© 2025 AUDREY TANG & CAROLINE EMMER DE ALBUQUERQUE GREEN  ·  OXFORD INSTITUTE FOR ETHICS IN AI  ·  UNIVERSITY OF OXFORD"
 )
 set_font(run, name=SANS_FONT, size=Pt(6), color=OXFORD_BLUE)
 run.font.all_caps = True

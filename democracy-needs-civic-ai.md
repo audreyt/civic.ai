@@ -182,7 +182,7 @@ metaphor — watering the plants of relational health.
 
 What made the response work was not technology. It was the questions the
 technology forced us to ask. Those questions became our 6-Pack of Care — six
-design principles developed with [Caroline Green](https://www.oxford-aiethics.ox.ac.uk/caroline-emmer-de-albuquerque-green) here at Oxford, drawing on
+design principles developed with [Caroline Emmer De Albuquerque Green](https://www.oxford-aiethics.ox.ac.uk/caroline-emmer-de-albuquerque-green) here at Oxford, drawing on
 Joan's care ethics. You can find them at civic.ai. But here is the essence.
 
 Joan gave us five care phases: caring about, caring for, care giving, care

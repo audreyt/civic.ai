@@ -8,13 +8,13 @@ alt_lang_url: "/tw/podcast/"
 permalink: "/podcast/"
 date: 2025-09-05
 description: "Originally recorded for Accelerating AI Ethics, University of Oxford Institute for Ethics in AI."
-meta_description: "Audrey Tang and Caroline Green walk through all six packs of the 6-Pack of Care, from attentiveness to symbiosis, on Oxford's Accelerating AI Ethics podcast."
+meta_description: "Audrey Tang and Caroline Emmer De Albuquerque Green walk through all six packs of the 6-Pack of Care, from attentiveness to symbiosis, on Oxford's Accelerating AI Ethics podcast."
 nav_next:
     url: "/"
     text: "Home"
 ---
 
-<em>Audrey Tang and Caroline Green introduce the 6-Pack of Care — live, in the week the site launched. Fifty-eight minutes covering all six packs, from attentiveness to symbiosis, with grounding in social care practice, co-production, the Kami metaphor, and what to do after listening.</em>
+<em>Audrey Tang and Caroline Emmer De Albuquerque Green introduce the 6-Pack of Care — live, in the week the site launched. Fifty-eight minutes covering all six packs, from attentiveness to symbiosis, with grounding in social care practice, co-production, the Kami metaphor, and what to do after listening.</em>
 
 Originally recorded for [Accelerating AI Ethics](https://podcasts.ox.ac.uk/6-pack-care-ambassador-audrey-tang-and-dr-caroline-green-civic-care-approach), University of Oxford Institute for Ethics in AI.
 

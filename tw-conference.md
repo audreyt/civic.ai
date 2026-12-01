@@ -3,7 +3,7 @@ layout: conference
 lang: zh-tw
 permalink: /tw/conference/
 title: "打開關懷六力"
-meta_description: "2026 年 3 月 25 日於牛津 Rhodes House 舉行的仁工智慧研討會——唐鳳、Caroline Green、Joan Tronto、Rosalind Picard、Iason Gabriel 等，談關懷倫理與 AI 對齊。"
+meta_description: "2026 年 3 月 25 日於牛津 Rhodes House 舉行的仁工智慧研討會——唐鳳、Caroline Emmer De Albuquerque Green、Joan Tronto、Rosalind Picard、Iason Gabriel 等，談關懷倫理與 AI 對齊。"
 subtitle: "仁工智慧研討會 2026"
 date_line: "2026 年 3 月 25 日——Rhodes House, Oxford"
 og_description: "2026 年 3 月 25 日——Rhodes House, Oxford"
@@ -14,7 +14,7 @@ hosts:
       url: "https://audreyt.org/"
       role: "數位治理大使"
       photo: { src: "/img/audrey.jpg", w: 512, h: 512 }
-    - name: "Caroline Green"
+    - name: "Caroline Emmer De Albuquerque Green"
       url: "https://www.oxford-aiethics.ox.ac.uk/caroline-emmer-de-albuquerque-green"
       role: "牛津大學 AI 倫理研究所"
       photo: { src: "/img/caroline.jpg", w: 512, h: 512 }
@@ -29,8 +29,14 @@ agenda_title: "議程"
 agenda:
     - time: "09:45"
       title: "歡迎致詞與為今日議程定調"
-      speaker: "Caroline Green——斷裂、健全人性與關係性福祉"
-      photo: { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+      speaker: "Caroline Emmer De Albuquerque Green——斷裂、健全人性與關係性福祉"
+      photo:
+          {
+              src: "/img/caroline.jpg",
+              alt: "Caroline Emmer De Albuquerque Green",
+              w: 512,
+              h: 512,
+          }
     - time: "10:05"
       title: "主題演講 1"
       speaker: "Joan Tronto——從關懷循環到團結——為不健全命名"
@@ -55,9 +61,14 @@ agenda:
       break: true
     - time: "11:25"
       title: "圓桌：解讀六力"
-      speaker: "Caroline Green 主持，Peter Danenberg、Joan Tronto、唐鳳、Rosalind Picard"
+      speaker: "Caroline Emmer De Albuquerque Green 主持，Peter Danenberg、Joan Tronto、唐鳳、Rosalind Picard"
       photos:
-          - { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+          - {
+                src: "/img/caroline.jpg",
+                alt: "Caroline Emmer De Albuquerque Green",
+                w: 512,
+                h: 512,
+            }
           - {
                 src: "/img/peter-danenberg.jpg",
                 alt: "Peter Danenberg",
@@ -101,7 +112,12 @@ agenda:
       title: "午後開場"
       speaker: "回饋（傳遞麥克風）與下午介紹"
       photos:
-          - { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+          - {
+                src: "/img/caroline.jpg",
+                alt: "Caroline Emmer De Albuquerque Green",
+                w: 512,
+                h: 512,
+            }
           - { src: "/img/audrey.jpg", alt: "唐鳳", w: 512, h: 512 }
     - time: "14:10"
       title: "影片：AI 與我們同在，而非撇開我們"
@@ -165,9 +181,14 @@ agenda:
       break: true
     - time: "15:30"
       title: "仁工智慧的實踐"
-      speaker: "Caroline Green 主持，Karina Palyutina、Zarinah Agnew、唐鳳"
+      speaker: "Caroline Emmer De Albuquerque Green 主持，Karina Palyutina、Zarinah Agnew、唐鳳"
       photos:
-          - { src: "/img/caroline.jpg", alt: "Caroline Green", w: 512, h: 512 }
+          - {
+                src: "/img/caroline.jpg",
+                alt: "Caroline Emmer De Albuquerque Green",
+                w: 512,
+                h: 512,
+            }
           - {
                 src: "/img/karina-palyutina.jpg",
                 alt: "Karina Palyutina",

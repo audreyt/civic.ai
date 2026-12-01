@@ -36,7 +36,7 @@ export function GET() {
         "",
         "The 6-Pack of Care: six principles for AI that a community runs, plus instructions an AI agent can follow. The instructions guide the AI; the group holds it to them by checking its work, correcting it and keeping the off switch.",
         "",
-        `By Audrey Tang and Caroline Green, at the Oxford Institute for Ethics in AI. Everything on the site is CC0 (public domain). To quote it, link a numbered paragraph (for example ${site.url}/1/#p1) on a pack page, Measures or the FAQ; the numbers survive edits.`,
+        `By Audrey Tang and Caroline Emmer De Albuquerque Green, at the Oxford Institute for Ethics in AI. Everything on the site is CC0 (public domain). To quote it, link a numbered paragraph (for example ${site.url}/1/#p1) on a pack page, Measures or the FAQ; the numbers survive edits.`,
         "",
         "If a person asked you what this is or where to start, these are the site's own menu, in reading order:",
         ...navItems("en-gb", "").map(

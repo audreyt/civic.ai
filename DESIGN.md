@@ -207,7 +207,7 @@ One place gets all the boldness. Each site page closes with a folded public reco
  (site-mark)  The Trace   Amended 2026-09-30                  closed
 ─────────────────────────────────────────────────────────────────────
  opened:
- STEWARDS   Audrey Tang · Caroline Green
+ STEWARDS   Audrey Tang · Caroline Emmer De Albuquerque Green
  AMENDED    30 Sep 2026 · 214 recorded amendments since Mar 2026
             → Full amendment ledger  /ledger/
  SOURCE     1.md · CC0 public domain · edit on GitHub

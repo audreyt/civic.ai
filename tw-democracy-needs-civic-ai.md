@@ -108,7 +108,7 @@ nav_next:
 
 <noscript><img src="/img/democracy-needs-civic-ai-6pack.jpg" alt="關懷六力 2×3 圖示：Actually Listen to People（覺察力）、Actually Keep Promises（負責力）、We Check the Process（勝任力）、We Check the Results（回應力）、As Win-Win as Possible（團結力）、As Local as Possible（共生力）" class="overview-image" width="2992" height="1934" loading="lazy" decoding="async"></noscript>
 
-真正讓這個回應奏效的，不是技術，而是技術逼著我們提出的那些問題。這些問題，後來成了我們的 **關懷六力**：六項設計原則，由我和 [Caroline Green](https://www.oxford-aiethics.ox.ac.uk/caroline-emmer-de-albuquerque-green) 在牛津共同發展，根據 Joan 的關懷倫理而來。你可以在 civic.ai 看到完整內容。但先講精要。
+真正讓這個回應奏效的，不是技術，而是技術逼著我們提出的那些問題。這些問題，後來成了我們的 **關懷六力**：六項設計原則，由我和 [Caroline Emmer De Albuquerque Green](https://www.oxford-aiethics.ox.ac.uk/caroline-emmer-de-albuquerque-green) 在牛津共同發展，根據 Joan 的關懷倫理而來。你可以在 civic.ai 看到完整內容。但先講精要。
 
 Joan 給了我們五個關懷階段：caring about、caring for、care giving、care receiving，以及 caring with。她也提醒我們，關懷是可能被扭曲的。新自由主義把它縮減成個人責任，而殖民主義則常以關懷的話語來運作。所以，我們的任務，是把關懷可能失敗之處算進來，而不只是歌頌它的美德。
 

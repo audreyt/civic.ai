@@ -2,7 +2,7 @@
 layout: default
 title: "仁工智慧 · 關懷六力"
 description: "讓社群自己運作 AI 的六項原則，加上一份可以交給 AI 智慧體遵循的指示。"
-meta_description: "讓社群自己運作 AI 的六項原則，加上一份 AI 智慧體可以遵循的指示。指示引導 AI，你的群體則確保它照著做：檢查它的成果、修正它，並保有關閉它的權力。唐鳳與 Caroline Green 在牛津大學 AI 倫理研究所提出的「關懷六力」研究計畫。"
+meta_description: "讓社群自己運作 AI 的六項原則，加上一份 AI 智慧體可以遵循的指示。指示引導 AI，你的群體則確保它照著做：檢查它的成果、修正它，並保有關閉它的權力。唐鳳與 Caroline Emmer De Albuquerque Green 在牛津大學 AI 倫理研究所提出的「關懷六力」研究計畫。"
 lang: zh-tw
 alt_lang_url: "/"
 permalink: "/tw/"
@@ -19,7 +19,7 @@ next_action:
 
 <p class="fold-lede">作主的始終是你的群體：你們檢查 AI 的成果、修正它，也能把它關掉。指示引導 AI，確保它照著做的是你們。</p>
 
-<p class="fold-lede">我們把這個目標叫做仁工智慧：受 AI 影響的人，能夠檢查、修正並關閉它。關懷六力是唐鳳與 Caroline Green 在牛津大學 AI 倫理研究所的研究計畫。</p>
+<p class="fold-lede">我們把這個目標叫做仁工智慧：受 AI 影響的人，能夠檢查、修正並關閉它。關懷六力是唐鳳與 Caroline Emmer De Albuquerque Green 在牛津大學 AI 倫理研究所的研究計畫。</p>
 
 <div class="overview-section">
 <div class="overview-frame" style="aspect-ratio: 1280 / 1781;">
@@ -77,7 +77,7 @@ next_action:
 - **關係與共生。** 〈[⿻輕柔之橋](/tw/gentle-bridge/)〉從關懷六力出發，探問 AI 如何支持人與人之間的關係；〈[⿻存在](/tw/plurality-being/)〉把問題拉得更遠：如果科技不再榨取人的注意力，而是用來耕耘關係，我們的生活會有什麼不同？
 - **照護。** [《長期照護 AI 中的覺察力》](/tw/care-ai/)記錄長期照護現場的人，如何寫下他們自己對負責任 AI 的定義；〈[社群談 AI 的聲音](/tw/conference/report/)〉記錄研討會參與者對 AI 與關懷的看法。
 - **民主。** [《數位公民》](/tw/ciudadania-digital/)和 [Podcast：AI 與民主](/tw/ai-democracy-podcast/)把這套框架連到日常的公共問題解決。
-- **用聽的或看的。** 散步時帶上 [Podcast：關懷六力](/tw/podcast/)或[《AI 能有「慈悲心」嗎？》](/tw/compassion-and-ai/)，或看唐鳳與 Caroline Green 三十分鐘的爐邊對談[《重新想像 AI 對齊》](/tw/reimagining-ai-alignment/)。
+- **用聽的或看的。** 散步時帶上 [Podcast：關懷六力](/tw/podcast/)或[《AI 能有「慈悲心」嗎？》](/tw/compassion-and-ai/)，或看唐鳳與 Caroline Emmer De Albuquerque Green 三十分鐘的爐邊對談[《重新想像 AI 對齊》](/tw/reimagining-ai-alignment/)。
 - **大規模傾聽。** [罕見共識](https://github.com/audreyt/uncommon-ground)把一整池觀眾提問，變成給每一位提問者的書面回覆。[audreyt.org/dd](https://audreyt.org/dd) 是一次實際的運作：18 個場次、266 個提問，全部以書面回覆。
 
 <p id="學術發表">其餘的演講、文章與論文，都列在<a href="/tw/library/">全站目錄</a>。</p>

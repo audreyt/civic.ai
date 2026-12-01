@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "五：團結力——共同關懷"
-meta_description: "仁工智慧的團結力：獎勵協作、退出與公共問責，而非平台鎖定。唐鳳與 Caroline Green「關懷六力」的第五力。"
+meta_description: "仁工智慧的團結力：獎勵協作、退出與公共問責，而非平台鎖定。唐鳳與 Caroline Emmer De Albuquerque Green「關懷六力」的第五力。"
 summary: "多數僵局只是表面上的零和。團結力就是找出雙贏，再打造一個讓合作最省力的生態系統（開放協定、退出權、聯邦），使沒有人能拿到免於關懷的擋箭牌。"
 lang: zh-tw
 alt_lang_url: "/5"

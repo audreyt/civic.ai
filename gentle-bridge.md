@@ -19,7 +19,7 @@ When relationship is commodified and consciousness forgotten, what we need is no
 
 In truth, we need not accept the errors of the system. Yet we can carry this uncomfortable lucidity and, within a flawed world, seek to change it.
 
-On the journey through Dharamsala, Caroline Green said something that became both the coda of that trip and the starting point of this essay: there are no marginal communities — only communities treated as equal, creating greater fairness between them. This is a clear and definitive statement, pointing towards care. What exists between us and all things is relationship — this is a collaborative journey of developing relationship.
+On the journey through Dharamsala, Caroline Emmer De Albuquerque Green said something that became both the coda of that trip and the starting point of this essay: there are no marginal communities — only communities treated as equal, creating greater fairness between them. This is a clear and definitive statement, pointing towards care. What exists between us and all things is relationship — this is a collaborative journey of developing relationship.
 
 ## Two Forces: Consciousness and Matter
 

@@ -36,7 +36,7 @@ next_action:
 - [以資料為土壤，守護主權](/tw/safer-sovereignty/)——唐鳳談決策主權、有界的在地守護者與聯邦式安全：把關懷六力用在企業 AI 上。_（The Kyndryl Institute，2026 年 4 月 28 日）_
 - [⿻輕柔之橋](/tw/gentle-bridge/)——Tenzin Yangtso 與 jdd-kami 用關懷六力，詮釋人與 AI 之間的協作關係。_（2026 年 3 月 21 日）_
 - [⿻存在](/tw/plurality-being/)——Tenzin Yangtso 思考生存邏輯、生命意義，以及從開採走向耕耘的轉向。_（2026 年 3 月 18 日）_
-- [長期照護 AI 中的覺察力](/tw/care-ai/)——Caroline Green 談聊天機器人參與照護時，誰來決定什麼是「好的照護」；長期照護現場的人，寫下他們自己對負責任 AI 的定義。_（2026 年 3 月 13 日）_
+- [長期照護 AI 中的覺察力](/tw/care-ai/)——Caroline Emmer De Albuquerque Green 談聊天機器人參與照護時，誰來決定什麼是「好的照護」；長期照護現場的人，寫下他們自己對負責任 AI 的定義。_（2026 年 3 月 13 日）_
 - [AI 對齊不能由上而下](/tw/ai-alignment-cannot-be-top-down/)——唐鳳記錄臺灣如何回應一波 AI 詐騙廣告，附唐鳳 AI 聲音朗讀。_（AI Frontiers，2025 年 11 月 3 日）_
 - [美德 AI，共創無限未來](/tw/virtuous-ai/)——唐鳳談以公民美德培育 AI，以及為何對齊必須是社群驅動的鮮活過程。_（武藏野大學百年校慶）_
 
@@ -55,12 +55,12 @@ next_action:
 
 <h2 id="conversations">對談</h2>
 
-- [重新想像 AI 對齊](/tw/reimagining-ai-alignment/)——唐鳳與 Caroline Green 在爐邊對談中介紹關懷六力：從垂直控制，到水平的公民協作。有影片。_（2026 年 6 月 2 日）_
-- [Podcast：AI 能有「慈悲心」嗎？](/tw/compassion-and-ai/)——Caroline Green 與藏傳佛教僧侶暨學者格西洛朵桑波，在達蘭薩拉對談。_（2026 年 3 月 13 日）_
+- [重新想像 AI 對齊](/tw/reimagining-ai-alignment/)——唐鳳與 Caroline Emmer De Albuquerque Green 在爐邊對談中介紹關懷六力：從垂直控制，到水平的公民協作。有影片。_（2026 年 6 月 2 日）_
+- [Podcast：AI 能有「慈悲心」嗎？](/tw/compassion-and-ai/)——Caroline Emmer De Albuquerque Green 與藏傳佛教僧侶暨學者格西洛朵桑波，在達蘭薩拉對談。_（2026 年 3 月 13 日）_
 - [仁工智慧對話](/tw/civic-ai-dialogue/)——唐鳳與格西 Thabkhe Lodroe、格西洛朵桑波在達蘭薩拉，談後設認知、慈悲與共生。_（2026 年 3 月 13 日）_
 - [末日辯論](/tw/doom-debate/)——唐鳳與 Liron Shapira 談超級智慧風險，收錄於 Doom Debates。有影片。_（2026 年 1 月 20 日）_
-- [Podcast：關懷六力](/tw/podcast/)——唐鳳與 Caroline Green 在網站上線的那週，逐一介紹六力，附錄音。_（2025 年 9 月 5 日）_
-- [Podcast：AI 與民主](/tw/ai-democracy-podcast/)——唐鳳與 Caroline Green 合錄 Accelerating AI Ethics 首集。有影片。_（2025 年 8 月 5 日）_
+- [Podcast：關懷六力](/tw/podcast/)——唐鳳與 Caroline Emmer De Albuquerque Green 在網站上線的那週，逐一介紹六力，附錄音。_（2025 年 9 月 5 日）_
+- [Podcast：AI 與民主](/tw/ai-democracy-podcast/)——唐鳳與 Caroline Emmer De Albuquerque Green 合錄 Accelerating AI Ethics 首集。有影片。_（2025 年 8 月 5 日）_
 
 <h2 id="conference">研討會與資料室</h2>
 

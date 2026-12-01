@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "四：回應力——接收關懷"
-meta_description: "仁工智慧的回應力：可被糾正的系統，讓受影響的人能提出異議、促成修補。唐鳳與 Caroline Green「關懷六力」的第四力。"
+meta_description: "仁工智慧的回應力：可被糾正的系統，讓受影響的人能提出異議、促成修補。唐鳳與 Caroline Emmer De Albuquerque Green「關懷六力」的第四力。"
 summary: "當系統傷害了人，最接近損害的人應當能提出異議、在當下拉下煞車攔住錯誤的決定，並看著修復化為一項公開測試，守護下一個人不再受同樣的傷。"
 lang: zh-tw
 alt_lang_url: "/4"

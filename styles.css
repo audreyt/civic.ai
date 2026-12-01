@@ -1970,7 +1970,7 @@ footer a:hover {
 
     /* --- Footer imprint on last page --- */
     body.transcript-page main::after {
-        content: "© 2025 Audrey Tang & Caroline Green · Oxford Institute for Ethics in AI · University of Oxford";
+        content: "© 2025 Audrey Tang & Caroline Emmer De Albuquerque Green · Oxford Institute for Ethics in AI · University of Oxford";
         display: block;
         max-width: 34em;
         margin: 10mm auto 0;

@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "二：負責力——承擔關懷"
-meta_description: "仁工智慧的負責力：由誰負責、握有什麼權限、失職時又會如何。唐鳳與 Caroline Green「關懷六力」的第二力。"
+meta_description: "仁工智慧的負責力：由誰負責、握有什麼權限、失職時又會如何。唐鳳與 Caroline Emmer De Albuquerque Green「關懷六力」的第二力。"
 summary: "傾聽若無人為後續行動負責，便所剩無幾。這一力把認可化為公開的承諾，這些承諾仍須有權限、經費與煞車，才真正具約束力。承諾寫進參與契約，由具名負責人承擔，並在失職時可被質疑。"
 lang: zh-tw
 alt_lang_url: "/2"

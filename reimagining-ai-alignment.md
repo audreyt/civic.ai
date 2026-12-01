@@ -6,7 +6,7 @@ lang: en-gb
 alt_lang_url: "/tw/reimagining-ai-alignment/"
 permalink: "/reimagining-ai-alignment/"
 date: 2026-06-02
-description: "Audrey Tang and Caroline Green introduce the 6-Pack of Care — a fireside-chat reframing of AI alignment from vertical control to horizontal, civic cooperation."
+description: "Audrey Tang and Caroline Emmer De Albuquerque Green introduce the 6-Pack of Care — a fireside-chat reframing of AI alignment from vertical control to horizontal, civic cooperation."
 thumbnail: "https://customer-07bto6bf9uibrlc3.cloudflarestream.com/31300d382e14451bfa87219f650c7c40/thumbnails/thumbnail.jpg?time=1s"
 nav_next:
     url: "/"

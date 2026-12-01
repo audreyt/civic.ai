@@ -7,14 +7,14 @@ alt_lang_url: "/ai-democracy-podcast/"
 permalink: "/tw/ai-democracy-podcast/"
 date: 2025-08-05
 description: "原始錄音來自牛津大學 AI 倫理研究所的 Accelerating AI Ethics Podcast。"
-meta_description: "唐鳳與 Caroline Green 談數位民主、集體智慧，以及以多元取代奇點的願景：牛津 Accelerating AI Ethics 首集。"
+meta_description: "唐鳳與 Caroline Emmer De Albuquerque Green 談數位民主、集體智慧，以及以多元取代奇點的願景：牛津 Accelerating AI Ethics 首集。"
 og_image: "/img/ai-democracy-podcast.jpg"
 nav_next:
     url: "/tw/"
     text: "首頁"
 ---
 
-<em>唐鳳與 Caroline Green 博士合錄《AI 倫理加速》首集——錄製於唐鳳擔任牛津加速學人的第一天。五十八分鐘涵蓋數位民主、集體智慧、多元宇宙作為奇點的替代願景，以及為何 AI 倫理必須透過設計內建，而非事後補救。</em>
+<em>唐鳳與 Caroline Emmer De Albuquerque Green 博士合錄《AI 倫理加速》首集——錄製於唐鳳擔任牛津加速學人的第一天。五十八分鐘涵蓋數位民主、集體智慧、多元宇宙作為奇點的替代願景，以及為何 AI 倫理必須透過設計內建，而非事後補救。</em>
 
 原始錄音來自牛津大學 AI 倫理研究所的 [Accelerating AI Ethics](https://podcasts.ox.ac.uk/ai-and-democracy-ambassador-audrey-tang-plurality-practice-transparency-and-collective-intelligence) Podcast。
 
@@ -32,7 +32,7 @@ nav_next:
 ## 觀看
 
 <div class="video-embed">
-<iframe loading="lazy" src="https://iframe.cloudflarestream.com/977f34c1fd03b2285f368ac43554fad6" title="AI 與民主——唐鳳與 Caroline Green" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" src="https://iframe.cloudflarestream.com/977f34c1fd03b2285f368ac43554fad6" title="AI 與民主——唐鳳與 Caroline Emmer De Albuquerque Green" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 ## 完整逐字稿
