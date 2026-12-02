@@ -138,3 +138,42 @@ test("pages the ledger by month without listing month pages as amended", () => {
         Array(3).fill({ url: "/a/", title: "/a/" })
     );
 });
+
+test("includes pre-Astro commits attributed to the homepage", () => {
+    const a = "a".repeat(40);
+    const b = "b".repeat(40);
+    const legacy = `${a}\t2026-07-01T00:00:00Z\tInitial edition\n${b}\t2026-07-15T00:00:00Z\tDuplicate of existing\n`;
+    const read = (args: string[]) => {
+        if (args[0] === "rev-parse") return "false\n";
+        if (
+            args[0] === "log" &&
+            args.some((arg) => arg.startsWith("--before="))
+        )
+            return legacy;
+        if (args[0] === "log" && args.at(-1) === "index.html") return undefined;
+        return `${b}\t2026-09-02T00:00:00Z\tLater\n`;
+    };
+    const loader = createRecordLoader(".", read);
+    const homepage = {
+        ...page("index.html", "/"),
+        data: { title: "Home" },
+    };
+    const pages = [
+        page("a.md", "/a/"),
+        homepage,
+        { ...page("a.md", "/tw/a/"), data: { title: "A" } },
+    ];
+    const entries = loader.amendments(pages);
+    expect(entries.map((entry) => entry.id)).toEqual([b, a]);
+    expect(entries[0]?.pages).toEqual([
+        { url: "/a/", title: "/a/" },
+        { url: "/tw/a/", title: "A" },
+    ]);
+    expect(entries[1]?.pages).toEqual([{ url: "/", title: "Home" }]);
+    expect(loader.months(pages)).toEqual(["2026-09", "2026-07"]);
+    // A legacy attribution without a homepage record falls back to the URL.
+    const minimal = loader.amendments([page("a.md", "/a/")]);
+    expect(minimal.find((entry) => entry.id === a)?.pages).toEqual([
+        { url: "/", title: "/" },
+    ]);
+});

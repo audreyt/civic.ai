@@ -36,18 +36,12 @@ export function createRecordLoader(
         readGit(["rev-parse", "--is-shallow-repository"])?.trim() === "false";
     const cache = new Map<string, readonly Revision[] | undefined>();
 
-    function revisions(source: string): readonly Revision[] | undefined {
-        if (!complete) return undefined;
-        if (cache.has(source)) return cache.get(source);
-        const output = readGit([
-            "log",
-            "--follow",
-            "--format=%H%x09%cI%x09%s",
-            "--",
-            source,
-        ]);
+    function parseRevisions(
+        output: string | undefined
+    ): Revision[] | undefined {
+        if (output === undefined) return undefined;
         const rows: Revision[] = [];
-        for (const line of (output ?? "").split("\n").filter(Boolean)) {
+        for (const line of output.split("\n").filter(Boolean)) {
             const [id, date, ...subject] = line.split("\t");
             if (
                 !id ||
@@ -55,7 +49,6 @@ export function createRecordLoader(
                 !/^[a-f0-9]{40,64}$/.test(id) ||
                 !Number.isFinite(Date.parse(date))
             ) {
-                cache.set(source, undefined);
                 return undefined;
             }
             rows.push({
@@ -64,9 +57,34 @@ export function createRecordLoader(
                 subject: subject.join("\t"),
             });
         }
-        const result = rows.length ? rows : undefined;
-        cache.set(source, result);
-        return result;
+        return rows.length ? rows : undefined;
+    }
+
+    /**
+     * Commits predating the first attributed record (e.g. the pre-Astro site
+     * whose files were renamed away in the migration). Attributed to the
+     * homepage: they are the site's own first editions.
+     */
+    function legacyCommits(before: string): Revision[] | undefined {
+        return parseRevisions(
+            readGit(["log", "--format=%H%x09%cI%x09%s", `--before=${before}`])
+        );
+    }
+
+    function revisions(source: string): readonly Revision[] | undefined {
+        if (!complete) return undefined;
+        if (cache.has(source)) return cache.get(source);
+        const rows = parseRevisions(
+            readGit([
+                "log",
+                "--follow",
+                "--format=%H%x09%cI%x09%s",
+                "--",
+                source,
+            ])
+        );
+        cache.set(source, rows);
+        return rows;
     }
 
     function summary(sources: readonly string[]): SourceRecord | undefined {
@@ -107,6 +125,28 @@ export function createRecordLoader(
                         title: page.data.title ?? page.url,
                     });
                 }
+            }
+        }
+        if (entries.size > 0) {
+            const oldest = Math.min(
+                ...[...entries.values()].map((e) => Date.parse(e.revision.date))
+            );
+            const legacy = legacyCommits(new Date(oldest).toISOString());
+            const homepage = pages.find((page) => page.url === "/");
+            for (const revision of legacy ?? []) {
+                if (entries.has(revision.id)) continue;
+                entries.set(revision.id, {
+                    revision,
+                    pages: new Map([
+                        [
+                            "/",
+                            {
+                                url: "/",
+                                title: homepage?.data.title ?? "/",
+                            },
+                        ],
+                    ]),
+                });
             }
         }
         return [...entries.values()]
