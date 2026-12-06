@@ -20,6 +20,21 @@ export interface SourceRecord {
 
 type GitReader = (args: string[]) => string | undefined;
 
+/**
+ * Pre-Jekyll HTML source paths whose history `git log --follow` cannot cross:
+ * commit `09f2082` (6 Sep 2025) moved the original HTML files into
+ * `_backup_html/` while adding their Markdown replacements as new files.
+ * Kept out of `recordSources()` so The Trace only offers `edit on GitHub`
+ * links for live files on `main`, while `revisions()` unions each file's full
+ * lineage.
+ */
+const SOURCE_PREDECESSORS: Readonly<Record<string, readonly string[]>> = {
+    "index.md": ["index.html"],
+    "tw-index.md": ["tw.html"],
+    "1.md": ["ch1.html"],
+    "tw-1.md": ["tw1.html"],
+};
+
 /** One cache per build. No dates or counts are inferred from filesystem mtimes. */
 export function createRecordLoader(
     cwd: string = process.cwd(),
@@ -60,31 +75,30 @@ export function createRecordLoader(
         return rows.length ? rows : undefined;
     }
 
-    /**
-     * Commits predating the first attributed record (e.g. the pre-Astro site
-     * whose files were renamed away in the migration). Attributed to the
-     * homepage: they are the site's own first editions.
-     */
-    function legacyCommits(before: string): Revision[] | undefined {
+    function logPath(path: string): Revision[] | undefined {
         return parseRevisions(
-            readGit(["log", "--format=%H%x09%cI%x09%s", `--before=${before}`])
+            readGit(["log", "--follow", "--format=%H%x09%cI%x09%s", "--", path])
         );
     }
 
     function revisions(source: string): readonly Revision[] | undefined {
         if (!complete) return undefined;
         if (cache.has(source)) return cache.get(source);
-        const rows = parseRevisions(
-            readGit([
-                "log",
-                "--follow",
-                "--format=%H%x09%cI%x09%s",
-                "--",
-                source,
-            ])
-        );
-        cache.set(source, rows);
-        return rows;
+        const primary = logPath(source);
+        if (!primary) {
+            cache.set(source, undefined);
+            return undefined;
+        }
+        const merged = new Map<string, Revision>();
+        for (const row of primary) merged.set(row.id, row);
+        for (const predecessor of SOURCE_PREDECESSORS[source] ?? []) {
+            for (const row of logPath(predecessor) ?? []) {
+                if (!merged.has(row.id)) merged.set(row.id, row);
+            }
+        }
+        const result = [...merged.values()];
+        cache.set(source, result);
+        return result;
     }
 
     function summary(sources: readonly string[]): SourceRecord | undefined {
@@ -125,28 +139,6 @@ export function createRecordLoader(
                         title: page.data.title ?? page.url,
                     });
                 }
-            }
-        }
-        if (entries.size > 0) {
-            const oldest = Math.min(
-                ...[...entries.values()].map((e) => Date.parse(e.revision.date))
-            );
-            const legacy = legacyCommits(new Date(oldest).toISOString());
-            const homepage = pages.find((page) => page.url === "/");
-            for (const revision of legacy ?? []) {
-                if (entries.has(revision.id)) continue;
-                entries.set(revision.id, {
-                    revision,
-                    pages: new Map([
-                        [
-                            "/",
-                            {
-                                url: "/",
-                                title: homepage?.data.title ?? "/",
-                            },
-                        ],
-                    ]),
-                });
             }
         }
         return [...entries.values()]
