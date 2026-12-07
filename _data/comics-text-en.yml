@@ -470,13 +470,15 @@ pages:
               type: lettering
               box: [3975, 4365, 5340, 5290]
               text: |-
-                  It’s… the
-                  log of net upvotes,
-                  discounted by time
-                  … I think.
+                  It’s… log
+                  net upvotes plus
+                  new-ness and…
+                  is that a sign error?
             - id: reddit
-              box: [1065, 5265, 2840, 5485]
-              text: "* this was reddit’s algorithm in 2008!"
+              box: [960, 5230, 2850, 5535]
+              text: |-
+                  * reddit’s original “hot” algorithm in 2008!
+                  (with a bug that wasn’t fixed until 2014)
             - id: now
               box: [390, 5690, 5280, 6190]
               text: |-
