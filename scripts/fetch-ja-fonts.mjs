@@ -4,12 +4,10 @@
 // `vp run import-comics` changes _data/comics-ja-overlays.json.
 import { readFileSync, writeFileSync } from "node:fs";
 
-// The weights the overlays actually render: frames set no weight, and Zen Maru
-// Gothic has no 400, so the browser used its 500.
+// The weights the overlays actually render (frames set no weight).
 const FAMILIES = {
     "Mochiy Pop One": { file: "mochiy-pop-one-ja", weight: 400 },
     "Noto Sans JP": { file: "noto-sans-jp-ja", weight: 400 },
-    "Zen Maru Gothic": { file: "zen-maru-gothic-ja", weight: 500 },
 };
 // A current desktop Chrome user agent makes Google serve WOFF2.
 const UA =

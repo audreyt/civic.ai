@@ -1522,13 +1522,6 @@ footer a:hover {
     font-display: swap;
     src: url("/fonts/noto-sans-jp-ja-400.woff2") format("woff2");
 }
-@font-face {
-    font-family: "Zen Maru Gothic";
-    font-style: normal;
-    font-weight: 500;
-    font-display: swap;
-    src: url("/fonts/zen-maru-gothic-ja-500.woff2") format("woff2");
-}
 
 /* Georgia, scaled to Literata's advance widths and vertical metrics (ascent
    1177/1000, descent 308/1000, no line gap), so swapping in the web font does
