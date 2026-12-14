@@ -11,6 +11,7 @@ const zh = lang2(page.data.lang) === "zh";
 const sources = recordSources(page);
 const amended = record.summary(sources);
 const ledger = zh ? "/tw/ledger/" : "/ledger/";
+const kamiUrl = zh ? "/tw/kami/" : "/kami/";
 const month = page.data.ledger_month;
 const twin = (month ? ledgerMonthPages([month]) : loadPages()).find((candidate) => candidate.url === page.data.alt_lang_url);
 const amend = `https://github.com/audreyt/civic.ai/issues/new?title=${encodeURIComponent(`Amendment proposed: ${page.url}`)}`;
@@ -32,7 +33,11 @@ const date = (iso: string) => new Date(iso).toLocaleDateString(zh ? "zh-TW" : "e
     <dl class="record-trace__rows">
       <div class="record-trace__row record-trace__stewards">
         <dt>{zh ? "守護者" : "Stewards"}</dt>
-        <dd>{(page.data.stewards ?? [zh ? "唐鳳" : "Audrey Tang", "Caroline Emmer De Albuquerque Green"]).join(" · ")}<br /><span class="record-secondary">{zh ? "共同照料：" : "with "}jdd-kami · Tenzin Yangtso</span></dd>
+        <dd>{(page.data.stewards ?? [zh ? "唐鳳" : "Audrey Tang", "Caroline Emmer De Albuquerque Green"]).join(" · ")}</dd>
+      </div>
+      <div class="record-trace__row record-trace__kami">
+        <dt>{zh ? "地神" : "Kami"}</dt>
+        <dd>{zh ? <><a href="https://github.com/jdd-kami">jdd-kami</a>，由唐鳳與 <a href="https://ty.civic.ai">Tenzin Yangtso</a> 培育的 {page.url === kamiUrl ? "AI 智慧體" : <a href={kamiUrl}>AI 智慧體</a>}</> : <><a href="https://github.com/jdd-kami">jdd-kami</a>, an {page.url === kamiUrl ? "AI agent" : <a href={kamiUrl}>AI agent</a>} cultivated by Audrey Tang and <a href="https://ty.civic.ai">Tenzin Yangtso</a></>}</dd>
       </div>
       {amended && <div class="record-trace__row record-trace__amended">
         <dt>{zh ? "修訂" : "Amended"}</dt>

@@ -208,6 +208,7 @@ One place gets all the boldness. Each site page closes with a folded public reco
 ─────────────────────────────────────────────────────────────────────
  opened:
  STEWARDS   Audrey Tang · Caroline Emmer De Albuquerque Green
+ KAMI       jdd-kami, an AI agent cultivated by Audrey Tang and Tenzin Yangtso
  AMENDED    30 Sep 2026 · 214 recorded amendments since Mar 2026
             → Full amendment ledger  /ledger/
  SOURCE     1.md · CC0 public domain · edit on GitHub
@@ -221,6 +222,7 @@ Rules and sources:
 
 - **The handle** — the site-mark turns half a revolution as the disclosure opens (§12). The summary carries no prefix and no seal.
 - **Stewards** — from front matter. This is Pack 2 made visible: a name means someone answers.
+- **Kami** — a disclosure row separate from Stewards, naming `jdd-kami` and the humans who cultivate it. Keeping the AI agent out of Stewards preserves Pack 2: the names in this row answer for the agent, not for the page's claims (including guest-authored essays).
 - **Amended** — dates and count derive from complete git history across the page's contributing sources. The count includes first publication and deduplicates shared commits. When history is unavailable, dates and counts are omitted with an explanation, and the ledger link remains. Pack 4: the page admits it has changed and shows where to see how.
 - **Evals** — the final build pass publishes site-wide outcomes: links, twin declarations (pairing and reciprocal `hreflang`), five locked glossary terms, root-token contrast and measured page weight, with full receipts at `/evals.json`. Until that pass fills them, eval slots render nothing. These checks state their scope; they do not certify translation fidelity or whole-page accessibility. **A failing check ships amber and honest ("terms ⚠ needs repair"), never hidden and never blocking publication** — that is the difference between an eval and a gate, and the site must model it. Pack 3.
 - **Contest** — the contest link opens a GitHub issue with the page URL in its title, alongside the stewards' address and a live Polis conversation where one is identified. Paragraph references are supplied by the reader. Pack 1: disagreement has a door on every page.
@@ -345,7 +347,7 @@ The site's sixth-pack symbiosis includes its non-human readers, as first-class d
 
 ## 17. Print
 
-Policy work still moves on paper. `@media print` removes navigation and interactive chrome but retains a typeset title block, followed by the institutional line. It forces no sheet size; margins (`18mm 20mm 22mm`) suit A4 and US Letter. Paragraph numbers move inline, external prose links print their URLs in brackets, and the opened Trace becomes a boxed provenance colophon (stewards, amended date, source and page URLs, licence; eval, contest and twin controls stay on screen), so a photocopy still shows its work. Pack colour accents do not carry onto paper; printed headings use Oxford rules. The manifesto and the six packs must look _typeset_, not "webpage printed."
+Policy work still moves on paper. `@media print` removes navigation and interactive chrome but retains a typeset title block, followed by the institutional line. It forces no sheet size; margins (`18mm 20mm 22mm`) suit A4 and US Letter. Paragraph numbers move inline, external prose links print their URLs in brackets, and the opened Trace becomes a boxed provenance colophon (stewards, kami, amended date, source and page URLs, licence; eval, contest and twin controls stay on screen), so a photocopy still shows its work. Pack colour accents do not carry onto paper; printed headings use Oxford rules. The manifesto and the six packs must look _typeset_, not "webpage printed."
 
 ## 18. What this site refuses
 
