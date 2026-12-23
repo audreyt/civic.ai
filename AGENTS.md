@@ -60,6 +60,7 @@ Match verification to the change. Markdown: content and typography gates. Code o
 - Never edit `dist/` or generated `public/`; they are build artifacts
 - Optimize images before committing; reuse existing typography tokens in CSS
 - When adding/editing content, maintain parity between British English and Traditional Mandarin variants. `vp run en`/`vp run tw` copy the paired page sets to the clipboard and warn on stderr about any page missing its twin — see `scripts/review-set.md`.
+- Credit the pages of the 6-Pack to “Audrey Tang and Caroline Emmer De Albuquerque Green”, in citations too, and Audrey's own talks and essays to Audrey Tang alone.
 - Em dashes: English files use `—` (spaced single); Mandarin `tw-*.md` files use `——` (double, no spaces)
 
 <!--VITE PLUS START-->
