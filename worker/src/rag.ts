@@ -1,4 +1,5 @@
 import {
+    citationStream,
     DEFAULT_NEMOTRON_MAX_COMPLETION_TOKENS,
     openAiChatCompletionsEventStreamToText,
     resolveAudreyAiGateway,
@@ -7,7 +8,6 @@ import {
     streamViaWorkersAiChat,
     type AudreyGatewayEnv,
 } from "@au/cf-ai-gateway";
-import { citationFootnotes } from "./citationFootnotes";
 import { stubSiteAnswer, textStream } from "./stubAnswer";
 import {
     retrieveSiteChunks,
@@ -21,8 +21,8 @@ type AiBinding = {
 };
 
 const LANG_INSTRUCTION: Record<string, string> = {
-    en: "Answer in English. Cite excerpts with markdown footnote references [^1], [^2] (caret form only; do not paste URLs).",
-    zh: "請用繁體中文作答。以 [^1]、[^2] 標註引註（僅用此格式，勿貼網址）。",
+    en: "Answer in English. Cite the excerpts as [1], [2] right after what they support. Do not write URLs or a list of sources: the page adds them.",
+    zh: "請用繁體中文作答。在有依據的句子後面以 [1]、[2] 標註引註。不要寫網址，也不要列出來源清單，頁面會自動附上。",
 };
 
 function chunkFootnoteLabel(c: SiteChunk): string {
@@ -47,7 +47,7 @@ function buildMessages(
         .map((c, i) => {
             const label =
                 c.metadata.heading || c.metadata.pageTitle || "Section";
-            return `[${i + 1}] ${label}\nURL: ${c.metadata.url}\n${c.metadata.content}`;
+            return `[${i + 1}] ${label}\n${c.metadata.content}`;
         })
         .join("\n\n");
     const instruction = LANG_INSTRUCTION[lang] ?? LANG_INSTRUCTION.en;
@@ -143,7 +143,7 @@ export async function streamSiteAnswer(
             const byteStream = await openByteStream();
             const textStreamOut = byteStream
                 .pipeThrough(openAiChatCompletionsEventStreamToText())
-                .pipeThrough(citationFootnotes(footnotes))
+                .pipeThrough(citationStream(footnotes))
                 .pipeThrough(new TextEncoderStream());
             return new Response(textStreamOut, {
                 status: 200,
@@ -171,7 +171,8 @@ export async function streamSiteAnswer(
     }
 
     const workersAiChatModel = resolveWorkersAiChatModel(
-        bindings.AUDREY_MODEL
+        bindings.AUDREY_MODEL,
+        lang
     );
     if (workersAiChatModel && ai) {
         return respondWithGeneratedText(() =>
