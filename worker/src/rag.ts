@@ -21,8 +21,8 @@ type AiBinding = {
 };
 
 const LANG_INSTRUCTION: Record<string, string> = {
-    en: "Answer in English. Cite the excerpts as [1], [2] right after what they support. Do not write URLs or a list of sources: the page adds them.",
-    zh: "請用繁體中文作答。在有依據的句子後面以 [1]、[2] 標註引註。不要寫網址，也不要列出來源清單，頁面會自動附上。",
+    en: "Answer in English, in short paragraphs without bullet points or headings. Cite the excerpts as [1], [2] right after what they support. Do not write URLs or a list of sources: the page adds them.",
+    zh: "請用繁體中文作答，寫成簡短的段落，不要條列，也不要標題。在有依據的句子後面以 [1]、[2] 標註引註。不要寫網址，也不要列出來源清單，頁面會自動附上。",
 };
 
 function chunkFootnoteLabel(c: SiteChunk): string {
