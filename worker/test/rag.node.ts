@@ -30,7 +30,7 @@ void test("rag keeps the gateway and Workers AI chat paths wired", () => {
     assert.doesNotMatch(source, /BASETEN_API_KEY/);
     assert.match(
         wrangler,
-        /AUDREY_MODEL = "@cf\/thinkingmachines\/inkling-2-small"/
+        /AUDREY_MODEL = "auto"/
     );
 });
 
@@ -79,7 +79,7 @@ void test("configured Nemotron streams even when Vectorize has no chunks", async
     }
 });
 
-void test("a @cf model generates on the Workers AI binding without a gateway hop", async () => {
+void test("auto generates on the Workers AI binding without a gateway hop", async () => {
     const originalFetch = globalThis.fetch;
     globalThis.fetch = (async () => {
         throw new Error("Workers AI path must not contact the AI Gateway");
@@ -101,7 +101,7 @@ void test("a @cf model generates on the Workers AI binding without a gateway hop
     try {
         const res = await streamSiteAnswer(
             {
-                AUDREY_MODEL: "@cf/thinkingmachines/inkling-2-small",
+                AUDREY_MODEL: "auto",
                 AI: ai,
             },
             "hello",
@@ -114,15 +114,57 @@ void test("a @cf model generates on the Workers AI binding without a gateway hop
         assert.equal(text, "workers ai cited answer");
         assert.doesNotMatch(text, /No AI gateway configured/);
         assert.equal(runs.length, 1);
-        assert.equal(
-            runs[0].model,
-            "@cf/thinkingmachines/inkling-2-small"
-        );
+        assert.equal(runs[0].model, "@cf/google/gemma-4-26b-a4b-it");
         assert.equal(runs[0].input.stream, true);
         assert.equal(runs[0].input.max_completion_tokens, 8192);
     } finally {
         globalThis.fetch = originalFetch;
     }
+});
+
+void test("the page lists each cited source once, and never one that the model wrote", async () => {
+    const prompts: string[] = [];
+    const ai = {
+        run: async (model: string, input: Record<string, unknown>) => {
+            if ("text" in input) return { data: [[0.1, 0.2, 0.3]] };
+            prompts.push(model, JSON.stringify(input.messages));
+            const answer =
+                "先聆聽 [1]。\n\n[^1]: [Wrong](https://example.org/)\n[^2]: [Unused](https://example.org/2)";
+            return new Response(
+                `data: ${JSON.stringify({ choices: [{ delta: { content: answer } }] })}\n\n`
+            ).body;
+        },
+    };
+    const source = (id: string) => ({
+        score: 0.9,
+        metadata: {
+            lang: "zh",
+            url: `https://civic.ai/tw/${id}/`,
+            heading: `標題 ${id}`,
+            pageTitle: "仁工智慧",
+            content: `內容 ${id}`,
+        },
+    });
+    const res = await streamSiteAnswer(
+        {
+            AUDREY_MODEL: "auto",
+            AI: ai,
+            SITE_VECTORIZE: {
+                query: async () => ({
+                    matches: ["a", "b", "c"].map(source),
+                }),
+            },
+        },
+        "先做什麼？",
+        "zh"
+    );
+    const text = await res.text();
+    assert.equal(prompts[0], "@cf/deepseek-ai/deepseek-v4.1-flash-1214");
+    assert.doesNotMatch(prompts[1], /https:\/\/civic\.ai/);
+    const listed = text.match(/^\[\^\d+\]: .*$/gm) ?? [];
+    assert.equal(listed[0], "[^1]: [標題 a](https://civic.ai/tw/a/)");
+    assert.equal(new Set(listed.map((line) => line.split(":")[0])).size, listed.length);
+    assert.doesNotMatch(text, /^\[\^\d+\]: \[(Wrong|Unused)\]/m);
 });
 
 void test("with the AI binding present but AUDREY_MODEL unset the worker still returns the graceful stub", async () => {

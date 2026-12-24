@@ -5,7 +5,7 @@
     "": {
       "name": "civic-ai-ask",
       "dependencies": {
-        "@au/cf-ai-gateway": "file:vendor/au-cf-ai-gateway-0.3.0.tgz",
+        "@au/cf-ai-gateway": "file:vendor/au-cf-ai-gateway-0.4.0.tgz",
         "hono": "^4.6.14",
       },
       "devDependencies": {
@@ -17,7 +17,7 @@
     },
   },
   "packages": {
-    "@au/cf-ai-gateway": ["@au/cf-ai-gateway@vendor/au-cf-ai-gateway-0.3.0.tgz", {}, "sha512-KDs5NUQLazI+q0/vNpVfQeTEcVwfKHyyVVx6sYIyRt9PayNkrRZ6tDkgwqN3ivUf/einsjcc3c0YMgI9fkk/8Q=="],
+    "@au/cf-ai-gateway": ["@au/cf-ai-gateway@vendor/au-cf-ai-gateway-0.4.0.tgz", {}, "sha512-HesYoKX16qE3VbqPEy9wncM9HrmO3IUcNPdwA76wUIrgM6ZGuwvtludMAWIVrKsV4+FpU6nQIh4gpgk8LyVjHA=="],
 
     "@cloudflare/kv-asset-handler": ["@cloudflare/kv-asset-handler@0.5.0", "", {}, "sha512-jxQYkj8dSIzc0cD6cMMNdOc1UVjqSqu8BZdor5s8cGjW2I8BjODt/kWPVdY+u9zj3ms75Q5qaZgnxUad83+eAg=="],
 

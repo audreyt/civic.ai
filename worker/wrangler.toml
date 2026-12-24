@@ -9,10 +9,12 @@ workers_dev = true
 # custom_domain = true
 
 [vars]
-# "@cf/..." ids generate on the Workers AI binding ([ai]) — no gateway hop,
-# so no CF_AIG_TOKEN is needed on this path. "nemotron-ultra" / "fugu" stream
-# through AI Gateway instead and DO need CF_AIG_TOKEN (still set as a secret).
-AUDREY_MODEL = "@cf/thinkingmachines/inkling-2-small"
+# "auto" picks the model by the language of the answer on the Workers AI binding:
+# DeepSeek V4.1 Flash for Chinese, Gemma 4 for the rest, each standing in for the
+# other. A "@cf/..." id sets one model for all. Neither needs CF_AIG_TOKEN.
+# "nemotron-ultra" / "fugu" stream through AI Gateway and DO need it (still set as
+# a secret).
+AUDREY_MODEL = "auto"
 
 [ai]
 binding = "AI"
