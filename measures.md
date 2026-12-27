@@ -118,6 +118,23 @@ These six measures are our proposals for public evaluation and have not been val
 
 </div>
 
+<aside class="instrument-card promise" data-pack="3" data-commitment="measures">
+<p><strong>Try the measures on one case.</strong> Follow the fictional flood assistant from the first meeting to the last appeal. These are checks on proposed rules. Nobody has measured a city’s performance here.</p>
+<ol>
+<li><a href="/1/#one-case-the-flood-bot">Who was missing?</a> Keep a correction from turning into an endorsement.</li>
+<li><a href="/2/#one-case-the-flood-bot">Who could act?</a> Check the funds as well as the name on the contract.</li>
+<li><a href="/3/#one-case-the-flood-bot">Which cases count?</a> Keep the missing trace in the denominator.</li>
+<li><a href="/4/#one-case-the-flood-bot">What changed?</a> Tell a reply from a repair.</li>
+<li><a href="/5/#one-case-the-flood-bot">Who agreed?</a> Count groups, not copies of signatures.</li>
+<li><a href="/6/#one-case-the-flood-bot">Who takes over?</a> Find the appeal filed just before shutdown.</li>
+</ol>
+<details><summary>What would a perfect result mean?</summary>
+<p>For a fixed sample, every case goes into one of three counts: verified, trace missing or incomplete, or another check failed. A gap in the trace takes precedence, so a case counts once. The <a href="/assets/commitments/2026-12-27/mathlib.txt">arithmetic proof</a> shows how the counts add up. It cannot establish that the sample was fair. A perfect result from a single well-served district still leaves the other districts unexamined.</p>
+<p>Try two districts with one case each. The first sends nothing. The second sends two good records. Pool them first and you could report 2/2. Match each district to its own sample first and you get <strong>1/2</strong>. <a href="/assets/commitments/2026-12-27/traces.json">Follow both fictional exercises, step by step</a>.</p>
+<p><a href="/3/#a-closing-image-the-bridge-with-inspection-tags">Read the inspection tag and run the checks</a>. To challenge the sample, name the missing group and the decision in an amendment through The Trace. Keep private case details out of the public record.</p>
+</details>
+</aside>
+
 ### Supporting diagnostics
 
 - **Pack 1 — Attentiveness.** Coverage of affected people; voice equity between least-heard and most-heard groups. Evidence artefact: the bridging map.

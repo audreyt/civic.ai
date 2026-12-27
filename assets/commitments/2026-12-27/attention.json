@@ -1,0 +1,577 @@
+{
+    "model": "attention",
+    "laws": 18,
+    "targets": ["flood_with_dissent", "flood_yes_corrected_to_dissent"],
+    "compared": 12,
+    "sources": {
+        "kernel.bend": "d979e3867101900997eec62a088e62f09de55a053b9c2eb0903d089ca3440b42",
+        "LAWS.bend": "f6dae14118bb04093a42158146e36b9a4d95631585c70009bc806c3b2a33bfd3",
+        "PROOF.bend": "ad5a03092cf5c7833a9b5f079fe12fccb087be99771ec3cde92ef2960c3fb41b",
+        "mutants/mutations.json": "a8a94921dbd40ca6c4cb9eca10ec93f2e3846343282c0cedccefd4256bee58fd",
+        "README.md": "830058905fad31b6943da57acfadfa2b266bcdc9c0fbd8d36cca82ca19f7e9c0",
+        "cases.json": "92075236199dda21b73962cc745fbc107f7f6651c53ebbcd9f8ff91bd96338a1"
+    },
+    "readBack": "ROUNDTRIP functions=7 equations=30 confirmed=30 core=7 reader=0 laws=18 core_laws=18 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "attention",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "d979e3867101900997eec62a088e62f09de55a053b9c2eb0903d089ca3440b42",
+                "LAWS.bend": "f6dae14118bb04093a42158146e36b9a4d95631585c70009bc806c3b2a33bfd3"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "d979e3867101900997eec62a088e62f09de55a053b9c2eb0903d089ca3440b42"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "f6dae14118bb04093a42158146e36b9a4d95631585c70009bc806c3b2a33bfd3"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "eca81f239742db1d6ff9f2e7372b4a385e5c93c095fbfa245ca66f5e746f61d8",
+                "bend2rattle.manifest.json": "d0d01d64c5e746029130d957d86c104e991d90805c8439d565eabcf139878694",
+                "proofs/Invariants.antt": "4a68702c47d3cd9c80fb800621c89bc6c63f53cd64d14b3545c06b40d01a4fba",
+                "proofs/Lib.antt": "30e892ebd73d86a58e07f2218a0bd93b8fb357ab1633905fe8df8f0f8ba34ff8",
+                "roundtrip/Back.bend": "ab71e9ffe50e8463d588ae8d6cc0b53a25b90a703325a413ff60048eceb62dff",
+                "roundtrip/LawsCore.bend": "c3158538f56934d9ebb300c127737ff995daba93848276d7d718fd6e205cac8f",
+                "roundtrip/Original.bend": "d979e3867101900997eec62a088e62f09de55a053b9c2eb0903d089ca3440b42",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "e7918b0cd492caa3d7ee7f3655839768f35828fe6e733f336dfb0534501dc032",
+                "src/kernel.rt": "4e4635783f9e41d4f93ce054e53a2fd2b1d7eb19b6e1aded694f4fc19efcbf50",
+                "src/laws.rt": "891f153213bba2b3557fd577865e6f49051b2281e5afd19eca97a76f51554f78",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "6d30eec5124379ed96b23e9f0b127446912ee5ce05653004a590e619cb0be4bc",
+                "wasm/index.js": "49580566c3d00403a29f0b59d7f99ccab1cbf2d72baeb37ff7fb8eb6d2d94c65",
+                "wasm/kernel.rs": "150567586d88663834798e520e27d45466437508691f6e4512f4a533a6801b73",
+                "wasm/lib.rs": "36aae7c2bb653d01fc04f40a7d26368a631ac24e44913f04dc4c23c906c3798f"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 7,
+            "equations": 30,
+            "confirmed": 30,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "backed": "core",
+                "counts": "core",
+                "same": "core",
+                "covered": "core",
+                "claim": "core",
+                "renter": "core",
+                "flood": "core"
+            },
+            "laws": 18,
+            "lawsCheckedBy": {
+                "unagreed_roll_cannot_speak": "core",
+                "empty_roll_cannot_speak": "core",
+                "missing_slot_holds": "core",
+                "extra_slot_holds": "core",
+                "no_reply_is_not_support": "core",
+                "dissent_is_not_support": "core",
+                "declining_is_not_support": "core",
+                "abstention_is_not_support": "core",
+                "unknown_is_not_support": "core",
+                "yes_requires_language_and_source": "core",
+                "challenge_suspends_prior_credit": "core",
+                "correction_counts_only_replacement": "core",
+                "one_yes_covers_one_slot": "core",
+                "a_held_tail_cannot_be_outvoted": "core",
+                "duplicate_is_not_coverage": "core",
+                "flood_both_yes": "core",
+                "flood_with_dissent": "core",
+                "flood_yes_corrected_to_dissent": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 17,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "unagreed_roll_cannot_speak",
+                    "declName": "law-unagreed_roll_cannot_speak",
+                    "status": "proved"
+                },
+                {
+                    "name": "empty_roll_cannot_speak",
+                    "declName": "law-empty_roll_cannot_speak",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_slot_holds",
+                    "declName": "law-missing_slot_holds",
+                    "status": "proved"
+                },
+                {
+                    "name": "extra_slot_holds",
+                    "declName": "law-extra_slot_holds",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_reply_is_not_support",
+                    "declName": "law-no_reply_is_not_support",
+                    "status": "proved"
+                },
+                {
+                    "name": "dissent_is_not_support",
+                    "declName": "law-dissent_is_not_support",
+                    "status": "proved"
+                },
+                {
+                    "name": "declining_is_not_support",
+                    "declName": "law-declining_is_not_support",
+                    "status": "proved"
+                },
+                {
+                    "name": "abstention_is_not_support",
+                    "declName": "law-abstention_is_not_support",
+                    "status": "proved"
+                },
+                {
+                    "name": "unknown_is_not_support",
+                    "declName": "law-unknown_is_not_support",
+                    "status": "proved"
+                },
+                {
+                    "name": "yes_requires_language_and_source",
+                    "declName": "law-yes_requires_language_and_source",
+                    "status": "proved"
+                },
+                {
+                    "name": "challenge_suspends_prior_credit",
+                    "declName": "law-challenge_suspends_prior_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "correction_counts_only_replacement",
+                    "declName": "law-correction_counts_only_replacement",
+                    "status": "proved"
+                },
+                {
+                    "name": "one_yes_covers_one_slot",
+                    "declName": "law-one_yes_covers_one_slot",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_held_tail_cannot_be_outvoted",
+                    "declName": "law-a_held_tail_cannot_be_outvoted",
+                    "status": "proved"
+                },
+                {
+                    "name": "duplicate_is_not_coverage",
+                    "declName": "law-duplicate_is_not_coverage",
+                    "status": "proved"
+                },
+                {
+                    "name": "flood_both_yes",
+                    "declName": "law-flood_both_yes",
+                    "status": "proved"
+                },
+                {
+                    "name": "flood_with_dissent",
+                    "declName": "law-flood_with_dissent",
+                    "status": "proved"
+                },
+                {
+                    "name": "flood_yes_corrected_to_dissent",
+                    "declName": "law-flood_yes_corrected_to_dissent",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "unagreed_roll_cannot_speak",
+                "declaration": "law-unagreed_roll_cannot_speak",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "empty_roll_cannot_speak",
+                "declaration": "law-empty_roll_cannot_speak",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_slot_holds",
+                "declaration": "law-missing_slot_holds",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "extra_slot_holds",
+                "declaration": "law-extra_slot_holds",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_reply_is_not_support",
+                "declaration": "law-no_reply_is_not_support",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "dissent_is_not_support",
+                "declaration": "law-dissent_is_not_support",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "declining_is_not_support",
+                "declaration": "law-declining_is_not_support",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "abstention_is_not_support",
+                "declaration": "law-abstention_is_not_support",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "unknown_is_not_support",
+                "declaration": "law-unknown_is_not_support",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "yes_requires_language_and_source",
+                "declaration": "law-yes_requires_language_and_source",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "challenge_suspends_prior_credit",
+                "declaration": "law-challenge_suspends_prior_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "correction_counts_only_replacement",
+                "declaration": "law-correction_counts_only_replacement",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "one_yes_covers_one_slot",
+                "declaration": "law-one_yes_covers_one_slot",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_held_tail_cannot_be_outvoted",
+                "declaration": "law-a_held_tail_cannot_be_outvoted",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "duplicate_is_not_coverage",
+                "declaration": "law-duplicate_is_not_coverage",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "flood_both_yes",
+                "declaration": "law-flood_both_yes",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "flood_with_dissent",
+                "declaration": "law-flood_with_dissent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "flood_yes_corrected_to_dissent",
+                "declaration": "law-flood_yes_corrected_to_dissent",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "a8a94921dbd40ca6c4cb9eca10ec93f2e3846343282c0cedccefd4256bee58fd",
+            "results": [
+                {
+                    "name": "count well-documented dissent as support",
+                    "target": {
+                        "kind": "law",
+                        "law": "flood_with_dissent"
+                    },
+                    "kernelSha256": "0e5f8c3db1815f21092648b18972d4f67f143abf64cf78bacff1a230d737f6ef",
+                    "specSha256": "92be3f7bf78cc03571ed3af3577a0b3b6ce32c6e5f63ba977a001053815a7590",
+                    "refuted": [
+                        {
+                            "name": "dissent_is_not_support",
+                            "declName": "law-dissent_is_not_support",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.counts (specs.Filed (specs.MkNote specs.Dissented b2r_arg0 b2r_arg1)) ≡ false`, at `specs.counts (specs.Filed (specs.MkNote specs.Dissented b2r_arg0 b2r_arg1))` = `true`, `b2r_arg0` = `true`, `b2r_arg1` = `true`"
+                        },
+                        {
+                            "name": "flood_with_dissent",
+                            "declName": "law-flood_with_dissent",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.flood 2 true true ≡ false`"
+                        },
+                        {
+                            "name": "flood_yes_corrected_to_dissent",
+                            "declName": "law-flood_yes_corrected_to_dissent",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.flood 6 true true ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "reuse the old yes after a correction",
+                    "target": {
+                        "kind": "law",
+                        "law": "flood_yes_corrected_to_dissent"
+                    },
+                    "kernelSha256": "f486c2214283135d473b5aaa81bda5d6384999bd9d116780345d48251acb9712",
+                    "specSha256": "c97307f2b1d72db5cfdb9e0c37fb29bc729206219cf9b0fefc0bc92e013cfd5d",
+                    "refuted": [
+                        {
+                            "name": "correction_counts_only_replacement",
+                            "declName": "law-correction_counts_only_replacement",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.counts (specs.Corrected b2r_arg0 b2r_arg1) ≡ specs.counts (specs.Filed b2r_arg1)`, at `specs.counts (specs.Corrected b2r_arg0 b2r_arg1)` = `false`, `specs.counts (specs.Filed b2r_arg1)` = `true`, `b2r_arg0` = `specs.MkNote specs.Absent false true`, `b2r_arg1` = `specs.MkNote specs.Endorsed true true`"
+                        },
+                        {
+                            "name": "flood_yes_corrected_to_dissent",
+                            "declName": "law-flood_yes_corrected_to_dissent",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.flood 6 true true ≡ false`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "92075236199dda21b73962cc745fbc107f7f6651c53ebbcd9f8ff91bd96338a1",
+            "results": [
+                {
+                    "fn": "flood",
+                    "args": [1, true, true],
+                    "expected": true,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [0, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [2, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [3, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [4, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [1, false, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [1, true, false],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [5, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [6, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [7, true, true],
+                    "expected": true,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [7, true, false],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [8, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "26a298ec8916e2cd564561465cdebfc0a3b92e15c9862a540b6741dff90527ba",
+            "exported": [
+                "backed",
+                "counts",
+                "same",
+                "covered",
+                "claim",
+                "renter",
+                "flood"
+            ],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

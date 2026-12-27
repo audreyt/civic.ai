@@ -230,6 +230,16 @@ Every page here ends in a folded record called the Trace. Your Kami should keep 
 <figcaption>Example: a fictional group, the Elm Street community pantry.</figcaption>
 </figure>
 
+<aside class="instrument-card promise" data-pack="3" data-commitment="release">
+<p><strong>Try it with the Elm Street Gazette.</strong> The pantry now closes at noon. Its notice still has the same link. A contributor withdraws a new poem after the editor freezes the page. Can the keeper approve the old copy?</p>
+<details><summary>Inspect the keeper’s decision</summary>
+<p>No. Compare the correction with the printed hours, not just the link. Keep the withdrawal on record. Once the keeper observes it, restoring the old permission cannot revive that ticket. Stage a new copy without the poem and check it again. The local confirmation command never sends a message.</p>
+<p>Try three separate questions: <a href="/assets/commitments/2026-12-27/story_policy.txt">Did the story change?</a> <a href="/assets/commitments/2026-12-27/standing_word.txt">Which requests remain unanswered?</a> <a href="/assets/commitments/2026-12-27/release.txt">Can this copy still go out?</a></p>
+<p><strong>Check in person.</strong> A withdrawal might never reach the keeper. Ask how to stop an approved copy before the sender acts. A <a href="/assets/commitments/2026-12-27/delivery.txt">platform record</a> alone cannot show that the intended reader received it.</p>
+<p><a href="/assets/commitments/2026-12-27/release.json">Inspect the ticket rule’s receipt</a> · <a href="/assets/commitments/2026-12-27/traces.json">Follow the Gazette’s handover</a> · <a href="/3/#a-closing-image-the-bridge-with-inspection-tags">Download and replay the example</a></p>
+</details>
+</aside>
+
 ## What a webpage cannot teach
 
 These steps give you a helper with a clear job. A group's trust in it grows only from Keeping: owning the Kami together, questioning it, fixing its mistakes and deciding together when it stops. Ours took many hands and a long time.

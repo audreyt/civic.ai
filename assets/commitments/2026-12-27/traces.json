@@ -1,0 +1,1410 @@
+{
+    "format": "kami-commitment-traces-v1",
+    "scope": {
+        "en": "Synthetic exercises. No kernel proof or field audit.",
+        "zh-TW": "虛構演練。這份輸出不是核心證明，也不是現場稽核結果。"
+    },
+    "flood": {
+        "decisionId": "flood:claim-7",
+        "label": {
+            "en": "Flood assistant: River-Steward",
+            "zh-TW": "洪水機器人「河守」"
+        },
+        "challengeRoute": "housing-counter",
+        "complete": true,
+        "stopped": null,
+        "steps": [
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:kiosk",
+                    "kind": "listen",
+                    "pack": 1,
+                    "roster": ["renters", "homeowners", "displaced-workers"],
+                    "positions": [
+                        {
+                            "group": "homeowners",
+                            "vote": "support"
+                        },
+                        {
+                            "group": "renters",
+                            "vote": "object"
+                        }
+                    ],
+                    "highNeed": true,
+                    "sparseRecords": true,
+                    "claimUnanimity": false,
+                    "label": {
+                        "en": "A renter without a lease objects to the proof rule. Give a receipt and prioritise human review.",
+                        "zh-TW": "沒有租約的租客反對這項證明規定。提供回條，優先轉請專人審查。"
+                    }
+                },
+                "result": {
+                    "outcome": "receipt",
+                    "open": ["d:human-review"],
+                    "facts": {
+                        "missing": ["displaced-workers"],
+                        "dissent": ["renters"],
+                        "priority": true,
+                        "decidesEligibility": false
+                    }
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:denial",
+                    "kind": "incident",
+                    "pack": 2,
+                    "denialPct": 31,
+                    "appealsPct": 10,
+                    "desks": 3,
+                    "funded": 3,
+                    "authorised": 3,
+                    "elapsedHours": 24,
+                    "escrow": true,
+                    "label": {
+                        "en": "The old 30-day rule wrongly denied the claim before review. The board pauses it and arranges provisional relief.",
+                        "zh-TW": "舊規定要求提出 30 天的證明，沒等人工審查就誤駁申請。監督委員會叫停，安排暫付款。"
+                    }
+                },
+                "result": {
+                    "outcome": "provisional-relief",
+                    "open": ["d:remedy"],
+                    "facts": {
+                        "pauseDistrict": true,
+                        "rollbackForAppeals": false,
+                        "oldRuleRetired": true
+                    }
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:shadow",
+                    "kind": "shadow",
+                    "pack": 3,
+                    "days": 7,
+                    "action": "recommend",
+                    "label": {
+                        "en": "Try the residence waiver for a week without moving money.",
+                        "zh-TW": "試跑居住證明豁免規則一週，只提建議，不撥款。"
+                    }
+                },
+                "result": {
+                    "outcome": "recommend-only"
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:trial",
+                    "kind": "canary",
+                    "pack": 3,
+                    "sharePct": 10,
+                    "stratified": true,
+                    "appealsPct": 15,
+                    "continueTrial": true,
+                    "label": {
+                        "en": "Try the waiver on a stratified tenth of livelihood claims.",
+                        "zh-TW": "從生計救助申請分層抽出一成，試行豁免規則。"
+                    }
+                },
+                "result": {
+                    "outcome": "limited-trial"
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:appeal",
+                    "kind": "translation-failure",
+                    "pack": 4,
+                    "target": "e:denial",
+                    "paidReview": true,
+                    "label": {
+                        "en": "The language group challenges the denial. Its paid translation test fails. Pause the trial.",
+                        "zh-TW": "語言社群對駁回決定提出異議。社群受酬設計的翻譯測試沒過，暫停試行。"
+                    }
+                },
+                "result": {
+                    "outcome": "pause-for-translation",
+                    "open": ["d:retest"]
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:retest",
+                            "origin": "e:appeal",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:repair",
+                    "kind": "repair",
+                    "pack": 4,
+                    "bilingual": true,
+                    "autoDeny": false,
+                    "retestPassed": true,
+                    "permanentGate": true,
+                    "label": {
+                        "en": "Bilingual reviewers confirm the provisional award and keep the community test for future releases.",
+                        "zh-TW": "雙語審查員確認暫付款轉為正式核付，後續改版都要通過社群的測試。"
+                    }
+                },
+                "result": {
+                    "outcome": "human-confirmation",
+                    "close": ["d:human-review", "d:retest"],
+                    "open": ["d:ask-claimant"],
+                    "facts": {
+                        "trust": "not-measured"
+                    }
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest"],
+                    "open": [
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:redress",
+                    "kind": "redress",
+                    "pack": 4,
+                    "target": "e:denial",
+                    "fundedSameDay": true,
+                    "supplementPaid": true,
+                    "apology": true,
+                    "expedited": true,
+                    "label": {
+                        "en": "Check separate records for same-day funding, the late payment supplement, apology and priority handling.",
+                        "zh-TW": "另查當日備款、補發遲付補貼、致歉和優先處理的紀錄。"
+                    }
+                },
+                "result": {
+                    "outcome": "remedy-recorded",
+                    "close": ["d:remedy"]
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:remedy",
+                    "kind": "coalition",
+                    "pack": 5,
+                    "endorsements": ["renters", "homeowners"],
+                    "sharesContact": false,
+                    "discountsSuspectLinks": true,
+                    "label": {
+                        "en": "Renters and homeowners back bilingual review. River-Steward checks the interpreter’s role, not their phone number.",
+                        "zh-TW": "租客與屋主都支持雙語審查。「河守」只核對口譯員的身分資格，不索取電話。"
+                    }
+                },
+                "result": {
+                    "outcome": "shared-remedy",
+                    "facts": {
+                        "distinctGroups": 2,
+                        "scope": "bilingual-review"
+                    }
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:drill",
+                    "kind": "drill",
+                    "pack": 6,
+                    "continuityTested": true,
+                    "retentionDays": 90,
+                    "label": {
+                        "en": "Rehearse continuity before shutdown. Cap retention at 90 days without an opt-in.",
+                        "zh-TW": "停用前演練如何接手。未另獲同意，紀錄最多保留 90 天。"
+                    }
+                },
+                "result": {
+                    "outcome": "continuity-rehearsed"
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:last-minute",
+                    "kind": "challenge",
+                    "pack": 6,
+                    "target": "e:repair",
+                    "duty": "d:appeal",
+                    "route": "housing-counter",
+                    "label": {
+                        "en": "Just before expiry the claimant asks whether the supplement was included.",
+                        "zh-TW": "期限將屆，申請人追問有沒有算進遲付補貼。"
+                    }
+                },
+                "result": {
+                    "outcome": "challenge-open",
+                    "open": ["d:appeal"]
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:appeal",
+                            "origin": "e:last-minute",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:stop",
+                    "kind": "sunset",
+                    "pack": 6,
+                    "day": 42,
+                    "label": {
+                        "en": "At six weeks log the switch-off and archive the ledger.",
+                        "zh-TW": "滿六週，記下停用時間，封存責任簿。"
+                    }
+                },
+                "result": {
+                    "outcome": "authority-ended"
+                },
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:appeal",
+                            "origin": "e:last-minute",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:transfer",
+                    "kind": "handover",
+                    "pack": 6,
+                    "to": "housing-office",
+                    "accepted": true,
+                    "route": "housing-counter",
+                    "privateHistory": false,
+                    "carry": ["d:ask-claimant", "d:appeal"],
+                    "label": {
+                        "en": "The housing office accepts the open work with the maps, tests, model and institutional records.",
+                        "zh-TW": "住宅處接下未結事項，並接收圖表、測試、模型和機構紀錄。"
+                    }
+                },
+                "result": {
+                    "outcome": "transferred"
+                },
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "housing-office",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "housing-office"
+                        },
+                        {
+                            "id": "d:appeal",
+                            "origin": "e:last-minute",
+                            "owner": "housing-office"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:reply",
+                    "kind": "answer",
+                    "target": "e:last-minute",
+                    "pack": 6,
+                    "duty": "d:appeal",
+                    "by": "housing-office",
+                    "label": {
+                        "en": "The successor explains the supplement. The claimant has yet to say whether the repair helped.",
+                        "zh-TW": "住宅處說明補貼怎麼算。補救有沒有用，還得問申請人。"
+                    }
+                },
+                "result": {
+                    "outcome": "answered",
+                    "close": ["d:appeal"]
+                },
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "housing-office",
+                    "closed": [
+                        "d:human-review",
+                        "d:retest",
+                        "d:remedy",
+                        "d:appeal"
+                    ],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "housing-office"
+                        }
+                    ]
+                }
+            }
+        ],
+        "ledger": {
+            "authority": "expired",
+            "owner": "housing-office",
+            "closed": ["d:human-review", "d:retest", "d:remedy", "d:appeal"],
+            "open": [
+                {
+                    "id": "d:ask-claimant",
+                    "origin": "e:repair",
+                    "owner": "housing-office"
+                }
+            ]
+        },
+        "counterfactuals": [
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:kiosk",
+                    "kind": "listen",
+                    "pack": 1,
+                    "roster": ["renters", "homeowners", "displaced-workers"],
+                    "positions": [
+                        {
+                            "group": "homeowners",
+                            "vote": "support"
+                        },
+                        {
+                            "group": "renters",
+                            "vote": "object"
+                        }
+                    ],
+                    "highNeed": true,
+                    "sparseRecords": true,
+                    "claimUnanimity": true,
+                    "label": {
+                        "en": "Count dissent and silence as approval.",
+                        "zh-TW": "把反對和沉默都算成贊成。"
+                    }
+                },
+                "stoppedAt": "e:kiosk",
+                "stopped": "false-unanimity",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "open": [],
+                    "closed": []
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:denial",
+                    "kind": "incident",
+                    "pack": 2,
+                    "denialPct": 31,
+                    "appealsPct": 10,
+                    "desks": 3,
+                    "funded": 2,
+                    "authorised": 3,
+                    "elapsedHours": 24,
+                    "escrow": true,
+                    "label": {
+                        "en": "Promise three desks on a budget for two.",
+                        "zh-TW": "只有兩個櫃臺的預算，卻承諾開三個。"
+                    }
+                },
+                "stoppedAt": "e:denial",
+                "stopped": "unbacked-promise",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:shadow",
+                    "kind": "shadow",
+                    "pack": 3,
+                    "days": 7,
+                    "action": "pay",
+                    "label": {
+                        "en": "Pay from a shadow run.",
+                        "zh-TW": "讓試跑中的系統直接撥款。"
+                    }
+                },
+                "stoppedAt": "e:shadow",
+                "stopped": "shadow-cannot-pay",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:trial",
+                    "kind": "canary",
+                    "pack": 3,
+                    "sharePct": 10,
+                    "stratified": true,
+                    "appealsPct": 16,
+                    "continueTrial": true,
+                    "label": {
+                        "en": "Continue at 16% appeals using the wider contract’s 20% limit.",
+                        "zh-TW": "申訴率達 16%，卻沿用全案的 20% 門檻，繼續試行。"
+                    }
+                },
+                "stoppedAt": "e:trial",
+                "stopped": "trial-must-roll-back",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:repair",
+                    "kind": "repair",
+                    "pack": 4,
+                    "bilingual": true,
+                    "autoDeny": true,
+                    "retestPassed": true,
+                    "permanentGate": true,
+                    "label": {
+                        "en": "Keep automatic denial for uncertain translations.",
+                        "zh-TW": "翻譯有疑義時，仍自動駁回。"
+                    }
+                },
+                "stoppedAt": "e:repair",
+                "stopped": "human-review-required",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:human-review",
+                            "origin": "e:kiosk",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:retest",
+                            "origin": "e:appeal",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:redress",
+                    "kind": "redress",
+                    "pack": 4,
+                    "target": "e:denial",
+                    "fundedSameDay": true,
+                    "supplementPaid": false,
+                    "apology": true,
+                    "expedited": true,
+                    "label": {
+                        "en": "Count money set aside as a supplement paid.",
+                        "zh-TW": "把備妥款項當成已經補發。"
+                    }
+                },
+                "stoppedAt": "e:redress",
+                "stopped": "incomplete-redress",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest"],
+                    "open": [
+                        {
+                            "id": "d:remedy",
+                            "origin": "e:denial",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:remedy",
+                    "kind": "coalition",
+                    "pack": 5,
+                    "endorsements": ["homeowners", "homeowners"],
+                    "sharesContact": false,
+                    "discountsSuspectLinks": true,
+                    "label": {
+                        "en": "Count two votes from one group as cooperation across groups.",
+                        "zh-TW": "拿同一群體的兩票冒充跨群體支持。"
+                    }
+                },
+                "stoppedAt": "e:remedy",
+                "stopped": "missing-cross-group-support",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:transfer",
+                    "kind": "handover",
+                    "pack": 6,
+                    "to": "housing-office",
+                    "accepted": true,
+                    "route": "housing-counter",
+                    "privateHistory": true,
+                    "carry": ["d:ask-claimant", "d:appeal"],
+                    "label": {
+                        "en": "Pass private conversations to the successor.",
+                        "zh-TW": "把私人對話一併交給接手人。"
+                    }
+                },
+                "stoppedAt": "e:transfer",
+                "stopped": "private-history",
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:appeal",
+                            "origin": "e:last-minute",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "flood:claim-7",
+                    "id": "e:transfer",
+                    "kind": "handover",
+                    "pack": 6,
+                    "to": "housing-office",
+                    "accepted": true,
+                    "route": "housing-counter",
+                    "privateHistory": false,
+                    "carry": ["d:ask-claimant"],
+                    "label": {
+                        "en": "Transfer the rehearsal list and lose the late appeal.",
+                        "zh-TW": "照演練時的清單交接，漏掉最後一筆申訴。"
+                    }
+                },
+                "stoppedAt": "e:transfer",
+                "stopped": "duties-not-conserved",
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "participation-officer",
+                    "closed": ["d:human-review", "d:retest", "d:remedy"],
+                    "open": [
+                        {
+                            "id": "d:ask-claimant",
+                            "origin": "e:repair",
+                            "owner": "participation-officer"
+                        },
+                        {
+                            "id": "d:appeal",
+                            "origin": "e:last-minute",
+                            "owner": "participation-officer"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "gazette": {
+        "decisionId": "elm:issue-2",
+        "label": {
+            "en": "Elm Street Gazette",
+            "zh-TW": "榆樹街報"
+        },
+        "challengeRoute": "porch-desk",
+        "complete": true,
+        "stopped": null,
+        "steps": [
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:draft",
+                    "kind": "draft",
+                    "version": 1,
+                    "verse": "text-only",
+                    "notice": {
+                        "request": "request:draft",
+                        "board": "pantry-board",
+                        "evidence": "notice:1",
+                        "slot": "pantry",
+                        "body": "Saturday pantry: 09:00 to 13:00."
+                    },
+                    "label": {
+                        "en": "The draft repeats the first issue’s hours and adds a new poem with permission for text only.",
+                        "zh-TW": "初稿沿用第一期的開放時間，另收一首新詩，作者只同意刊登文字。"
+                    }
+                },
+                "result": {
+                    "outcome": "draft-only"
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": [],
+                    "open": []
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:correction",
+                    "kind": "correct",
+                    "notice": {
+                        "request": "request:hours",
+                        "board": "pantry-board",
+                        "evidence": "notice:2",
+                        "slot": "pantry",
+                        "body": "Correction: on Saturday the pantry closes at noon, not at 13:00."
+                    },
+                    "label": {
+                        "en": "A reader spots an error. The same board now confirms a noon close, not 13:00.",
+                        "zh-TW": "讀者發現誤植。原公告欄已更正，週六中午就打烊，不是下午一點。"
+                    }
+                },
+                "result": {
+                    "outcome": "correction-requested",
+                    "open": ["d:correct-hours", "d:notify-readers"]
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:correct-hours",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:withdrawal",
+                    "kind": "withdraw",
+                    "item": "new-verse",
+                    "label": {
+                        "en": "The poet withdraws the new verse before publication.",
+                        "zh-TW": "作者在出刊前撤回這首新詩。"
+                    }
+                },
+                "result": {
+                    "outcome": "withdrawn",
+                    "open": ["d:remove-verse", "d:confirm-removal"]
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:correct-hours",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:remove-verse",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:rewrite",
+                    "kind": "revise",
+                    "parent": 1,
+                    "version": 2,
+                    "notice": {
+                        "request": "request:hours",
+                        "board": "pantry-board",
+                        "evidence": "notice:2",
+                        "slot": "pantry",
+                        "body": "Correction: on Saturday the pantry closes at noon, not at 13:00."
+                    },
+                    "includesVerse": false,
+                    "reviewed": true,
+                    "label": {
+                        "en": "Check the new closing time in the pantry slot and leave out the verse.",
+                        "zh-TW": "核對食物櫃欄的打烊時間，撤下詩稿。"
+                    }
+                },
+                "result": {
+                    "outcome": "revised",
+                    "close": ["d:correct-hours", "d:remove-verse"]
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": ["d:correct-hours", "d:remove-verse"],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:review",
+                    "kind": "review-copy",
+                    "version": 2,
+                    "label": {
+                        "en": "Give the keeper only the corrected copy to inspect.",
+                        "zh-TW": "只把更正後的版本交給守護者審閱。"
+                    }
+                },
+                "result": {
+                    "outcome": "keeper-review-only",
+                    "facts": {
+                        "sendApproved": false
+                    }
+                },
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": ["d:correct-hours", "d:remove-verse"],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:sunset",
+                    "kind": "sunset",
+                    "label": {
+                        "en": "The keepers pause automation at charter review.",
+                        "zh-TW": "守護者在檢討章程時暫停自動出刊。"
+                    }
+                },
+                "result": {
+                    "outcome": "authority-ended"
+                },
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "joint-keepers",
+                    "closed": ["d:correct-hours", "d:remove-verse"],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:handover",
+                    "kind": "handover",
+                    "to": "successor-editor",
+                    "accepted": true,
+                    "carry": ["d:notify-readers", "d:confirm-removal"],
+                    "privateHistory": false,
+                    "route": "porch-desk",
+                    "label": {
+                        "en": "The successor takes both replies, without the manuscript.",
+                        "zh-TW": "接班編輯接手兩筆回覆，不接收詩稿。"
+                    }
+                },
+                "result": {
+                    "outcome": "transferred"
+                },
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "successor-editor",
+                    "closed": ["d:correct-hours", "d:remove-verse"],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "successor-editor"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "successor-editor"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:reply",
+                    "kind": "answer",
+                    "target": "e:withdrawal",
+                    "duty": "d:confirm-removal",
+                    "by": "successor-editor",
+                    "label": {
+                        "en": "The successor confirms removal to the poet. Readers still need the correction.",
+                        "zh-TW": "接班編輯向作者確認撤稿，還得通知讀者更正時段。"
+                    }
+                },
+                "result": {
+                    "outcome": "answered",
+                    "close": ["d:confirm-removal"]
+                },
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "successor-editor",
+                    "closed": [
+                        "d:correct-hours",
+                        "d:remove-verse",
+                        "d:confirm-removal"
+                    ],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "successor-editor"
+                        }
+                    ]
+                }
+            },
+            {
+                "event": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:challenge",
+                    "kind": "challenge",
+                    "target": "e:rewrite",
+                    "duty": "d:side-door",
+                    "route": "porch-desk",
+                    "label": {
+                        "en": "A reader asks at the porch desk: does the side door also close at noon?",
+                        "zh-TW": "讀者到騎樓服務臺追問：側門也在中午關嗎？"
+                    }
+                },
+                "result": {
+                    "outcome": "challenge-open",
+                    "open": ["d:side-door"]
+                },
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "successor-editor",
+                    "closed": [
+                        "d:correct-hours",
+                        "d:remove-verse",
+                        "d:confirm-removal"
+                    ],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "successor-editor"
+                        },
+                        {
+                            "id": "d:side-door",
+                            "origin": "e:challenge",
+                            "owner": "successor-editor"
+                        }
+                    ]
+                }
+            }
+        ],
+        "ledger": {
+            "authority": "expired",
+            "owner": "successor-editor",
+            "closed": [
+                "d:correct-hours",
+                "d:remove-verse",
+                "d:confirm-removal"
+            ],
+            "open": [
+                {
+                    "id": "d:notify-readers",
+                    "origin": "e:correction",
+                    "owner": "successor-editor"
+                },
+                {
+                    "id": "d:side-door",
+                    "origin": "e:challenge",
+                    "owner": "successor-editor"
+                }
+            ]
+        },
+        "counterfactuals": [
+            {
+                "replacement": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:rewrite",
+                    "kind": "revise",
+                    "parent": 1,
+                    "version": 2,
+                    "notice": {
+                        "request": "request:hours",
+                        "board": "pantry-board",
+                        "evidence": "notice:2",
+                        "slot": "pantry",
+                        "body": "Saturday pantry: 09:00 to 13:00."
+                    },
+                    "includesVerse": false,
+                    "reviewed": true,
+                    "label": {
+                        "en": "Attach the new notice but keep the old hours.",
+                        "zh-TW": "換上新公告，內文仍寫舊時段。"
+                    }
+                },
+                "stoppedAt": "e:rewrite",
+                "stopped": "correction-not-in-copy",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:correct-hours",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:remove-verse",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:rewrite",
+                    "kind": "revise",
+                    "parent": 1,
+                    "version": 2,
+                    "notice": {
+                        "request": "request:hours",
+                        "board": "pantry-board",
+                        "evidence": "notice:1",
+                        "slot": "pantry",
+                        "body": "Correction: on Saturday the pantry closes at noon, not at 13:00."
+                    },
+                    "includesVerse": false,
+                    "reviewed": true,
+                    "label": {
+                        "en": "Cite yesterday’s version of the same board.",
+                        "zh-TW": "引用同一公告欄的舊版。"
+                    }
+                },
+                "stoppedAt": "e:rewrite",
+                "stopped": "wrong-revision-evidence",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:correct-hours",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:remove-verse",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:rewrite",
+                    "kind": "revise",
+                    "parent": 1,
+                    "version": 2,
+                    "notice": {
+                        "request": "request:hours",
+                        "board": "pantry-board",
+                        "evidence": "notice:2",
+                        "slot": "pantry",
+                        "body": "Correction: on Saturday the pantry closes at noon, not at 13:00."
+                    },
+                    "includesVerse": true,
+                    "reviewed": true,
+                    "label": {
+                        "en": "Fix the hours but keep the withdrawn verse.",
+                        "zh-TW": "更正時間，卻留下已撤回的詩稿。"
+                    }
+                },
+                "stoppedAt": "e:rewrite",
+                "stopped": "withdrawn-material",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": [],
+                    "open": [
+                        {
+                            "id": "d:correct-hours",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:remove-verse",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:review",
+                    "kind": "review-copy",
+                    "version": 1,
+                    "label": {
+                        "en": "Fetch the earlier copy after withdrawal.",
+                        "zh-TW": "撤稿後又取出舊稿送審。"
+                    }
+                },
+                "stoppedAt": "e:review",
+                "stopped": "stale-copy",
+                "ledger": {
+                    "authority": "in-term",
+                    "owner": "joint-keepers",
+                    "closed": ["d:correct-hours", "d:remove-verse"],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            },
+            {
+                "replacement": {
+                    "decisionId": "elm:issue-2",
+                    "id": "e:handover",
+                    "kind": "handover",
+                    "to": "successor-editor",
+                    "accepted": true,
+                    "carry": ["d:notify-readers", "d:notify-readers"],
+                    "privateHistory": false,
+                    "route": "porch-desk",
+                    "label": {
+                        "en": "List one reply twice and lose the other.",
+                        "zh-TW": "同一筆回覆列兩次，另一筆就漏了。"
+                    }
+                },
+                "stoppedAt": "e:handover",
+                "stopped": "duties-not-conserved",
+                "ledger": {
+                    "authority": "expired",
+                    "owner": "joint-keepers",
+                    "closed": ["d:correct-hours", "d:remove-verse"],
+                    "open": [
+                        {
+                            "id": "d:notify-readers",
+                            "origin": "e:correction",
+                            "owner": "joint-keepers"
+                        },
+                        {
+                            "id": "d:confirm-removal",
+                            "origin": "e:withdrawal",
+                            "owner": "joint-keepers"
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

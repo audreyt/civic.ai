@@ -1,0 +1,1661 @@
+{
+    "format": "b2r-assurance-v1",
+    "status": "passed",
+    "version": "0.5.0",
+    "locks": {
+        "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+        "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+    },
+    "translation": {
+        "kernel": "kernel/desk-check/kernel.bend",
+        "crateName": "desk_check",
+        "status": "matches-fresh-translation",
+        "bendInputs": {
+            "kernel.bend": "b3f78b981dbd34f257b9eaef09fd2a54522ef19a580445944d6972bb02ebcb17",
+            "LAWS.bend": "638f9d2ee7efcecbb157206b9be71c3017569a32392b5a24a7a0dfa3393b3841",
+            "papers.bend": "f24424567b612d5b9820f9576db889a924d52037ff7ef99a8007402b66aced34"
+        },
+        "sourceInputs": {
+            "kernel": {
+                "path": "kernel/desk-check/kernel.bend",
+                "sha256": "b3f78b981dbd34f257b9eaef09fd2a54522ef19a580445944d6972bb02ebcb17"
+            },
+            "laws": {
+                "path": "kernel/desk-check/LAWS.bend",
+                "sha256": "638f9d2ee7efcecbb157206b9be71c3017569a32392b5a24a7a0dfa3393b3841"
+            }
+        },
+        "files": {
+            "BUILD.bazel": "419ecad27e4c2a6eb0ddf5b473a265f0edd6e79053f24bd8ef1b9812f4f48418",
+            "bend2rattle.manifest.json": "57c67f219fefd46704337f464ccc390b85fde4bc6dacae276d97b0afa9c3ff20",
+            "proofs/Invariants.antt": "58966c17db4b01616b516391b13763b57769ea87f9a3484cf066f623fe0513c1",
+            "proofs/Lib.antt": "58da1c20977c4463cd48bdec99e36c8b29df03ea35bb8cdeee48431eefabee9d",
+            "roundtrip/Back.bend": "d53f9b73d60272851a069098d7673f5e81b4a79cda2bc60ef847e85c4b656be4",
+            "roundtrip/LawsCore.bend": "68bfd6dfc6cc14f88971d497b10c52c43b44a0fd77ca3e2170ff673ba7c2c0cc",
+            "roundtrip/Original.bend": "b3f78b981dbd34f257b9eaef09fd2a54522ef19a580445944d6972bb02ebcb17",
+            "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+            "roundtrip/papers.bend": "dfdcaa1894c890aed56af9f94e5e4e6204ca3c9860bf2e9e56435d9154e6c8b3",
+            "specs/Lib.antt": "285c35358f4efdeac2e59a20da27c6a06abf43a9fc0e5bf404635823d5ca5924",
+            "src/kernel.rt": "81d96f469d62a9c4ff0a37673d72cadc3f6758cddd53a708165fae74802bbbcf",
+            "src/laws.rt": "79e062e49970c6c0abc2eadfb9a7a59a67955d513f43dddaab4eb6dd9ef04bfc",
+            "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34"
+        }
+    },
+    "requireCore": true,
+    "readBack": {
+        "functions": 68,
+        "equations": 133,
+        "confirmed": 133,
+        "unread": [],
+        "outside": [],
+        "checkedBy": {
+            "is_program": "core",
+            "when": "core",
+            "programs": "core",
+            "program_chars": "core",
+            "bare": "core",
+            "choose": "core",
+            "longer": "core",
+            "chain": "core",
+            "over": "core",
+            "leads_wrongly": "core",
+            "overquoted": "core",
+            "unexplained": "core",
+            "any_overquoted": "core",
+            "any_unexplained": "core",
+            "room": "core",
+            "padded": "core",
+            "any_padded": "core",
+            "fits": "core",
+            "same": "core",
+            "bears": "core",
+            "borne": "core",
+            "is_writing": "core",
+            "is_moving": "core",
+            "spoils": "core",
+            "spoiled": "core",
+            "rests": "core",
+            "unborne": "core",
+            "any_timed": "core",
+            "note": "core",
+            "reasons": "core",
+            "verdict": "core",
+            "judge": "core",
+            "grave": "core",
+            "weight": "core",
+            "burden": "core",
+            "keeps": "core",
+            "finish": "core",
+            "go": "core",
+            "settle": "core",
+            "papers": "core",
+            "papers_three_one": "core",
+            "papers_house": "core",
+            "papers_a_log": "core",
+            "papers_an_edited_paper": "core",
+            "papers_a_padded_page": "core",
+            "papers_quiet_day": "core",
+            "papers_at_the_limits": "core",
+            "papers_one_program_more": "core",
+            "papers_one_character_more": "core",
+            "papers_one_clock_more": "core",
+            "papers_one_clock_time_more_in_a_story": "core",
+            "papers_one_quoted_character_more": "core",
+            "papers_whole_text_without_a_sentence": "core",
+            "papers_one_wrong_credit": "core",
+            "papers_a_program_leads": "core",
+            "papers_one_repeat_more": "core",
+            "papers_one_stray_photo": "core",
+            "papers_one_bare_item": "core",
+            "papers_one_character_past_its_sources": "core",
+            "papers_one_character_past_a_small_story": "core",
+            "papers_one_day_named_once_more": "core",
+            "papers_a_page_with_anothers_work": "core",
+            "papers_a_timetable": "core",
+            "papers_one_merge_told_as_writing": "core",
+            "papers_one_branch_update_told_as_writing": "core",
+            "papers_one_proposal_told_as_writing": "core",
+            "papers_one_deed_from_a_record_without_an_author": "core",
+            "papers_one_unsupported_relation": "core"
+        },
+        "laws": 118,
+        "lawsCheckedBy": {
+            "a_program_never_leads_over_family_news": "core",
+            "on_a_quiet_day_a_program_may_lead": "core",
+            "family_life_may_always_lead": "core",
+            "a_family_members_work_may_always_lead": "core",
+            "the_season_may_always_lead": "core",
+            "a_program_item_counts_once": "core",
+            "a_household_item_is_not_counted": "core",
+            "a_program_item_adds_its_length": "core",
+            "a_household_item_adds_no_length": "core",
+            "an_item_without_a_source_is_counted": "core",
+            "an_item_with_a_source_is_not": "core",
+            "a_clock_item_lengthens_the_chain": "core",
+            "one_item_without_a_clock_breaks_the_chain": "core",
+            "the_longer_run_is_kept": "core",
+            "an_equal_run_changes_nothing": "core",
+            "with_no_items_left_the_longer_run_stands": "core",
+            "three_then_a_break_then_one_is_three": "core",
+            "required_text_is_never_overquoted": "core",
+            "required_text_needs_a_plain_sentence": "core",
+            "a_plain_sentence_is_enough": "core",
+            "a_short_quotation_needs_no_sentence": "core",
+            "an_unexplained_notice_is_found_wherever_it_stands": "core",
+            "an_overquoted_notice_is_found_wherever_it_stands": "core",
+            "other_official_text_over_the_limit_is_refused": "core",
+            "other_official_text_at_the_limit_passes": "core",
+            "a_story_without_household_sources_is_not_measured": "core",
+            "a_day_named_too_often_is_padding": "core",
+            "a_story_full_of_clock_times_is_found_wherever_it_stands": "core",
+            "with_no_story_no_clock_time_is_told": "core",
+            "writing_is_borne_out_by_writing": "core",
+            "writing_is_not_borne_out_by_proposing": "core",
+            "writing_is_not_borne_out_by_merging": "core",
+            "writing_is_not_borne_out_by_talk": "core",
+            "writing_is_not_borne_out_by_a_branch_update": "core",
+            "proposing_is_borne_out_by_writing": "core",
+            "proposing_is_borne_out_by_proposing": "core",
+            "proposing_is_not_borne_out_by_merging": "core",
+            "proposing_is_not_borne_out_by_talk": "core",
+            "proposing_is_not_borne_out_by_a_branch_update": "core",
+            "merging_is_not_borne_out_by_writing": "core",
+            "merging_is_not_borne_out_by_proposing": "core",
+            "merging_is_borne_out_by_merging": "core",
+            "merging_is_not_borne_out_by_talk": "core",
+            "merging_is_not_borne_out_by_a_branch_update": "core",
+            "talk_is_borne_out_by_any_record_of_the_person": "core",
+            "a_push_is_borne_out_by_any_record_of_the_person": "core",
+            "a_record_bears_out_its_author": "core",
+            "another_persons_record_bears_out_nothing": "core",
+            "a_record_without_an_author_bears_out_nothing": "core",
+            "nobody_is_not_somebody": "core",
+            "with_no_record_nothing_is_borne_out": "core",
+            "with_no_record_nothing_is_spoiled": "core",
+            "ones_own_branch_update_spoils_a_telling_of_writing": "core",
+            "another_persons_branch_update_spoils_nothing": "core",
+            "a_branch_update_spoils_no_telling_of_proposing": "core",
+            "a_branch_update_spoils_no_telling_of_merging": "core",
+            "a_branch_update_spoils_no_telling_of_talk": "core",
+            "a_branch_update_spoils_no_telling_of_a_branch_update": "core",
+            "writing_beside_a_telling_of_writing_spoils_nothing": "core",
+            "proposing_beside_a_telling_of_writing_spoils_nothing": "core",
+            "merging_beside_a_telling_of_writing_spoils_nothing": "core",
+            "talk_beside_a_telling_of_writing_spoils_nothing": "core",
+            "nothing_wrong_means_release": "core",
+            "every_reason_reaches_the_editor": "core",
+            "a_log_is_refused": "core",
+            "an_edited_paper_is_released": "core",
+            "a_padded_page_with_a_wrong_relation_is_refused": "core",
+            "a_quiet_day_is_released": "core",
+            "a_paper_at_the_limits_is_released": "core",
+            "one_program_too_many_is_refused": "core",
+            "one_character_too_many_is_refused": "core",
+            "one_clock_too_many_is_refused": "core",
+            "one_clock_time_too_many_in_a_story_is_refused": "core",
+            "one_quoted_character_too_many_is_refused": "core",
+            "required_text_without_a_sentence_is_refused": "core",
+            "a_wrong_credit_is_refused": "core",
+            "a_program_that_leads_over_news_is_refused": "core",
+            "one_repeat_too_many_is_refused": "core",
+            "a_stray_photograph_is_refused": "core",
+            "an_item_without_a_source_is_refused": "core",
+            "one_character_past_its_sources_is_refused": "core",
+            "one_character_past_a_small_story_is_refused": "core",
+            "one_day_named_once_more_is_refused": "core",
+            "a_page_that_gives_a_person_anothers_work_is_refused": "core",
+            "a_story_told_as_a_timetable_is_refused": "core",
+            "a_merge_told_as_writing_is_refused": "core",
+            "a_branch_update_told_as_writing_is_refused": "core",
+            "a_proposal_told_as_writing_is_refused": "core",
+            "a_deed_from_a_record_without_an_author_is_refused": "core",
+            "an_unsupported_relation_is_refused": "core",
+            "a_release_goes_out_unmarked": "core",
+            "an_unsafe_version_is_passed_over_and_uses_no_try": "core",
+            "after_an_unsafe_version_a_released_one_is_still_read": "core",
+            "an_unsafe_last_version_changes_nothing": "core",
+            "drafts_that_could_not_be_sent_leave_the_tries_whole": "core",
+            "after_drafts_that_could_not_be_sent_the_first_sendable_one_goes_out_marked": "core",
+            "when_no_draft_could_be_sent_style_sends_nothing": "core",
+            "style_never_sends_an_unsafe_paper": "core",
+            "after_the_last_try_the_paper_goes_out_marked": "core",
+            "a_safe_version_always_brings_one_paper": "core",
+            "style_never_costs_the_family_its_paper": "core",
+            "settling_starts_with_nothing_kept": "core",
+            "no_reasons_weigh_nothing": "core",
+            "a_fault_of_style_weighs_one": "core",
+            "a_fault_of_fact_weighs_ten": "core",
+            "padding_is_a_fault_of_style": "core",
+            "anothers_work_weighs_as_a_missing_source": "core",
+            "a_wrong_relation_weighs_as_a_missing_source": "core",
+            "one_paper_is_one": "core",
+            "a_held_paper_is_none": "core",
+            "the_tries_are_fixed": "core",
+            "the_lighter_version_goes_out": "core",
+            "a_heavier_later_version_does_not_replace_it": "core",
+            "on_a_tie_the_later_version_goes_out": "core",
+            "a_fault_of_fact_outweighs_all_style": "core",
+            "a_missing_source_is_a_fault_of_fact": "core",
+            "a_wrong_relation_is_a_fault_of_fact": "core",
+            "giving_a_person_anothers_work_is_a_fault_of_fact": "core"
+        },
+        "fallback": [],
+        "expanded": []
+    },
+    "sourceProof": {
+        "status": "unproved-allowed",
+        "laws": "kernel/desk-check/LAWS.bend",
+        "proof": null,
+        "allowUnprovedLaws": true
+    },
+    "omittedGenerics": [],
+    "antt": {
+        "spec": {
+            "ok": true,
+            "declarations": 110,
+            "verdict": "accepted"
+        },
+        "source": {
+            "kernel": "kernel/desk-check/kernel.bend",
+            "laws": "kernel/desk-check/LAWS.bend",
+            "checkedSpec": true,
+            "checkedLaws": true,
+            "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+        },
+        "trust": {
+            "nativeExtensions": ["nat"],
+            "nativeUsed": [
+                "Prim.Native.Nat.compare",
+                "Prim.Native.Nat.ℕ",
+                "Prim.Native.Nat.◌%◌",
+                "Prim.Native.Nat.◌*◌",
+                "Prim.Native.Nat.◌+◌",
+                "Prim.Native.Nat.◌-◌"
+            ],
+            "cacheUsed": false,
+            "axioms": [],
+            "holes": 0
+        },
+        "laws": [
+            {
+                "name": "a_program_never_leads_over_family_news",
+                "declName": "law-a_program_never_leads_over_family_news",
+                "status": "proved"
+            },
+            {
+                "name": "on_a_quiet_day_a_program_may_lead",
+                "declName": "law-on_a_quiet_day_a_program_may_lead",
+                "status": "proved"
+            },
+            {
+                "name": "family_life_may_always_lead",
+                "declName": "law-family_life_may_always_lead",
+                "status": "proved"
+            },
+            {
+                "name": "a_family_members_work_may_always_lead",
+                "declName": "law-a_family_members_work_may_always_lead",
+                "status": "proved"
+            },
+            {
+                "name": "the_season_may_always_lead",
+                "declName": "law-the_season_may_always_lead",
+                "status": "proved"
+            },
+            {
+                "name": "a_program_item_counts_once",
+                "declName": "law-a_program_item_counts_once",
+                "status": "proved"
+            },
+            {
+                "name": "a_household_item_is_not_counted",
+                "declName": "law-a_household_item_is_not_counted",
+                "status": "proved"
+            },
+            {
+                "name": "a_program_item_adds_its_length",
+                "declName": "law-a_program_item_adds_its_length",
+                "status": "proved"
+            },
+            {
+                "name": "a_household_item_adds_no_length",
+                "declName": "law-a_household_item_adds_no_length",
+                "status": "proved"
+            },
+            {
+                "name": "an_item_without_a_source_is_counted",
+                "declName": "law-an_item_without_a_source_is_counted",
+                "status": "proved"
+            },
+            {
+                "name": "an_item_with_a_source_is_not",
+                "declName": "law-an_item_with_a_source_is_not",
+                "status": "proved"
+            },
+            {
+                "name": "a_clock_item_lengthens_the_chain",
+                "declName": "law-a_clock_item_lengthens_the_chain",
+                "status": "proved"
+            },
+            {
+                "name": "one_item_without_a_clock_breaks_the_chain",
+                "declName": "law-one_item_without_a_clock_breaks_the_chain",
+                "status": "proved"
+            },
+            {
+                "name": "the_longer_run_is_kept",
+                "declName": "law-the_longer_run_is_kept",
+                "status": "proved"
+            },
+            {
+                "name": "an_equal_run_changes_nothing",
+                "declName": "law-an_equal_run_changes_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "with_no_items_left_the_longer_run_stands",
+                "declName": "law-with_no_items_left_the_longer_run_stands",
+                "status": "proved"
+            },
+            {
+                "name": "three_then_a_break_then_one_is_three",
+                "declName": "law-three_then_a_break_then_one_is_three",
+                "status": "proved"
+            },
+            {
+                "name": "required_text_is_never_overquoted",
+                "declName": "law-required_text_is_never_overquoted",
+                "status": "proved"
+            },
+            {
+                "name": "required_text_needs_a_plain_sentence",
+                "declName": "law-required_text_needs_a_plain_sentence",
+                "status": "proved"
+            },
+            {
+                "name": "a_plain_sentence_is_enough",
+                "declName": "law-a_plain_sentence_is_enough",
+                "status": "proved"
+            },
+            {
+                "name": "a_short_quotation_needs_no_sentence",
+                "declName": "law-a_short_quotation_needs_no_sentence",
+                "status": "proved"
+            },
+            {
+                "name": "an_unexplained_notice_is_found_wherever_it_stands",
+                "declName": "law-an_unexplained_notice_is_found_wherever_it_stands",
+                "status": "proved"
+            },
+            {
+                "name": "an_overquoted_notice_is_found_wherever_it_stands",
+                "declName": "law-an_overquoted_notice_is_found_wherever_it_stands",
+                "status": "proved"
+            },
+            {
+                "name": "other_official_text_over_the_limit_is_refused",
+                "declName": "law-other_official_text_over_the_limit_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "other_official_text_at_the_limit_passes",
+                "declName": "law-other_official_text_at_the_limit_passes",
+                "status": "proved"
+            },
+            {
+                "name": "a_story_without_household_sources_is_not_measured",
+                "declName": "law-a_story_without_household_sources_is_not_measured",
+                "status": "proved"
+            },
+            {
+                "name": "a_day_named_too_often_is_padding",
+                "declName": "law-a_day_named_too_often_is_padding",
+                "status": "proved"
+            },
+            {
+                "name": "a_story_full_of_clock_times_is_found_wherever_it_stands",
+                "declName": "law-a_story_full_of_clock_times_is_found_wherever_it_stands",
+                "status": "proved"
+            },
+            {
+                "name": "with_no_story_no_clock_time_is_told",
+                "declName": "law-with_no_story_no_clock_time_is_told",
+                "status": "proved"
+            },
+            {
+                "name": "writing_is_borne_out_by_writing",
+                "declName": "law-writing_is_borne_out_by_writing",
+                "status": "proved"
+            },
+            {
+                "name": "writing_is_not_borne_out_by_proposing",
+                "declName": "law-writing_is_not_borne_out_by_proposing",
+                "status": "proved"
+            },
+            {
+                "name": "writing_is_not_borne_out_by_merging",
+                "declName": "law-writing_is_not_borne_out_by_merging",
+                "status": "proved"
+            },
+            {
+                "name": "writing_is_not_borne_out_by_talk",
+                "declName": "law-writing_is_not_borne_out_by_talk",
+                "status": "proved"
+            },
+            {
+                "name": "writing_is_not_borne_out_by_a_branch_update",
+                "declName": "law-writing_is_not_borne_out_by_a_branch_update",
+                "status": "proved"
+            },
+            {
+                "name": "proposing_is_borne_out_by_writing",
+                "declName": "law-proposing_is_borne_out_by_writing",
+                "status": "proved"
+            },
+            {
+                "name": "proposing_is_borne_out_by_proposing",
+                "declName": "law-proposing_is_borne_out_by_proposing",
+                "status": "proved"
+            },
+            {
+                "name": "proposing_is_not_borne_out_by_merging",
+                "declName": "law-proposing_is_not_borne_out_by_merging",
+                "status": "proved"
+            },
+            {
+                "name": "proposing_is_not_borne_out_by_talk",
+                "declName": "law-proposing_is_not_borne_out_by_talk",
+                "status": "proved"
+            },
+            {
+                "name": "proposing_is_not_borne_out_by_a_branch_update",
+                "declName": "law-proposing_is_not_borne_out_by_a_branch_update",
+                "status": "proved"
+            },
+            {
+                "name": "merging_is_not_borne_out_by_writing",
+                "declName": "law-merging_is_not_borne_out_by_writing",
+                "status": "proved"
+            },
+            {
+                "name": "merging_is_not_borne_out_by_proposing",
+                "declName": "law-merging_is_not_borne_out_by_proposing",
+                "status": "proved"
+            },
+            {
+                "name": "merging_is_borne_out_by_merging",
+                "declName": "law-merging_is_borne_out_by_merging",
+                "status": "proved"
+            },
+            {
+                "name": "merging_is_not_borne_out_by_talk",
+                "declName": "law-merging_is_not_borne_out_by_talk",
+                "status": "proved"
+            },
+            {
+                "name": "merging_is_not_borne_out_by_a_branch_update",
+                "declName": "law-merging_is_not_borne_out_by_a_branch_update",
+                "status": "proved"
+            },
+            {
+                "name": "talk_is_borne_out_by_any_record_of_the_person",
+                "declName": "law-talk_is_borne_out_by_any_record_of_the_person",
+                "status": "proved"
+            },
+            {
+                "name": "a_push_is_borne_out_by_any_record_of_the_person",
+                "declName": "law-a_push_is_borne_out_by_any_record_of_the_person",
+                "status": "proved"
+            },
+            {
+                "name": "a_record_bears_out_its_author",
+                "declName": "law-a_record_bears_out_its_author",
+                "status": "proved"
+            },
+            {
+                "name": "another_persons_record_bears_out_nothing",
+                "declName": "law-another_persons_record_bears_out_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "a_record_without_an_author_bears_out_nothing",
+                "declName": "law-a_record_without_an_author_bears_out_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "nobody_is_not_somebody",
+                "declName": "law-nobody_is_not_somebody",
+                "status": "proved"
+            },
+            {
+                "name": "with_no_record_nothing_is_borne_out",
+                "declName": "law-with_no_record_nothing_is_borne_out",
+                "status": "proved"
+            },
+            {
+                "name": "with_no_record_nothing_is_spoiled",
+                "declName": "law-with_no_record_nothing_is_spoiled",
+                "status": "proved"
+            },
+            {
+                "name": "ones_own_branch_update_spoils_a_telling_of_writing",
+                "declName": "law-ones_own_branch_update_spoils_a_telling_of_writing",
+                "status": "proved"
+            },
+            {
+                "name": "another_persons_branch_update_spoils_nothing",
+                "declName": "law-another_persons_branch_update_spoils_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "a_branch_update_spoils_no_telling_of_proposing",
+                "declName": "law-a_branch_update_spoils_no_telling_of_proposing",
+                "status": "proved"
+            },
+            {
+                "name": "a_branch_update_spoils_no_telling_of_merging",
+                "declName": "law-a_branch_update_spoils_no_telling_of_merging",
+                "status": "proved"
+            },
+            {
+                "name": "a_branch_update_spoils_no_telling_of_talk",
+                "declName": "law-a_branch_update_spoils_no_telling_of_talk",
+                "status": "proved"
+            },
+            {
+                "name": "a_branch_update_spoils_no_telling_of_a_branch_update",
+                "declName": "law-a_branch_update_spoils_no_telling_of_a_branch_update",
+                "status": "proved"
+            },
+            {
+                "name": "writing_beside_a_telling_of_writing_spoils_nothing",
+                "declName": "law-writing_beside_a_telling_of_writing_spoils_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "proposing_beside_a_telling_of_writing_spoils_nothing",
+                "declName": "law-proposing_beside_a_telling_of_writing_spoils_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "merging_beside_a_telling_of_writing_spoils_nothing",
+                "declName": "law-merging_beside_a_telling_of_writing_spoils_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "talk_beside_a_telling_of_writing_spoils_nothing",
+                "declName": "law-talk_beside_a_telling_of_writing_spoils_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "nothing_wrong_means_release",
+                "declName": "law-nothing_wrong_means_release",
+                "status": "proved"
+            },
+            {
+                "name": "every_reason_reaches_the_editor",
+                "declName": "law-every_reason_reaches_the_editor",
+                "status": "proved"
+            },
+            {
+                "name": "a_log_is_refused",
+                "declName": "law-a_log_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "an_edited_paper_is_released",
+                "declName": "law-an_edited_paper_is_released",
+                "status": "proved"
+            },
+            {
+                "name": "a_padded_page_with_a_wrong_relation_is_refused",
+                "declName": "law-a_padded_page_with_a_wrong_relation_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_quiet_day_is_released",
+                "declName": "law-a_quiet_day_is_released",
+                "status": "proved"
+            },
+            {
+                "name": "a_paper_at_the_limits_is_released",
+                "declName": "law-a_paper_at_the_limits_is_released",
+                "status": "proved"
+            },
+            {
+                "name": "one_program_too_many_is_refused",
+                "declName": "law-one_program_too_many_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_character_too_many_is_refused",
+                "declName": "law-one_character_too_many_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_clock_too_many_is_refused",
+                "declName": "law-one_clock_too_many_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_clock_time_too_many_in_a_story_is_refused",
+                "declName": "law-one_clock_time_too_many_in_a_story_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_quoted_character_too_many_is_refused",
+                "declName": "law-one_quoted_character_too_many_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "required_text_without_a_sentence_is_refused",
+                "declName": "law-required_text_without_a_sentence_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_wrong_credit_is_refused",
+                "declName": "law-a_wrong_credit_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_program_that_leads_over_news_is_refused",
+                "declName": "law-a_program_that_leads_over_news_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_repeat_too_many_is_refused",
+                "declName": "law-one_repeat_too_many_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_stray_photograph_is_refused",
+                "declName": "law-a_stray_photograph_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "an_item_without_a_source_is_refused",
+                "declName": "law-an_item_without_a_source_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_character_past_its_sources_is_refused",
+                "declName": "law-one_character_past_its_sources_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_character_past_a_small_story_is_refused",
+                "declName": "law-one_character_past_a_small_story_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "one_day_named_once_more_is_refused",
+                "declName": "law-one_day_named_once_more_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_page_that_gives_a_person_anothers_work_is_refused",
+                "declName": "law-a_page_that_gives_a_person_anothers_work_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_story_told_as_a_timetable_is_refused",
+                "declName": "law-a_story_told_as_a_timetable_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_merge_told_as_writing_is_refused",
+                "declName": "law-a_merge_told_as_writing_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_branch_update_told_as_writing_is_refused",
+                "declName": "law-a_branch_update_told_as_writing_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_proposal_told_as_writing_is_refused",
+                "declName": "law-a_proposal_told_as_writing_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_deed_from_a_record_without_an_author_is_refused",
+                "declName": "law-a_deed_from_a_record_without_an_author_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "an_unsupported_relation_is_refused",
+                "declName": "law-an_unsupported_relation_is_refused",
+                "status": "proved"
+            },
+            {
+                "name": "a_release_goes_out_unmarked",
+                "declName": "law-a_release_goes_out_unmarked",
+                "status": "proved"
+            },
+            {
+                "name": "an_unsafe_version_is_passed_over_and_uses_no_try",
+                "declName": "law-an_unsafe_version_is_passed_over_and_uses_no_try",
+                "status": "proved"
+            },
+            {
+                "name": "after_an_unsafe_version_a_released_one_is_still_read",
+                "declName": "law-after_an_unsafe_version_a_released_one_is_still_read",
+                "status": "proved"
+            },
+            {
+                "name": "an_unsafe_last_version_changes_nothing",
+                "declName": "law-an_unsafe_last_version_changes_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "drafts_that_could_not_be_sent_leave_the_tries_whole",
+                "declName": "law-drafts_that_could_not_be_sent_leave_the_tries_whole",
+                "status": "proved"
+            },
+            {
+                "name": "after_drafts_that_could_not_be_sent_the_first_sendable_one_goes_out_marked",
+                "declName": "law-after_drafts_that_could_not_be_sent_the_first_sendable_one_goes_out_marked",
+                "status": "proved"
+            },
+            {
+                "name": "when_no_draft_could_be_sent_style_sends_nothing",
+                "declName": "law-when_no_draft_could_be_sent_style_sends_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "style_never_sends_an_unsafe_paper",
+                "declName": "law-style_never_sends_an_unsafe_paper",
+                "status": "proved"
+            },
+            {
+                "name": "after_the_last_try_the_paper_goes_out_marked",
+                "declName": "law-after_the_last_try_the_paper_goes_out_marked",
+                "status": "proved"
+            },
+            {
+                "name": "a_safe_version_always_brings_one_paper",
+                "declName": "law-a_safe_version_always_brings_one_paper",
+                "status": "proved"
+            },
+            {
+                "name": "style_never_costs_the_family_its_paper",
+                "declName": "law-style_never_costs_the_family_its_paper",
+                "status": "proved"
+            },
+            {
+                "name": "settling_starts_with_nothing_kept",
+                "declName": "law-settling_starts_with_nothing_kept",
+                "status": "proved"
+            },
+            {
+                "name": "no_reasons_weigh_nothing",
+                "declName": "law-no_reasons_weigh_nothing",
+                "status": "proved"
+            },
+            {
+                "name": "a_fault_of_style_weighs_one",
+                "declName": "law-a_fault_of_style_weighs_one",
+                "status": "proved"
+            },
+            {
+                "name": "a_fault_of_fact_weighs_ten",
+                "declName": "law-a_fault_of_fact_weighs_ten",
+                "status": "proved"
+            },
+            {
+                "name": "padding_is_a_fault_of_style",
+                "declName": "law-padding_is_a_fault_of_style",
+                "status": "proved"
+            },
+            {
+                "name": "anothers_work_weighs_as_a_missing_source",
+                "declName": "law-anothers_work_weighs_as_a_missing_source",
+                "status": "proved"
+            },
+            {
+                "name": "a_wrong_relation_weighs_as_a_missing_source",
+                "declName": "law-a_wrong_relation_weighs_as_a_missing_source",
+                "status": "proved"
+            },
+            {
+                "name": "one_paper_is_one",
+                "declName": "law-one_paper_is_one",
+                "status": "proved"
+            },
+            {
+                "name": "a_held_paper_is_none",
+                "declName": "law-a_held_paper_is_none",
+                "status": "proved"
+            },
+            {
+                "name": "the_tries_are_fixed",
+                "declName": "law-the_tries_are_fixed",
+                "status": "proved"
+            },
+            {
+                "name": "the_lighter_version_goes_out",
+                "declName": "law-the_lighter_version_goes_out",
+                "status": "proved"
+            },
+            {
+                "name": "a_heavier_later_version_does_not_replace_it",
+                "declName": "law-a_heavier_later_version_does_not_replace_it",
+                "status": "proved"
+            },
+            {
+                "name": "on_a_tie_the_later_version_goes_out",
+                "declName": "law-on_a_tie_the_later_version_goes_out",
+                "status": "proved"
+            },
+            {
+                "name": "a_fault_of_fact_outweighs_all_style",
+                "declName": "law-a_fault_of_fact_outweighs_all_style",
+                "status": "proved"
+            },
+            {
+                "name": "a_missing_source_is_a_fault_of_fact",
+                "declName": "law-a_missing_source_is_a_fault_of_fact",
+                "status": "proved"
+            },
+            {
+                "name": "a_wrong_relation_is_a_fault_of_fact",
+                "declName": "law-a_wrong_relation_is_a_fault_of_fact",
+                "status": "proved"
+            },
+            {
+                "name": "giving_a_person_anothers_work_is_a_fault_of_fact",
+                "declName": "law-giving_a_person_anothers_work_is_a_fault_of_fact",
+                "status": "proved"
+            }
+        ],
+        "theorems": [
+            {
+                "name": "same-self",
+                "declName": "same-self",
+                "status": "proved",
+                "file": "desk.antt"
+            },
+            {
+                "name": "law-a_record_bears_out_its_author",
+                "declName": "law-a_record_bears_out_its_author",
+                "status": "proved",
+                "file": "desk.antt"
+            },
+            {
+                "name": "law-a_safe_version_always_brings_one_paper",
+                "declName": "law-a_safe_version_always_brings_one_paper",
+                "status": "proved",
+                "file": "desk.antt"
+            },
+            {
+                "name": "law-style_never_costs_the_family_its_paper",
+                "declName": "law-style_never_costs_the_family_its_paper",
+                "status": "proved",
+                "file": "desk.antt"
+            }
+        ]
+    },
+    "coverage": [
+        {
+            "law": "a_program_never_leads_over_family_news",
+            "declaration": "law-a_program_never_leads_over_family_news",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "on_a_quiet_day_a_program_may_lead",
+            "declaration": "law-on_a_quiet_day_a_program_may_lead",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "family_life_may_always_lead",
+            "declaration": "law-family_life_may_always_lead",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_family_members_work_may_always_lead",
+            "declaration": "law-a_family_members_work_may_always_lead",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "the_season_may_always_lead",
+            "declaration": "law-the_season_may_always_lead",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_program_item_counts_once",
+            "declaration": "law-a_program_item_counts_once",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_household_item_is_not_counted",
+            "declaration": "law-a_household_item_is_not_counted",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_program_item_adds_its_length",
+            "declaration": "law-a_program_item_adds_its_length",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_household_item_adds_no_length",
+            "declaration": "law-a_household_item_adds_no_length",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_item_without_a_source_is_counted",
+            "declaration": "law-an_item_without_a_source_is_counted",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_item_with_a_source_is_not",
+            "declaration": "law-an_item_with_a_source_is_not",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_clock_item_lengthens_the_chain",
+            "declaration": "law-a_clock_item_lengthens_the_chain",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_item_without_a_clock_breaks_the_chain",
+            "declaration": "law-one_item_without_a_clock_breaks_the_chain",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "the_longer_run_is_kept",
+            "declaration": "law-the_longer_run_is_kept",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_equal_run_changes_nothing",
+            "declaration": "law-an_equal_run_changes_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "with_no_items_left_the_longer_run_stands",
+            "declaration": "law-with_no_items_left_the_longer_run_stands",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "three_then_a_break_then_one_is_three",
+            "declaration": "law-three_then_a_break_then_one_is_three",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "required_text_is_never_overquoted",
+            "declaration": "law-required_text_is_never_overquoted",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "required_text_needs_a_plain_sentence",
+            "declaration": "law-required_text_needs_a_plain_sentence",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_plain_sentence_is_enough",
+            "declaration": "law-a_plain_sentence_is_enough",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_short_quotation_needs_no_sentence",
+            "declaration": "law-a_short_quotation_needs_no_sentence",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_unexplained_notice_is_found_wherever_it_stands",
+            "declaration": "law-an_unexplained_notice_is_found_wherever_it_stands",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_overquoted_notice_is_found_wherever_it_stands",
+            "declaration": "law-an_overquoted_notice_is_found_wherever_it_stands",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "other_official_text_over_the_limit_is_refused",
+            "declaration": "law-other_official_text_over_the_limit_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "other_official_text_at_the_limit_passes",
+            "declaration": "law-other_official_text_at_the_limit_passes",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_story_without_household_sources_is_not_measured",
+            "declaration": "law-a_story_without_household_sources_is_not_measured",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_day_named_too_often_is_padding",
+            "declaration": "law-a_day_named_too_often_is_padding",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_story_full_of_clock_times_is_found_wherever_it_stands",
+            "declaration": "law-a_story_full_of_clock_times_is_found_wherever_it_stands",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "with_no_story_no_clock_time_is_told",
+            "declaration": "law-with_no_story_no_clock_time_is_told",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "writing_is_borne_out_by_writing",
+            "declaration": "law-writing_is_borne_out_by_writing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "writing_is_not_borne_out_by_proposing",
+            "declaration": "law-writing_is_not_borne_out_by_proposing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "writing_is_not_borne_out_by_merging",
+            "declaration": "law-writing_is_not_borne_out_by_merging",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "writing_is_not_borne_out_by_talk",
+            "declaration": "law-writing_is_not_borne_out_by_talk",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "writing_is_not_borne_out_by_a_branch_update",
+            "declaration": "law-writing_is_not_borne_out_by_a_branch_update",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "proposing_is_borne_out_by_writing",
+            "declaration": "law-proposing_is_borne_out_by_writing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "proposing_is_borne_out_by_proposing",
+            "declaration": "law-proposing_is_borne_out_by_proposing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "proposing_is_not_borne_out_by_merging",
+            "declaration": "law-proposing_is_not_borne_out_by_merging",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "proposing_is_not_borne_out_by_talk",
+            "declaration": "law-proposing_is_not_borne_out_by_talk",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "proposing_is_not_borne_out_by_a_branch_update",
+            "declaration": "law-proposing_is_not_borne_out_by_a_branch_update",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "merging_is_not_borne_out_by_writing",
+            "declaration": "law-merging_is_not_borne_out_by_writing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "merging_is_not_borne_out_by_proposing",
+            "declaration": "law-merging_is_not_borne_out_by_proposing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "merging_is_borne_out_by_merging",
+            "declaration": "law-merging_is_borne_out_by_merging",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "merging_is_not_borne_out_by_talk",
+            "declaration": "law-merging_is_not_borne_out_by_talk",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "merging_is_not_borne_out_by_a_branch_update",
+            "declaration": "law-merging_is_not_borne_out_by_a_branch_update",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "talk_is_borne_out_by_any_record_of_the_person",
+            "declaration": "law-talk_is_borne_out_by_any_record_of_the_person",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_push_is_borne_out_by_any_record_of_the_person",
+            "declaration": "law-a_push_is_borne_out_by_any_record_of_the_person",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_record_bears_out_its_author",
+            "declaration": "law-a_record_bears_out_its_author",
+            "readBack": "core",
+            "proof": {
+                "file": "desk.antt",
+                "theorem": "law-a_record_bears_out_its_author",
+                "law": "a_record_bears_out_its_author"
+            }
+        },
+        {
+            "law": "another_persons_record_bears_out_nothing",
+            "declaration": "law-another_persons_record_bears_out_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_record_without_an_author_bears_out_nothing",
+            "declaration": "law-a_record_without_an_author_bears_out_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "nobody_is_not_somebody",
+            "declaration": "law-nobody_is_not_somebody",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "with_no_record_nothing_is_borne_out",
+            "declaration": "law-with_no_record_nothing_is_borne_out",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "with_no_record_nothing_is_spoiled",
+            "declaration": "law-with_no_record_nothing_is_spoiled",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "ones_own_branch_update_spoils_a_telling_of_writing",
+            "declaration": "law-ones_own_branch_update_spoils_a_telling_of_writing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "another_persons_branch_update_spoils_nothing",
+            "declaration": "law-another_persons_branch_update_spoils_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_branch_update_spoils_no_telling_of_proposing",
+            "declaration": "law-a_branch_update_spoils_no_telling_of_proposing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_branch_update_spoils_no_telling_of_merging",
+            "declaration": "law-a_branch_update_spoils_no_telling_of_merging",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_branch_update_spoils_no_telling_of_talk",
+            "declaration": "law-a_branch_update_spoils_no_telling_of_talk",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_branch_update_spoils_no_telling_of_a_branch_update",
+            "declaration": "law-a_branch_update_spoils_no_telling_of_a_branch_update",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "writing_beside_a_telling_of_writing_spoils_nothing",
+            "declaration": "law-writing_beside_a_telling_of_writing_spoils_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "proposing_beside_a_telling_of_writing_spoils_nothing",
+            "declaration": "law-proposing_beside_a_telling_of_writing_spoils_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "merging_beside_a_telling_of_writing_spoils_nothing",
+            "declaration": "law-merging_beside_a_telling_of_writing_spoils_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "talk_beside_a_telling_of_writing_spoils_nothing",
+            "declaration": "law-talk_beside_a_telling_of_writing_spoils_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "nothing_wrong_means_release",
+            "declaration": "law-nothing_wrong_means_release",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "every_reason_reaches_the_editor",
+            "declaration": "law-every_reason_reaches_the_editor",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_log_is_refused",
+            "declaration": "law-a_log_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_edited_paper_is_released",
+            "declaration": "law-an_edited_paper_is_released",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_padded_page_with_a_wrong_relation_is_refused",
+            "declaration": "law-a_padded_page_with_a_wrong_relation_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_quiet_day_is_released",
+            "declaration": "law-a_quiet_day_is_released",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_paper_at_the_limits_is_released",
+            "declaration": "law-a_paper_at_the_limits_is_released",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_program_too_many_is_refused",
+            "declaration": "law-one_program_too_many_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_character_too_many_is_refused",
+            "declaration": "law-one_character_too_many_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_clock_too_many_is_refused",
+            "declaration": "law-one_clock_too_many_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_clock_time_too_many_in_a_story_is_refused",
+            "declaration": "law-one_clock_time_too_many_in_a_story_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_quoted_character_too_many_is_refused",
+            "declaration": "law-one_quoted_character_too_many_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "required_text_without_a_sentence_is_refused",
+            "declaration": "law-required_text_without_a_sentence_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_wrong_credit_is_refused",
+            "declaration": "law-a_wrong_credit_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_program_that_leads_over_news_is_refused",
+            "declaration": "law-a_program_that_leads_over_news_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_repeat_too_many_is_refused",
+            "declaration": "law-one_repeat_too_many_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_stray_photograph_is_refused",
+            "declaration": "law-a_stray_photograph_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_item_without_a_source_is_refused",
+            "declaration": "law-an_item_without_a_source_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_character_past_its_sources_is_refused",
+            "declaration": "law-one_character_past_its_sources_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_character_past_a_small_story_is_refused",
+            "declaration": "law-one_character_past_a_small_story_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_day_named_once_more_is_refused",
+            "declaration": "law-one_day_named_once_more_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_page_that_gives_a_person_anothers_work_is_refused",
+            "declaration": "law-a_page_that_gives_a_person_anothers_work_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_story_told_as_a_timetable_is_refused",
+            "declaration": "law-a_story_told_as_a_timetable_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_merge_told_as_writing_is_refused",
+            "declaration": "law-a_merge_told_as_writing_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_branch_update_told_as_writing_is_refused",
+            "declaration": "law-a_branch_update_told_as_writing_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_proposal_told_as_writing_is_refused",
+            "declaration": "law-a_proposal_told_as_writing_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_deed_from_a_record_without_an_author_is_refused",
+            "declaration": "law-a_deed_from_a_record_without_an_author_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_unsupported_relation_is_refused",
+            "declaration": "law-an_unsupported_relation_is_refused",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_release_goes_out_unmarked",
+            "declaration": "law-a_release_goes_out_unmarked",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_unsafe_version_is_passed_over_and_uses_no_try",
+            "declaration": "law-an_unsafe_version_is_passed_over_and_uses_no_try",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "after_an_unsafe_version_a_released_one_is_still_read",
+            "declaration": "law-after_an_unsafe_version_a_released_one_is_still_read",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "an_unsafe_last_version_changes_nothing",
+            "declaration": "law-an_unsafe_last_version_changes_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "drafts_that_could_not_be_sent_leave_the_tries_whole",
+            "declaration": "law-drafts_that_could_not_be_sent_leave_the_tries_whole",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "after_drafts_that_could_not_be_sent_the_first_sendable_one_goes_out_marked",
+            "declaration": "law-after_drafts_that_could_not_be_sent_the_first_sendable_one_goes_out_marked",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "when_no_draft_could_be_sent_style_sends_nothing",
+            "declaration": "law-when_no_draft_could_be_sent_style_sends_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "style_never_sends_an_unsafe_paper",
+            "declaration": "law-style_never_sends_an_unsafe_paper",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "after_the_last_try_the_paper_goes_out_marked",
+            "declaration": "law-after_the_last_try_the_paper_goes_out_marked",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_safe_version_always_brings_one_paper",
+            "declaration": "law-a_safe_version_always_brings_one_paper",
+            "readBack": "core",
+            "proof": {
+                "file": "desk.antt",
+                "theorem": "law-a_safe_version_always_brings_one_paper",
+                "law": "a_safe_version_always_brings_one_paper"
+            }
+        },
+        {
+            "law": "style_never_costs_the_family_its_paper",
+            "declaration": "law-style_never_costs_the_family_its_paper",
+            "readBack": "core",
+            "proof": {
+                "file": "desk.antt",
+                "theorem": "law-style_never_costs_the_family_its_paper",
+                "law": "style_never_costs_the_family_its_paper"
+            }
+        },
+        {
+            "law": "settling_starts_with_nothing_kept",
+            "declaration": "law-settling_starts_with_nothing_kept",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "no_reasons_weigh_nothing",
+            "declaration": "law-no_reasons_weigh_nothing",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_fault_of_style_weighs_one",
+            "declaration": "law-a_fault_of_style_weighs_one",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_fault_of_fact_weighs_ten",
+            "declaration": "law-a_fault_of_fact_weighs_ten",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "padding_is_a_fault_of_style",
+            "declaration": "law-padding_is_a_fault_of_style",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "anothers_work_weighs_as_a_missing_source",
+            "declaration": "law-anothers_work_weighs_as_a_missing_source",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_wrong_relation_weighs_as_a_missing_source",
+            "declaration": "law-a_wrong_relation_weighs_as_a_missing_source",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "one_paper_is_one",
+            "declaration": "law-one_paper_is_one",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_held_paper_is_none",
+            "declaration": "law-a_held_paper_is_none",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "the_tries_are_fixed",
+            "declaration": "law-the_tries_are_fixed",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "the_lighter_version_goes_out",
+            "declaration": "law-the_lighter_version_goes_out",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_heavier_later_version_does_not_replace_it",
+            "declaration": "law-a_heavier_later_version_does_not_replace_it",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "on_a_tie_the_later_version_goes_out",
+            "declaration": "law-on_a_tie_the_later_version_goes_out",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_fault_of_fact_outweighs_all_style",
+            "declaration": "law-a_fault_of_fact_outweighs_all_style",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_missing_source_is_a_fault_of_fact",
+            "declaration": "law-a_missing_source_is_a_fault_of_fact",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "a_wrong_relation_is_a_fault_of_fact",
+            "declaration": "law-a_wrong_relation_is_a_fault_of_fact",
+            "readBack": "core",
+            "proof": "generated"
+        },
+        {
+            "law": "giving_a_person_anothers_work_is_a_fault_of_fact",
+            "declaration": "law-giving_a_person_anothers_work_is_a_fault_of_fact",
+            "readBack": "core",
+            "proof": "generated"
+        }
+    ],
+    "clients": [
+        {
+            "file": "desk.antt",
+            "sha256": "661b1d92f891be8c961fcd28ba72ea79cb3adef16055e65a7e460bbded2cde47",
+            "theorems": [
+                "same-self",
+                "law-a_record_bears_out_its_author",
+                "law-a_safe_version_always_brings_one_paper",
+                "law-style_never_costs_the_family_its_paper"
+            ]
+        }
+    ],
+    "clientsManifestSha256": "4502ab558b4c3da8483a9e97b4e0053ab02ffa7702abcf94912b8130869f7fbc",
+    "mutations": {
+        "planSha256": "d3116f641b172e27d63d0da4f2cea030396d421af75c7118421a39057bb67e0f",
+        "results": [
+            {
+                "name": "reject a program lead even on a quiet day",
+                "target": {
+                    "kind": "law",
+                    "law": "on_a_quiet_day_a_program_may_lead"
+                },
+                "kernelSha256": "bd0f8361cc3de4fc398e9056a93af0df17a0558985c3848309a16dd79c68d9b9",
+                "specSha256": "5e02a1464414945c49016347f775a366b03fec591da0af36b9e81eb7acbf4d57",
+                "refuted": [
+                    {
+                        "name": "on_a_quiet_day_a_program_may_lead",
+                        "declName": "law-on_a_quiet_day_a_program_may_lead",
+                        "status": "refuted",
+                        "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.leads_wrongly specs.Program 0 ≡ false`"
+                    }
+                ]
+            }
+        ]
+    },
+    "comparison": null,
+    "wasm": {
+        "binary": "not-requested"
+    },
+    "rattle": "not-run",
+    "binaryEquivalence": "not-proved"
+}

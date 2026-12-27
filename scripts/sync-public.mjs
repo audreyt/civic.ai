@@ -9,6 +9,7 @@ import {
 } from "node:fs";
 import { basename, join, resolve } from "node:path";
 import { stripCssComments } from "./lib/css.mjs";
+import { checkEdition, edition } from "./commitments.mjs";
 
 const PASSTHROUGH = [
     "img",
@@ -25,6 +26,12 @@ const PASSTHROUGH = [
 
 const root = resolve(new URL("..", import.meta.url).pathname);
 const outDir = join(root, "public");
+
+// Check the independently reviewed edition before replacing any public files.
+checkEdition(
+    join(root, "assets", "commitments", edition),
+    "a983b409b186124109f7fc14c47aea3e516869d925e9e5bae49e1b25d71f1c72"
+);
 
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });

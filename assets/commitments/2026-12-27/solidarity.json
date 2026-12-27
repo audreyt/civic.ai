@@ -1,0 +1,592 @@
+{
+    "model": "solidarity",
+    "laws": 23,
+    "targets": [
+        "flood_copied_signature",
+        "agreement_on_another_plan",
+        "dropping_renters_earns_nothing",
+        "files_stay_local",
+        "no_forced_move"
+    ],
+    "compared": 5,
+    "sources": {
+        "kernel.bend": "a6460b308b7efbb3f49e8a8e4ae3158b6dca44de55cda898870f388337c2fb5f",
+        "LAWS.bend": "abc3009dd6b6c883d8da4e83eee7ba61fdacdf3caf9a07b9bb323d3ef8c70f64",
+        "PROOF.bend": "ba10dff78f84ca07fb49a493298a624b72c4d130adfe8210067823f2effc17ad",
+        "mutants/mutations.json": "ad3b5e62fe0c216e7879b90d70cb926e00854d9bdf0331405756c3101fc1f283",
+        "README.md": "6ad52bfdc80f4e46829379e384f1fc1727fe6261ade4f9aec9fb69b7c6169b30",
+        "cases.json": "c597f28a54f2b74ca6414bd9a501ddfb62ab7abf16962ae253059bf07e26138f"
+    },
+    "readBack": "ROUNDTRIP functions=5 equations=27 confirmed=27 core=5 reader=0 laws=23 core_laws=23 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "solidarity",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "a6460b308b7efbb3f49e8a8e4ae3158b6dca44de55cda898870f388337c2fb5f",
+                "LAWS.bend": "abc3009dd6b6c883d8da4e83eee7ba61fdacdf3caf9a07b9bb323d3ef8c70f64"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "a6460b308b7efbb3f49e8a8e4ae3158b6dca44de55cda898870f388337c2fb5f"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "abc3009dd6b6c883d8da4e83eee7ba61fdacdf3caf9a07b9bb323d3ef8c70f64"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "9ee02cba67ba98ba6cb95c6363f99a350595f2c4223f00acaab8ee26b4457835",
+                "bend2rattle.manifest.json": "90f20791f2a8205056450b439c988e8722cca7c2f84cff609342025b5d4d0615",
+                "proofs/Lib.antt": "b81333c867e471033444a162f1b4523535898021cf7dc47808116f185679c4b4",
+                "roundtrip/Back.bend": "aa4cfe7729fe3b027a75dafeb8d432fd32cea085bdbb85a5d16e580d1ace69d4",
+                "roundtrip/LawsCore.bend": "9f2cee6b81b268e3f4f3618c5e934da294be511467ac40e1f5889d1bc2da102c",
+                "roundtrip/Original.bend": "a6460b308b7efbb3f49e8a8e4ae3158b6dca44de55cda898870f388337c2fb5f",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "29e4beea39537ee14ca0b87ff100609f75482145aba2ed93332c16c61cd2b0c7",
+                "src/kernel.rt": "56744fb7080b77eaa6e2df9027e59027da4f48d50ed8e04c83d55c086b36f37f",
+                "src/laws.rt": "af4d68adf63f2bcf5802249c7f3e177695c768de700dd561b196480ddbdd3a5d",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "3a501a29781f31da09d640fdfc1dd0ab77e8b1454a0ab5cb128a10c8765d1f88",
+                "wasm/index.js": "6769f7127e44b3c6ef356efcaf19b24bce355380a4f096ae6d72b18782cdc867",
+                "wasm/kernel.rs": "3c73394f883329bb83f9e1acc1e5ac0bff4f0b19d9365282c5641afdc7521bc4",
+                "wasm/lib.rs": "e120c743b4d2cae2a0690b1d913af363b78eefd0a38d562ae60e191f3f43bc80"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 5,
+            "equations": 27,
+            "confirmed": 27,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "distinct": "core",
+                "joint": "core",
+                "flood": "core",
+                "federate": "core",
+                "portable": "core"
+            },
+            "laws": 23,
+            "lawsCheckedBy": {
+                "renters_first": "core",
+                "owners_first": "core",
+                "matching_endorsements_count": "core",
+                "one_group_cannot_sign_twice": "core",
+                "silent_first": "core",
+                "silent_second": "core",
+                "opposition_first": "core",
+                "opposition_second": "core",
+                "dropping_renters_earns_nothing": "core",
+                "dropping_owners_earns_nothing": "core",
+                "flood_shared_remedy": "core",
+                "flood_copied_signature": "core",
+                "agreement_on_another_plan": "core",
+                "local_veto": "core",
+                "expired_peer": "core",
+                "warn_peers": "core",
+                "files_stay_local": "core",
+                "contacts_stay_local": "core",
+                "unknown_stays_local": "core",
+                "no_forced_move": "core",
+                "choice_alone_is_not_authority": "core",
+                "all_three_must_survive": "core",
+                "chosen_handover_works": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 14,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "renters_first",
+                    "declName": "law-renters_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "owners_first",
+                    "declName": "law-owners_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "matching_endorsements_count",
+                    "declName": "law-matching_endorsements_count",
+                    "status": "proved"
+                },
+                {
+                    "name": "one_group_cannot_sign_twice",
+                    "declName": "law-one_group_cannot_sign_twice",
+                    "status": "proved"
+                },
+                {
+                    "name": "silent_first",
+                    "declName": "law-silent_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "silent_second",
+                    "declName": "law-silent_second",
+                    "status": "proved"
+                },
+                {
+                    "name": "opposition_first",
+                    "declName": "law-opposition_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "opposition_second",
+                    "declName": "law-opposition_second",
+                    "status": "proved"
+                },
+                {
+                    "name": "dropping_renters_earns_nothing",
+                    "declName": "law-dropping_renters_earns_nothing",
+                    "status": "proved"
+                },
+                {
+                    "name": "dropping_owners_earns_nothing",
+                    "declName": "law-dropping_owners_earns_nothing",
+                    "status": "proved"
+                },
+                {
+                    "name": "flood_shared_remedy",
+                    "declName": "law-flood_shared_remedy",
+                    "status": "proved"
+                },
+                {
+                    "name": "flood_copied_signature",
+                    "declName": "law-flood_copied_signature",
+                    "status": "proved"
+                },
+                {
+                    "name": "agreement_on_another_plan",
+                    "declName": "law-agreement_on_another_plan",
+                    "status": "proved"
+                },
+                {
+                    "name": "local_veto",
+                    "declName": "law-local_veto",
+                    "status": "proved"
+                },
+                {
+                    "name": "expired_peer",
+                    "declName": "law-expired_peer",
+                    "status": "proved"
+                },
+                {
+                    "name": "warn_peers",
+                    "declName": "law-warn_peers",
+                    "status": "proved"
+                },
+                {
+                    "name": "files_stay_local",
+                    "declName": "law-files_stay_local",
+                    "status": "proved"
+                },
+                {
+                    "name": "contacts_stay_local",
+                    "declName": "law-contacts_stay_local",
+                    "status": "proved"
+                },
+                {
+                    "name": "unknown_stays_local",
+                    "declName": "law-unknown_stays_local",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_forced_move",
+                    "declName": "law-no_forced_move",
+                    "status": "proved"
+                },
+                {
+                    "name": "choice_alone_is_not_authority",
+                    "declName": "law-choice_alone_is_not_authority",
+                    "status": "proved"
+                },
+                {
+                    "name": "all_three_must_survive",
+                    "declName": "law-all_three_must_survive",
+                    "status": "proved"
+                },
+                {
+                    "name": "chosen_handover_works",
+                    "declName": "law-chosen_handover_works",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "renters_first",
+                "declaration": "law-renters_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "owners_first",
+                "declaration": "law-owners_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "matching_endorsements_count",
+                "declaration": "law-matching_endorsements_count",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "one_group_cannot_sign_twice",
+                "declaration": "law-one_group_cannot_sign_twice",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "silent_first",
+                "declaration": "law-silent_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "silent_second",
+                "declaration": "law-silent_second",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "opposition_first",
+                "declaration": "law-opposition_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "opposition_second",
+                "declaration": "law-opposition_second",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "dropping_renters_earns_nothing",
+                "declaration": "law-dropping_renters_earns_nothing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "dropping_owners_earns_nothing",
+                "declaration": "law-dropping_owners_earns_nothing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "flood_shared_remedy",
+                "declaration": "law-flood_shared_remedy",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "flood_copied_signature",
+                "declaration": "law-flood_copied_signature",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "agreement_on_another_plan",
+                "declaration": "law-agreement_on_another_plan",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "local_veto",
+                "declaration": "law-local_veto",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "expired_peer",
+                "declaration": "law-expired_peer",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "warn_peers",
+                "declaration": "law-warn_peers",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "files_stay_local",
+                "declaration": "law-files_stay_local",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "contacts_stay_local",
+                "declaration": "law-contacts_stay_local",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "unknown_stays_local",
+                "declaration": "law-unknown_stays_local",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_forced_move",
+                "declaration": "law-no_forced_move",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "choice_alone_is_not_authority",
+                "declaration": "law-choice_alone_is_not_authority",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "all_three_must_survive",
+                "declaration": "law-all_three_must_survive",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "chosen_handover_works",
+                "declaration": "law-chosen_handover_works",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "ad3b5e62fe0c216e7879b90d70cb926e00854d9bdf0331405756c3101fc1f283",
+            "results": [
+                {
+                    "name": "count two copies from one group",
+                    "target": {
+                        "kind": "law",
+                        "law": "flood_copied_signature"
+                    },
+                    "kernelSha256": "83f053f80743fec411c658fbb30dbd59cea6623ec6ea498c14fb654ae1cb5b96",
+                    "specSha256": "e6ed7d9507c21aab11ffa96c20bd28c4acf000ebbb5c630ce9ef85d829607d43",
+                    "refuted": [
+                        {
+                            "name": "one_group_cannot_sign_twice",
+                            "declName": "law-one_group_cannot_sign_twice",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.joint b2r_arg0 (specs.MkReturn true true (specs.Endorse b2r_arg1 b2r_arg2) (specs.Endorse b2r_arg1 b2r_arg3)) ≡ false`, at `specs.joint b2r_arg0 (specs.MkReturn true true (specs.Endorse b2r_arg1 b2r_arg2) (specs.Endorse b2r_arg1 b2r_arg3))` = `true`, `b2r_arg1` = `specs.Renters`, `specs.distinct b2r_arg1 b2r_arg1` = `true`, `compare b2r_arg2 b2r_arg0` = `eq`, `eqb b2r_arg2 b2r_arg0` = `true`, `compare b2r_arg3 b2r_arg0` = `eq`, `eqb b2r_arg3 b2r_arg0` = `true`, `eqb b2r_arg2 b2r_arg0 && eqb b2r_arg3 b2r_arg0` = `true`, `b2r_arg2` = `0`, `b2r_arg0` = `0`, `b2r_arg3` = `0`, `elim b2r_arg1 as (λ x. Bool) [ specs.Renters ↦ true | specs.Owners ↦ true ]` = `true` (to paste this, add: from Prim.Native.Nat use compare, eq)"
+                        },
+                        {
+                            "name": "flood_copied_signature",
+                            "declName": "law-flood_copied_signature",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.flood true false 1 ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "compare signatures only to each other",
+                    "target": {
+                        "kind": "law",
+                        "law": "agreement_on_another_plan"
+                    },
+                    "kernelSha256": "ea590695c092ee62930a4fa306652d3b9f0e83a314fc8c757b30e37a39c75923",
+                    "specSha256": "b27f5d5805c8eb4b3e98ef60ea9f5df435defbf9142504cdc7c3221b3beae0cb",
+                    "refuted": [
+                        {
+                            "name": "renters_first",
+                            "declName": "law-renters_first",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.joint b2r_arg0 (specs.MkReturn true true (specs.Endorse specs.Renters b2r_arg1) (specs.Endorse specs.Owners b2r_arg2)) ≡ eqb b2r_arg1 b2r_arg0 && eqb b2r_arg2 b2r_arg0`, at `specs.joint b2r_arg0 (specs.MkReturn true true (specs.Endorse specs.Renters b2r_arg1) (specs.Endorse specs.Owners b2r_arg2))` = `true`, `eqb b2r_arg1 b2r_arg0 && eqb b2r_arg2 b2r_arg0` = `false`, `b2r_arg1` = `1`, `b2r_arg2` = `1`, `compare b2r_arg1 b2r_arg2` = `eq`, `eqb b2r_arg1 b2r_arg0` = `false`, `eqb b2r_arg2 b2r_arg0` = `false`, `b2r_arg0` = `0` (to paste this, add: from Prim.Native.Nat use compare, eq)"
+                        },
+                        {
+                            "name": "owners_first",
+                            "declName": "law-owners_first",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.joint b2r_arg0 (specs.MkReturn true true (specs.Endorse specs.Owners b2r_arg1) (specs.Endorse specs.Renters b2r_arg2)) ≡ eqb b2r_arg1 b2r_arg0 && eqb b2r_arg2 b2r_arg0`, at `specs.joint b2r_arg0 (specs.MkReturn true true (specs.Endorse specs.Owners b2r_arg1) (specs.Endorse specs.Renters b2r_arg2))` = `true`, `eqb b2r_arg1 b2r_arg0 && eqb b2r_arg2 b2r_arg0` = `false`, `b2r_arg1` = `1`, `b2r_arg2` = `1`, `compare b2r_arg1 b2r_arg2` = `eq`, `eqb b2r_arg1 b2r_arg0` = `false`, `eqb b2r_arg2 b2r_arg0` = `false`, `b2r_arg0` = `0` (to paste this, add: from Prim.Native.Nat use compare, eq)"
+                        },
+                        {
+                            "name": "agreement_on_another_plan",
+                            "declName": "law-agreement_on_another_plan",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.joint 1 (specs.MkReturn true true (specs.Endorse specs.Renters 2) (specs.Endorse specs.Owners 2)) ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "keep counting after removing renters from the roll",
+                    "target": {
+                        "kind": "law",
+                        "law": "dropping_renters_earns_nothing"
+                    },
+                    "kernelSha256": "2c015acda2f0fed713594c574a3f77f9c50954ef92f01c4e634d7501989aedcf",
+                    "specSha256": "ff7ee5f6129be3fd83b2b475f5a776a572ab06d77f0d4f287189dcc82de0aeab",
+                    "refuted": [
+                        {
+                            "name": "dropping_renters_earns_nothing",
+                            "declName": "law-dropping_renters_earns_nothing",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.joint b2r_arg0 (specs.MkReturn false b2r_arg1 b2r_arg2 b2r_arg3) ≡ false`, at `specs.joint b2r_arg0 (specs.MkReturn false b2r_arg1 b2r_arg2 b2r_arg3)` = `true`, `b2r_arg1` = `true`, `b2r_arg2` = `specs.Endorse specs.Renters 0`, `b2r_arg3` = `specs.Endorse specs.Owners 0`, `b2r_arg0` = `0`, and 1 more terms"
+                        }
+                    ]
+                },
+                {
+                    "name": "accept a case file on the warning channel",
+                    "target": {
+                        "kind": "law",
+                        "law": "files_stay_local"
+                    },
+                    "kernelSha256": "10397eaf902d27602cf34fdec70f0890d6dc62c5625701679af063177cce2a75",
+                    "specSha256": "88255eecf6440dae3121547e0b3076f8a948ee7a302ae87506493b3e37ba1e2c",
+                    "refuted": [
+                        {
+                            "name": "files_stay_local",
+                            "declName": "law-files_stay_local",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.federate true true specs.CaseFile ≡ specs.Withhold`"
+                        }
+                    ]
+                },
+                {
+                    "name": "move complete records without a choice",
+                    "target": {
+                        "kind": "law",
+                        "law": "no_forced_move"
+                    },
+                    "kernelSha256": "b26d1213d23ec78dd6bebd5b22daccbd1778f388c5e128e0a3cea8678cd71507",
+                    "specSha256": "09ca4d7fc7027050cc7564061d714bd6da9d5fc3999e11fd999cb13925139839",
+                    "refuted": [
+                        {
+                            "name": "no_forced_move",
+                            "declName": "law-no_forced_move",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.portable false b2r_arg0 b2r_arg1 ≡ false`, at `specs.portable false b2r_arg0 b2r_arg1` = `true`, `b2r_arg0` = `true`, `b2r_arg1` = `specs.MkRecovery true true true`, and 1 more terms"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "c597f28a54f2b74ca6414bd9a501ddfb62ab7abf16962ae253059bf07e26138f",
+            "results": [
+                {
+                    "fn": "flood",
+                    "args": [true, true, 1],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [true, false, 1],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [true, true, 0],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [true, true, 2],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [false, true, 1],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "30cdba564dc10511d0ef38b1ccab1f8c7150dd3744d36d129a8da6822a44b81f",
+            "exported": ["distinct", "joint", "flood", "federate", "portable"],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

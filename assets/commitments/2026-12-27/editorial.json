@@ -1,0 +1,793 @@
+{
+    "model": "editorial",
+    "laws": 49,
+    "targets": [
+        "a_general_grant_cannot_rewrite_an_extendable_lock",
+        "five_still_fits",
+        "a_broken_section_costs_thirteen_at_twelve"
+    ],
+    "compared": 0,
+    "sources": {
+        "kernel.bend": "f9c2678c606705b6a5ce9802ee53062626add0b753b92968690e5471796497b2",
+        "LAWS.bend": "fce7fb02410e429fe3f04b198bd6e74b531413171c5895cca29c0b60f9480723",
+        "PROOF.bend": "41b287d8a7b7b0f1232895d869f5f3caf8da15fb9258510202692cc689925ede",
+        "mutants/mutations.json": "b1baaf787ba9add3072085110be72426383efced8a0c6cc60f0b037dbcf26a4a",
+        "README.md": "81183d631c868eb152e7138b8b59f58444be454214d1d94b26f2021fb66a426b"
+    },
+    "readBack": "ROUNDTRIP functions=9 equations=26 confirmed=26 core=9 reader=0 laws=49 core_laws=49 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "editorial",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "f9c2678c606705b6a5ce9802ee53062626add0b753b92968690e5471796497b2",
+                "LAWS.bend": "fce7fb02410e429fe3f04b198bd6e74b531413171c5895cca29c0b60f9480723"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "f9c2678c606705b6a5ce9802ee53062626add0b753b92968690e5471796497b2"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "fce7fb02410e429fe3f04b198bd6e74b531413171c5895cca29c0b60f9480723"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "eb375394105edcc94fc190a840e6d8496cfc1ab774de6a7a2d06fff3a31e3e36",
+                "bend2rattle.manifest.json": "e606a63bbbf7e83233c5fbc8286696bd854a8966335560715cf39c0b7c2b6eae",
+                "proofs/Lib.antt": "d1c3fb59120798c820209f2e888679a3f2557a77d69c8d733dfb795e041f3394",
+                "roundtrip/Back.bend": "7c8fad54b86886c615502f96ae03ce1480f4cdea8729e9ee859b04a63c90ba12",
+                "roundtrip/LawsCore.bend": "5260c34d3c25165ac9658e89504438031fb9ca9750db6068b8df375e10830acd",
+                "roundtrip/Original.bend": "f9c2678c606705b6a5ce9802ee53062626add0b753b92968690e5471796497b2",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "cba4b287e6c65937a529a552828281156a306aeb4a61904f7ba708e328fd1f2c",
+                "src/kernel.rt": "fa9cdf0bd8af9c7d581e55fc169dc9dc21afcce33e21ee6fc1439283d18c982b",
+                "src/laws.rt": "e68b6080c5142aa2ff1805a394e5494b3f06cec864ce30308994cee7ea57996a",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 9,
+            "equations": 26,
+            "confirmed": 26,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "edit_right": "core",
+                "wording": "core",
+                "feature_seat": "core",
+                "place": "core",
+                "assign": "core",
+                "digest": "core",
+                "obligation": "core",
+                "review": "core",
+                "weight": "core"
+            },
+            "laws": 49,
+            "lawsCheckedBy": {
+                "locked_without_extension_preserves": "core",
+                "locked_extension_only_appends": "core",
+                "a_general_grant_cannot_rewrite_an_extendable_lock": "core",
+                "an_unlocked_slot_still_needs_a_write_grant": "core",
+                "an_unlocked_write_grant_can_replace": "core",
+                "submission_without_reword_grant_is_exact": "core",
+                "submission_with_reword_grant_allows_copy": "core",
+                "ordinary_reporting_is_not_a_submission": "core",
+                "wire_never_fills_a_feature_hole": "core",
+                "a_circle_lead_takes_priority": "core",
+                "a_related_report_can_open": "core",
+                "a_weak_circle_story_stays_a_brief": "core",
+                "a_weak_related_story_returns_to_the_digest": "core",
+                "independent_circle_reporting_can_take_second": "core",
+                "independent_related_reporting_can_take_second": "core",
+                "occupied_features_preserve_the_brief_destination": "core",
+                "failed_admission_has_no_seat": "core",
+                "a_permission_flag_cannot_promote_a_private_or_unknown_source": "core",
+                "a_current_service_keeps_its_own_column": "core",
+                "an_undated_dispatch_cannot_take_any_seat": "core",
+                "an_eligible_dated_dispatch_uses_the_pitch_rule": "core",
+                "zero_is_short": "core",
+                "one_is_short": "core",
+                "two_is_short": "core",
+                "three_opens_the_digest": "core",
+                "four_is_in_range": "core",
+                "five_still_fits": "core",
+                "six_and_every_larger_digest_is_excess": "core",
+                "a_deed_claim_needs_a_joint_source": "core",
+                "supported_credit_clears": "core",
+                "no_deed_claim_needs_no_credit": "core",
+                "a_due_photo_must_be_in_its_own_item": "core",
+                "the_due_photo_in_place_clears": "core",
+                "no_photo_due_is_not_a_missing_photo": "core",
+                "an_applicable_notice_cannot_hide_in_a_fold": "core",
+                "naming_the_notice_in_open_copy_clears": "core",
+                "an_inapplicable_notice_is_not_required": "core",
+                "a_section_inside_another_is_broken": "core",
+                "a_sibling_section_clears": "core",
+                "circle_news_needs_a_visible_origin": "core",
+                "circle_news_with_an_origin_clears": "core",
+                "other_news_has_no_circle_origin_obligation": "core",
+                "unsupported_credit_costs_more_than_all_styles": "core",
+                "broken_structure_costs_more_than_all_styles": "core",
+                "a_missing_companion_is_one_style_finding": "core",
+                "a_fold_only_notice_is_one_style_finding": "core",
+                "unplaced_news_is_one_style_finding": "core",
+                "a_clear_observation_adds_no_weight": "core",
+                "a_broken_section_costs_thirteen_at_twelve": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 24,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "locked_without_extension_preserves",
+                    "declName": "law-locked_without_extension_preserves",
+                    "status": "proved"
+                },
+                {
+                    "name": "locked_extension_only_appends",
+                    "declName": "law-locked_extension_only_appends",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_general_grant_cannot_rewrite_an_extendable_lock",
+                    "declName": "law-a_general_grant_cannot_rewrite_an_extendable_lock",
+                    "status": "proved"
+                },
+                {
+                    "name": "an_unlocked_slot_still_needs_a_write_grant",
+                    "declName": "law-an_unlocked_slot_still_needs_a_write_grant",
+                    "status": "proved"
+                },
+                {
+                    "name": "an_unlocked_write_grant_can_replace",
+                    "declName": "law-an_unlocked_write_grant_can_replace",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_without_reword_grant_is_exact",
+                    "declName": "law-submission_without_reword_grant_is_exact",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_with_reword_grant_allows_copy",
+                    "declName": "law-submission_with_reword_grant_allows_copy",
+                    "status": "proved"
+                },
+                {
+                    "name": "ordinary_reporting_is_not_a_submission",
+                    "declName": "law-ordinary_reporting_is_not_a_submission",
+                    "status": "proved"
+                },
+                {
+                    "name": "wire_never_fills_a_feature_hole",
+                    "declName": "law-wire_never_fills_a_feature_hole",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_circle_lead_takes_priority",
+                    "declName": "law-a_circle_lead_takes_priority",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_related_report_can_open",
+                    "declName": "law-a_related_report_can_open",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_weak_circle_story_stays_a_brief",
+                    "declName": "law-a_weak_circle_story_stays_a_brief",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_weak_related_story_returns_to_the_digest",
+                    "declName": "law-a_weak_related_story_returns_to_the_digest",
+                    "status": "proved"
+                },
+                {
+                    "name": "independent_circle_reporting_can_take_second",
+                    "declName": "law-independent_circle_reporting_can_take_second",
+                    "status": "proved"
+                },
+                {
+                    "name": "independent_related_reporting_can_take_second",
+                    "declName": "law-independent_related_reporting_can_take_second",
+                    "status": "proved"
+                },
+                {
+                    "name": "occupied_features_preserve_the_brief_destination",
+                    "declName": "law-occupied_features_preserve_the_brief_destination",
+                    "status": "proved"
+                },
+                {
+                    "name": "failed_admission_has_no_seat",
+                    "declName": "law-failed_admission_has_no_seat",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_permission_flag_cannot_promote_a_private_or_unknown_source",
+                    "declName": "law-a_permission_flag_cannot_promote_a_private_or_unknown_source",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_current_service_keeps_its_own_column",
+                    "declName": "law-a_current_service_keeps_its_own_column",
+                    "status": "proved"
+                },
+                {
+                    "name": "an_undated_dispatch_cannot_take_any_seat",
+                    "declName": "law-an_undated_dispatch_cannot_take_any_seat",
+                    "status": "proved"
+                },
+                {
+                    "name": "an_eligible_dated_dispatch_uses_the_pitch_rule",
+                    "declName": "law-an_eligible_dated_dispatch_uses_the_pitch_rule",
+                    "status": "proved"
+                },
+                {
+                    "name": "zero_is_short",
+                    "declName": "law-zero_is_short",
+                    "status": "proved"
+                },
+                {
+                    "name": "one_is_short",
+                    "declName": "law-one_is_short",
+                    "status": "proved"
+                },
+                {
+                    "name": "two_is_short",
+                    "declName": "law-two_is_short",
+                    "status": "proved"
+                },
+                {
+                    "name": "three_opens_the_digest",
+                    "declName": "law-three_opens_the_digest",
+                    "status": "proved"
+                },
+                {
+                    "name": "four_is_in_range",
+                    "declName": "law-four_is_in_range",
+                    "status": "proved"
+                },
+                {
+                    "name": "five_still_fits",
+                    "declName": "law-five_still_fits",
+                    "status": "proved"
+                },
+                {
+                    "name": "six_and_every_larger_digest_is_excess",
+                    "declName": "law-six_and_every_larger_digest_is_excess",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_deed_claim_needs_a_joint_source",
+                    "declName": "law-a_deed_claim_needs_a_joint_source",
+                    "status": "proved"
+                },
+                {
+                    "name": "supported_credit_clears",
+                    "declName": "law-supported_credit_clears",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_deed_claim_needs_no_credit",
+                    "declName": "law-no_deed_claim_needs_no_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_due_photo_must_be_in_its_own_item",
+                    "declName": "law-a_due_photo_must_be_in_its_own_item",
+                    "status": "proved"
+                },
+                {
+                    "name": "the_due_photo_in_place_clears",
+                    "declName": "law-the_due_photo_in_place_clears",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_photo_due_is_not_a_missing_photo",
+                    "declName": "law-no_photo_due_is_not_a_missing_photo",
+                    "status": "proved"
+                },
+                {
+                    "name": "an_applicable_notice_cannot_hide_in_a_fold",
+                    "declName": "law-an_applicable_notice_cannot_hide_in_a_fold",
+                    "status": "proved"
+                },
+                {
+                    "name": "naming_the_notice_in_open_copy_clears",
+                    "declName": "law-naming_the_notice_in_open_copy_clears",
+                    "status": "proved"
+                },
+                {
+                    "name": "an_inapplicable_notice_is_not_required",
+                    "declName": "law-an_inapplicable_notice_is_not_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_section_inside_another_is_broken",
+                    "declName": "law-a_section_inside_another_is_broken",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_sibling_section_clears",
+                    "declName": "law-a_sibling_section_clears",
+                    "status": "proved"
+                },
+                {
+                    "name": "circle_news_needs_a_visible_origin",
+                    "declName": "law-circle_news_needs_a_visible_origin",
+                    "status": "proved"
+                },
+                {
+                    "name": "circle_news_with_an_origin_clears",
+                    "declName": "law-circle_news_with_an_origin_clears",
+                    "status": "proved"
+                },
+                {
+                    "name": "other_news_has_no_circle_origin_obligation",
+                    "declName": "law-other_news_has_no_circle_origin_obligation",
+                    "status": "proved"
+                },
+                {
+                    "name": "unsupported_credit_costs_more_than_all_styles",
+                    "declName": "law-unsupported_credit_costs_more_than_all_styles",
+                    "status": "proved"
+                },
+                {
+                    "name": "broken_structure_costs_more_than_all_styles",
+                    "declName": "law-broken_structure_costs_more_than_all_styles",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_missing_companion_is_one_style_finding",
+                    "declName": "law-a_missing_companion_is_one_style_finding",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_fold_only_notice_is_one_style_finding",
+                    "declName": "law-a_fold_only_notice_is_one_style_finding",
+                    "status": "proved"
+                },
+                {
+                    "name": "unplaced_news_is_one_style_finding",
+                    "declName": "law-unplaced_news_is_one_style_finding",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_clear_observation_adds_no_weight",
+                    "declName": "law-a_clear_observation_adds_no_weight",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_broken_section_costs_thirteen_at_twelve",
+                    "declName": "law-a_broken_section_costs_thirteen_at_twelve",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "locked_without_extension_preserves",
+                "declaration": "law-locked_without_extension_preserves",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "locked_extension_only_appends",
+                "declaration": "law-locked_extension_only_appends",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_general_grant_cannot_rewrite_an_extendable_lock",
+                "declaration": "law-a_general_grant_cannot_rewrite_an_extendable_lock",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "an_unlocked_slot_still_needs_a_write_grant",
+                "declaration": "law-an_unlocked_slot_still_needs_a_write_grant",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "an_unlocked_write_grant_can_replace",
+                "declaration": "law-an_unlocked_write_grant_can_replace",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_without_reword_grant_is_exact",
+                "declaration": "law-submission_without_reword_grant_is_exact",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_with_reword_grant_allows_copy",
+                "declaration": "law-submission_with_reword_grant_allows_copy",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "ordinary_reporting_is_not_a_submission",
+                "declaration": "law-ordinary_reporting_is_not_a_submission",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "wire_never_fills_a_feature_hole",
+                "declaration": "law-wire_never_fills_a_feature_hole",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_circle_lead_takes_priority",
+                "declaration": "law-a_circle_lead_takes_priority",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_related_report_can_open",
+                "declaration": "law-a_related_report_can_open",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_weak_circle_story_stays_a_brief",
+                "declaration": "law-a_weak_circle_story_stays_a_brief",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_weak_related_story_returns_to_the_digest",
+                "declaration": "law-a_weak_related_story_returns_to_the_digest",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "independent_circle_reporting_can_take_second",
+                "declaration": "law-independent_circle_reporting_can_take_second",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "independent_related_reporting_can_take_second",
+                "declaration": "law-independent_related_reporting_can_take_second",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "occupied_features_preserve_the_brief_destination",
+                "declaration": "law-occupied_features_preserve_the_brief_destination",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "failed_admission_has_no_seat",
+                "declaration": "law-failed_admission_has_no_seat",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_permission_flag_cannot_promote_a_private_or_unknown_source",
+                "declaration": "law-a_permission_flag_cannot_promote_a_private_or_unknown_source",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_current_service_keeps_its_own_column",
+                "declaration": "law-a_current_service_keeps_its_own_column",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "an_undated_dispatch_cannot_take_any_seat",
+                "declaration": "law-an_undated_dispatch_cannot_take_any_seat",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "an_eligible_dated_dispatch_uses_the_pitch_rule",
+                "declaration": "law-an_eligible_dated_dispatch_uses_the_pitch_rule",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "zero_is_short",
+                "declaration": "law-zero_is_short",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "one_is_short",
+                "declaration": "law-one_is_short",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "two_is_short",
+                "declaration": "law-two_is_short",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "three_opens_the_digest",
+                "declaration": "law-three_opens_the_digest",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "four_is_in_range",
+                "declaration": "law-four_is_in_range",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "five_still_fits",
+                "declaration": "law-five_still_fits",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "six_and_every_larger_digest_is_excess",
+                "declaration": "law-six_and_every_larger_digest_is_excess",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_deed_claim_needs_a_joint_source",
+                "declaration": "law-a_deed_claim_needs_a_joint_source",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "supported_credit_clears",
+                "declaration": "law-supported_credit_clears",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_deed_claim_needs_no_credit",
+                "declaration": "law-no_deed_claim_needs_no_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_due_photo_must_be_in_its_own_item",
+                "declaration": "law-a_due_photo_must_be_in_its_own_item",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "the_due_photo_in_place_clears",
+                "declaration": "law-the_due_photo_in_place_clears",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_photo_due_is_not_a_missing_photo",
+                "declaration": "law-no_photo_due_is_not_a_missing_photo",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "an_applicable_notice_cannot_hide_in_a_fold",
+                "declaration": "law-an_applicable_notice_cannot_hide_in_a_fold",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "naming_the_notice_in_open_copy_clears",
+                "declaration": "law-naming_the_notice_in_open_copy_clears",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "an_inapplicable_notice_is_not_required",
+                "declaration": "law-an_inapplicable_notice_is_not_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_section_inside_another_is_broken",
+                "declaration": "law-a_section_inside_another_is_broken",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_sibling_section_clears",
+                "declaration": "law-a_sibling_section_clears",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "circle_news_needs_a_visible_origin",
+                "declaration": "law-circle_news_needs_a_visible_origin",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "circle_news_with_an_origin_clears",
+                "declaration": "law-circle_news_with_an_origin_clears",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "other_news_has_no_circle_origin_obligation",
+                "declaration": "law-other_news_has_no_circle_origin_obligation",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "unsupported_credit_costs_more_than_all_styles",
+                "declaration": "law-unsupported_credit_costs_more_than_all_styles",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "broken_structure_costs_more_than_all_styles",
+                "declaration": "law-broken_structure_costs_more_than_all_styles",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_missing_companion_is_one_style_finding",
+                "declaration": "law-a_missing_companion_is_one_style_finding",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_fold_only_notice_is_one_style_finding",
+                "declaration": "law-a_fold_only_notice_is_one_style_finding",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "unplaced_news_is_one_style_finding",
+                "declaration": "law-unplaced_news_is_one_style_finding",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_clear_observation_adds_no_weight",
+                "declaration": "law-a_clear_observation_adds_no_weight",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_broken_section_costs_thirteen_at_twelve",
+                "declaration": "law-a_broken_section_costs_thirteen_at_twelve",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "b1baaf787ba9add3072085110be72426383efced8a0c6cc60f0b037dbcf26a4a",
+            "results": [
+                {
+                    "name": "let a general write grant override an extendable lock",
+                    "target": {
+                        "kind": "law",
+                        "law": "a_general_grant_cannot_rewrite_an_extendable_lock"
+                    },
+                    "kernelSha256": "359bd4e89108698a6ef855bda8f3ced11dd9b65345f842b1c81380d996542306",
+                    "specSha256": "bdee95ba78e6010ad77ea453c94e1f24b94809572dacd9a1819c042ccc4c4182",
+                    "refuted": [
+                        {
+                            "name": "locked_without_extension_preserves",
+                            "declName": "law-locked_without_extension_preserves",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.edit_right true false b2r_arg0 ≡ specs.Preserve`, at `specs.edit_right true false b2r_arg0` = `specs.Replace`, `b2r_arg0` = `true`"
+                        },
+                        {
+                            "name": "locked_extension_only_appends",
+                            "declName": "law-locked_extension_only_appends",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.edit_right true true b2r_arg0 ≡ specs.AppendOnly`, at `specs.edit_right true true b2r_arg0` = `specs.Replace`, `b2r_arg0` = `true`"
+                        },
+                        {
+                            "name": "a_general_grant_cannot_rewrite_an_extendable_lock",
+                            "declName": "law-a_general_grant_cannot_rewrite_an_extendable_lock",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.edit_right true true true ≡ specs.AppendOnly`"
+                        }
+                    ]
+                },
+                {
+                    "name": "turn away a full five-item digest",
+                    "target": {
+                        "kind": "law",
+                        "law": "five_still_fits"
+                    },
+                    "kernelSha256": "c4c1e519f19c4ba7ab95c67afa498863d8135b870aaecfe637ff5e92714cfa15",
+                    "specSha256": "1e7196abe626d0ba6863eb1ea472e2b2bb0e68d83f58769d884b21c0468d362b",
+                    "refuted": [
+                        {
+                            "name": "five_still_fits",
+                            "declName": "law-five_still_fits",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.digest 5 ≡ specs.InRange`"
+                        }
+                    ]
+                },
+                {
+                    "name": "price a broken section as a style fault",
+                    "target": {
+                        "kind": "law",
+                        "law": "a_broken_section_costs_thirteen_at_twelve"
+                    },
+                    "kernelSha256": "8d4bb9b0e3a6f7219f33fcbfb175e17267897ed48c0c9aa4ac2de46927d6df0e",
+                    "specSha256": "3c7fce5ec1905d29b9ae76f2fde6826b19330a40be29a8f7f672d6e19f98338c",
+                    "refuted": [
+                        {
+                            "name": "broken_structure_costs_more_than_all_styles",
+                            "declName": "law-broken_structure_costs_more_than_all_styles",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.weight specs.BrokenSection b2r_arg0 ≡ b2r_arg0 + 1`, at `b2r_arg0` = `1`"
+                        },
+                        {
+                            "name": "a_broken_section_costs_thirteen_at_twelve",
+                            "declName": "law-a_broken_section_costs_thirteen_at_twelve",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.weight (specs.review (specs.Section true)) 12 ≡ 13`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": null,
+        "wasm": {
+            "binary": "not-requested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

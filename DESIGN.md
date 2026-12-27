@@ -263,6 +263,14 @@ Every page keeps the shared anatomy (§7.1). Distinctive organs only, per page:
 
 ## 11. Component language
 
+**Check a promise.** Each flood case, the inspection tag in Pack 3, Measures,
+Kami setup and _Inside the Kami_ use the existing instrument card with a
+native disclosure. A question stays visible. The disclosure gives a failure
+case, a check that requires a person and the evidence. It works by keyboard
+and without script. The dated checks travel as static files under
+`assets/commitments/`; no reader data or proof service is involved. A new
+edition gets a new directory. Old links and paragraph numbers remain usable.
+
 1. **Gist card** (evolves `in-short`): `--surface` card, 4 px radius, "In short/簡單講" label in machinery voice, reading time. Unchanged in role; retyped and re-grounded. Pages that are consulted rather than read through (FAQ, Glossary, Sources) set `reading_time: false` and show no figure: "75 min read" above a reference page tells a newcomer to leave.
 2. **Links**: prose links are moss and underlined (`text-underline-offset: 3px`), with a visited cue (long documents deserve one) and a small machinery-voiced ↗ on external links. Navigation, card links and institutional bands use their own legible link treatment.
 3. **Buttons**: primary reading actions ("Read the manifesto") are outlined, lightly rounded links in the machinery voice. Copy buttons are squared; category filters are pills in a flush bar; contest actions remain underlined text links. Never a gradient, never a shadowed CTA.

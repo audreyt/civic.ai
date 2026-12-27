@@ -6537,6 +6537,48 @@ html[data-theme="dark"] .record-zone .record-eval--fail {
     display: inline-block;
     scroll-margin-top: 2rem;
 }
+.promise {
+    overflow-wrap: anywhere;
+}
+main .promise > p:first-child:has(> strong:first-child),
+main .promise summary + p:has(> strong:first-child) {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+}
+.promise p:has(> a:only-child),
+.promise details > p:last-child {
+    line-height: 1.8;
+}
+.promise code {
+    white-space: normal;
+}
+.promise summary {
+    min-height: 2.75rem;
+    padding-block: 0.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--moss);
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+.promise summary:focus-visible {
+    outline: 2px solid var(--moss);
+    outline-offset: 3px;
+}
+.promise > :last-child,
+.promise details > :last-child {
+    margin-bottom: 0;
+}
+.promise :is(li, p) + p {
+    margin-top: 1em;
+}
+@media print {
+    .promise details::details-content {
+        content-visibility: visible;
+    }
+}
 .instrument-card__specs {
     display: grid;
     grid-template-columns: 1fr;

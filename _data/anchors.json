@@ -888,7 +888,7 @@
             },
             {
                 "id": "p31",
-                "hash": "8cfcc1371d5e",
+                "hash": "6d3ee71738a7",
                 "text": "Audit before general. Conduct independent audit of evals, logs, and guardrails; publish an attested report with the veri"
             },
             {
@@ -4793,8 +4793,8 @@
             },
             {
                 "id": "p31",
-                "hash": "7849d46f6bec",
-                "text": "全面發布前稽核。 評測、日誌和防護措施的獨立稽核；公布經證明的報告，並附上經驗證的執行率：被抽查的決策中，通過護欄且具備可用軌跡的比例。"
+                "hash": "f6bd3a96b9fd",
+                "text": "全面發布前稽核。 評測、日誌和防護措施的獨立稽核；公布經證明的報告，並附上經驗證的執行率：被抽查的決策中，通過護欄、具備可用軌跡，且未超出議定發布界限的比例。"
             },
             {
                 "id": "p32",

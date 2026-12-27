@@ -168,6 +168,16 @@ distribution.
 **It cannot prevent capture.** The same truthful specialist can serve a
 democracy, a monopoly or an authoritarian state. Governance determines which.
 
+<aside class="instrument-card promise" data-pack="6" data-commitment="kami">
+<p><strong>Try a handover.</strong> One Kami can read a private note. Another can publish a bulletin. A coordinator asks the first to summarise the note for the second. Who gave permission to publish it?</p>
+<details><summary>Check the whole chain</summary>
+<p>Neither permission covers that journey. Check the information allowed to cross the boundary, the mandate of the coordinator and the brake on the whole chain. Keep “someone said this” distinct from “this has been verified”. A second model repeating the sentence supplies no new evidence.</p>
+<p>A listener can accept a proposed meaning without granting the speaker power to act. The <a href="/assets/commitments/2026-12-27/kami.txt">reference rules</a> concern bounded exchanges. They do not prove model honesty, convergence in a community, or the legitimacy of the people at the table. They are not a deployed coordinator.</p>
+<p>Try a <a href="/assets/commitments/2026-12-27/mathlib.txt">two-state example</a>. Each side offers a number of units. Both transfer the smaller offer. The flows balance even if both offer zero. Balance alone cannot tell us that anyone spoke. A second proof shows why one particular cost of disagreement cannot be split into two individual costs.</p>
+<p><a href="/assets/commitments/2026-12-27/kami.json">Inspect the receipt</a> · <a href="/3/#a-closing-image-the-bridge-with-inspection-tags">Replay the checks</a></p>
+</details>
+</aside>
+
 ## The Kami of Care
 
 Put the pieces together and a plausible technical setup comes into view:

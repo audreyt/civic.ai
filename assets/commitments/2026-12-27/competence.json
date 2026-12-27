@@ -1,0 +1,684 @@
+{
+    "model": "competence",
+    "laws": 28,
+    "targets": [
+        "geographic_balance_required",
+        "one_appeal_over_stops_the_waiver",
+        "nine_of_ten"
+    ],
+    "compared": 6,
+    "sources": {
+        "kernel.bend": "e0314d234f292e14539d048697798bf672ea1c2be75f4aafd4f9fb37834cff86",
+        "LAWS.bend": "2a3dd972369a1a0047456af72521a97a3c7b8a65c081028e1b1548de71580c82",
+        "PROOF.bend": "531f7b0cc97fa91916bf033c12fd9cf2e69567059dba80c4bd4f6cbb1b9d0f9a",
+        "mutants/mutations.json": "9e2f9fbc01a98259425bfafc4b1cde56e9fe473665788830cc7dc4e02d46d9dc",
+        "README.md": "41240ad1d627e96325c7df2297ac079b15898b588582b7e8856f99e10f5a733f",
+        "clients/clients.json": "fa7b0bbc8177bd5f00aa9bd9d9cf5d40f7a9786453062cecee025daa3bb76f46",
+        "clients/slot.antt": "3687affc4ffc4ef7743bfaa335adfabb52b464c9bd36995fec4c643064bee113",
+        "cases.json": "2c47113e4977fddeca47bce8ed0b2bc019ab2638d65d2ebbcc92ca7b0a81dd7e"
+    },
+    "readBack": "ROUNDTRIP functions=10 equations=34 confirmed=34 core=10 reader=0 laws=28 core_laws=28 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "competence",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "e0314d234f292e14539d048697798bf672ea1c2be75f4aafd4f9fb37834cff86",
+                "LAWS.bend": "2a3dd972369a1a0047456af72521a97a3c7b8a65c081028e1b1548de71580c82"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "e0314d234f292e14539d048697798bf672ea1c2be75f4aafd4f9fb37834cff86"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "2a3dd972369a1a0047456af72521a97a3c7b8a65c081028e1b1548de71580c82"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "031c9cd741359b5141a373f3491a79c2fe97531a269867e8ec94c22713464d0b",
+                "bend2rattle.manifest.json": "cf9e095fc1cc5c996f356795d36db43a670a76ef71a6eaeb1057fa2edbc21a48",
+                "proofs/Invariants.antt": "154cbbca0ef4a7e15648563a74f484c8bd3e81fec147548abeee079f66638897",
+                "proofs/Lib.antt": "bc87ef1701364235a841dc4ee1ac78724bd7483f8eeb43183c81518a3d4ea402",
+                "roundtrip/Back.bend": "03838c01922a4ab115778fa6fd0df0c7eb7fa452f2d757a8d84519be6e0d5b30",
+                "roundtrip/LawsCore.bend": "7715bdf5b36a38f08d9951b4c90ae0d8615f8cbff20bc01512e6ea1a449030f5",
+                "roundtrip/Original.bend": "e0314d234f292e14539d048697798bf672ea1c2be75f4aafd4f9fb37834cff86",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "c297faff9fe0003509c84b2c15c479268facfb17cf9163ba6810106d5abe2d4e",
+                "src/kernel.rt": "f4bfda51188346ce90857b36f83f62962c05a0be3e3dd8d8c03b32ad168db953",
+                "src/laws.rt": "28ef2b955a8696f6f42dbb1786680e3990f9406e599da908b657dc47c6073fa8",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "915809d35f746ab5ab7b2063e29f1eb9f620c7a5477908fa1c7d02a1e6ca717a",
+                "wasm/index.js": "e2543f2fcb8b41772da09b5731fc63ce2c2e2397a90f3feee6ed9c82def04a1c",
+                "wasm/kernel.rs": "8ea09623f6f841f2b66005f259f19f3a93a445a2defeb0fe7bfbbccc2ee184e4",
+                "wasm/lib.rs": "3a64ec3298ae905c5620ee139369961c0acfbd7316a7adde3e902f770d161921"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 10,
+            "equations": 34,
+            "confirmed": 34,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "can_act": "core",
+                "credit": "core",
+                "verified": "core",
+                "rate": "core",
+                "rollout": "core",
+                "after_audit": "core",
+                "step": "core",
+                "waiver": "core",
+                "flood_rows": "core",
+                "flood_verified": "core"
+            },
+            "laws": 28,
+            "lawsCheckedBy": {
+                "shadow_cannot_act": "core",
+                "canary_is_confined_to_the_slice": "core",
+                "breach_blocks_the_current_action": "core",
+                "breach_rolls_back_before_promotion": "core",
+                "stopped_version_cannot_restart": "core",
+                "clearing_the_alarm_does_not_restore_authority": "core",
+                "report_cannot_skip_canary": "core",
+                "comparison_required": "core",
+                "demographic_balance_required": "core",
+                "geographic_balance_required": "core",
+                "good_trial_plan_only_opens_canary": "core",
+                "another_plan_is_not_an_audit": "core",
+                "actual_coverage_required": "core",
+                "independent_attestation_required": "core",
+                "empty_audit_cannot_promote": "core",
+                "empty_is_unmeasured": "core",
+                "denominator_is_frozen": "core",
+                "missing_tail_stays_in_denominator": "core",
+                "missing_trace_consumes_one_slot": "core",
+                "extra_rows_cannot_replace_a_failure": "core",
+                "outside_release_bounds_earns_nothing": "core",
+                "verified_decision_counts_once": "core",
+                "selected_at_the_limit": "core",
+                "one_appeal_over_stops_the_waiver": "core",
+                "nine_of_ten": "core",
+                "incomplete_report_holds": "core",
+                "audited_canary_can_reach_general": "core",
+                "general_reaches_beyond_the_slice": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 24,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "shadow_cannot_act",
+                    "declName": "law-shadow_cannot_act",
+                    "status": "proved"
+                },
+                {
+                    "name": "canary_is_confined_to_the_slice",
+                    "declName": "law-canary_is_confined_to_the_slice",
+                    "status": "proved"
+                },
+                {
+                    "name": "breach_blocks_the_current_action",
+                    "declName": "law-breach_blocks_the_current_action",
+                    "status": "proved"
+                },
+                {
+                    "name": "breach_rolls_back_before_promotion",
+                    "declName": "law-breach_rolls_back_before_promotion",
+                    "status": "proved"
+                },
+                {
+                    "name": "stopped_version_cannot_restart",
+                    "declName": "law-stopped_version_cannot_restart",
+                    "status": "proved"
+                },
+                {
+                    "name": "clearing_the_alarm_does_not_restore_authority",
+                    "declName": "law-clearing_the_alarm_does_not_restore_authority",
+                    "status": "proved"
+                },
+                {
+                    "name": "report_cannot_skip_canary",
+                    "declName": "law-report_cannot_skip_canary",
+                    "status": "proved"
+                },
+                {
+                    "name": "comparison_required",
+                    "declName": "law-comparison_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "demographic_balance_required",
+                    "declName": "law-demographic_balance_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "geographic_balance_required",
+                    "declName": "law-geographic_balance_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "good_trial_plan_only_opens_canary",
+                    "declName": "law-good_trial_plan_only_opens_canary",
+                    "status": "proved"
+                },
+                {
+                    "name": "another_plan_is_not_an_audit",
+                    "declName": "law-another_plan_is_not_an_audit",
+                    "status": "proved"
+                },
+                {
+                    "name": "actual_coverage_required",
+                    "declName": "law-actual_coverage_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "independent_attestation_required",
+                    "declName": "law-independent_attestation_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "empty_audit_cannot_promote",
+                    "declName": "law-empty_audit_cannot_promote",
+                    "status": "proved"
+                },
+                {
+                    "name": "empty_is_unmeasured",
+                    "declName": "law-empty_is_unmeasured",
+                    "status": "proved"
+                },
+                {
+                    "name": "denominator_is_frozen",
+                    "declName": "law-denominator_is_frozen",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_tail_stays_in_denominator",
+                    "declName": "law-missing_tail_stays_in_denominator",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_trace_consumes_one_slot",
+                    "declName": "law-missing_trace_consumes_one_slot",
+                    "status": "proved"
+                },
+                {
+                    "name": "extra_rows_cannot_replace_a_failure",
+                    "declName": "law-extra_rows_cannot_replace_a_failure",
+                    "status": "proved"
+                },
+                {
+                    "name": "outside_release_bounds_earns_nothing",
+                    "declName": "law-outside_release_bounds_earns_nothing",
+                    "status": "proved"
+                },
+                {
+                    "name": "verified_decision_counts_once",
+                    "declName": "law-verified_decision_counts_once",
+                    "status": "proved"
+                },
+                {
+                    "name": "selected_at_the_limit",
+                    "declName": "law-selected_at_the_limit",
+                    "status": "proved"
+                },
+                {
+                    "name": "one_appeal_over_stops_the_waiver",
+                    "declName": "law-one_appeal_over_stops_the_waiver",
+                    "status": "proved"
+                },
+                {
+                    "name": "nine_of_ten",
+                    "declName": "law-nine_of_ten",
+                    "status": "proved"
+                },
+                {
+                    "name": "incomplete_report_holds",
+                    "declName": "law-incomplete_report_holds",
+                    "status": "proved"
+                },
+                {
+                    "name": "audited_canary_can_reach_general",
+                    "declName": "law-audited_canary_can_reach_general",
+                    "status": "proved"
+                },
+                {
+                    "name": "general_reaches_beyond_the_slice",
+                    "declName": "law-general_reaches_beyond_the_slice",
+                    "status": "proved"
+                }
+            ],
+            "theorems": [
+                {
+                    "name": "one-slot",
+                    "declName": "one-slot",
+                    "status": "proved",
+                    "file": "slot.antt"
+                },
+                {
+                    "name": "law-missing_trace_consumes_one_slot",
+                    "declName": "law-missing_trace_consumes_one_slot",
+                    "status": "proved",
+                    "file": "slot.antt"
+                }
+            ]
+        },
+        "coverage": [
+            {
+                "law": "shadow_cannot_act",
+                "declaration": "law-shadow_cannot_act",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "canary_is_confined_to_the_slice",
+                "declaration": "law-canary_is_confined_to_the_slice",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "breach_blocks_the_current_action",
+                "declaration": "law-breach_blocks_the_current_action",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "breach_rolls_back_before_promotion",
+                "declaration": "law-breach_rolls_back_before_promotion",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "stopped_version_cannot_restart",
+                "declaration": "law-stopped_version_cannot_restart",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "clearing_the_alarm_does_not_restore_authority",
+                "declaration": "law-clearing_the_alarm_does_not_restore_authority",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "report_cannot_skip_canary",
+                "declaration": "law-report_cannot_skip_canary",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "comparison_required",
+                "declaration": "law-comparison_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "demographic_balance_required",
+                "declaration": "law-demographic_balance_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "geographic_balance_required",
+                "declaration": "law-geographic_balance_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "good_trial_plan_only_opens_canary",
+                "declaration": "law-good_trial_plan_only_opens_canary",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "another_plan_is_not_an_audit",
+                "declaration": "law-another_plan_is_not_an_audit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "actual_coverage_required",
+                "declaration": "law-actual_coverage_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "independent_attestation_required",
+                "declaration": "law-independent_attestation_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "empty_audit_cannot_promote",
+                "declaration": "law-empty_audit_cannot_promote",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "empty_is_unmeasured",
+                "declaration": "law-empty_is_unmeasured",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "denominator_is_frozen",
+                "declaration": "law-denominator_is_frozen",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_tail_stays_in_denominator",
+                "declaration": "law-missing_tail_stays_in_denominator",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_trace_consumes_one_slot",
+                "declaration": "law-missing_trace_consumes_one_slot",
+                "readBack": "core",
+                "proof": {
+                    "file": "slot.antt",
+                    "theorem": "law-missing_trace_consumes_one_slot",
+                    "law": "missing_trace_consumes_one_slot"
+                }
+            },
+            {
+                "law": "extra_rows_cannot_replace_a_failure",
+                "declaration": "law-extra_rows_cannot_replace_a_failure",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "outside_release_bounds_earns_nothing",
+                "declaration": "law-outside_release_bounds_earns_nothing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "verified_decision_counts_once",
+                "declaration": "law-verified_decision_counts_once",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "selected_at_the_limit",
+                "declaration": "law-selected_at_the_limit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "one_appeal_over_stops_the_waiver",
+                "declaration": "law-one_appeal_over_stops_the_waiver",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "nine_of_ten",
+                "declaration": "law-nine_of_ten",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "incomplete_report_holds",
+                "declaration": "law-incomplete_report_holds",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "audited_canary_can_reach_general",
+                "declaration": "law-audited_canary_can_reach_general",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "general_reaches_beyond_the_slice",
+                "declaration": "law-general_reaches_beyond_the_slice",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [
+            {
+                "file": "slot.antt",
+                "sha256": "3687affc4ffc4ef7743bfaa335adfabb52b464c9bd36995fec4c643064bee113",
+                "theorems": ["one-slot", "law-missing_trace_consumes_one_slot"]
+            }
+        ],
+        "clientsManifestSha256": "fa7b0bbc8177bd5f00aa9bd9d9cf5d40f7a9786453062cecee025daa3bb76f46",
+        "mutations": {
+            "planSha256": "9e2f9fbc01a98259425bfafc4b1cde56e9fe473665788830cc7dc4e02d46d9dc",
+            "results": [
+                {
+                    "name": "accept a trial without geographic balance",
+                    "target": {
+                        "kind": "law",
+                        "law": "geographic_balance_required"
+                    },
+                    "kernelSha256": "48a548ea79a698dbe3d1050393bfa9507ef6a19569534e7ff813feec68a78ba1",
+                    "specSha256": "5abf8e226792a24119af1f93d0f34f3fc18d278e8c52bb0d6bc6f4bfe1a75104",
+                    "refuted": [
+                        {
+                            "name": "geographic_balance_required",
+                            "declName": "law-geographic_balance_required",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.step false specs.Shadow (specs.Trial true true false) ≡ specs.Shadow`"
+                        }
+                    ]
+                },
+                {
+                    "name": "wait for one more appeal before stopping",
+                    "target": {
+                        "kind": "law",
+                        "law": "one_appeal_over_stops_the_waiver"
+                    },
+                    "kernelSha256": "a0b733e8308d27c47e8bf7dd136b637fea5b86b01153682e1e28ece9d4ab2865",
+                    "specSha256": "444d1218e1adc9816b607f241e6b4b968fac6e596702a2b6f76efe83b19602ab",
+                    "refuted": [
+                        {
+                            "name": "one_appeal_over_stops_the_waiver",
+                            "declName": "law-one_appeal_over_stops_the_waiver",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.waiver true true 16 ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "count an untraceable decision as verified",
+                    "target": {
+                        "kind": "law",
+                        "law": "nine_of_ten"
+                    },
+                    "kernelSha256": "32a0ac48178e419744b15fa24638e933710d3b214901a2863ed0a03bc6d1cbe2",
+                    "specSha256": "9eedf03f48d994569ccaaae2f56fbc04c10975274ed4740029f8e6d0847bbeca",
+                    "refuted": [
+                        {
+                            "name": "nine_of_ten",
+                            "declName": "law-nine_of_ten",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.rate 10 (specs.flood_rows false) ≡ specs.Ratio 9 10`"
+                        },
+                        {
+                            "name": "incomplete_report_holds",
+                            "declName": "law-incomplete_report_holds",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.step false specs.Canary (specs.Report true true 10 (specs.flood_rows false)) ≡ specs.Canary`"
+                        }
+                    ],
+                    "rejected": [
+                        {
+                            "name": "law-missing_trace_consumes_one_slot",
+                            "declName": "law-missing_trace_consumes_one_slot",
+                            "status": "unproved",
+                            "diagnostic": {
+                                "kind": "declaration-rejected",
+                                "anttKind": "TypeMismatch"
+                            },
+                            "detail": "declaration rejected (TypeMismatch): expected type `specs.Ratio (specs.credit (specs.MkFinding false true true) + specs.veri…`, but this has type `specs.Ratio (0 + specs.verified n rest) (n + 1) ≡ specs.Ratio (specs.v…` — here `?0` is the implicit argument {c} of `◌∙◌` (introduced at 18:3)",
+                            "file": "slot.antt"
+                        }
+                    ],
+                    "blocked": [
+                        {
+                            "name": "missing_trace_consumes_one_slot",
+                            "declName": "law-missing_trace_consumes_one_slot",
+                            "status": "unproved",
+                            "detail": "rests on unproved law-missing_trace_consumes_one_slot",
+                            "blockedBy": {
+                                "file": "slot.antt",
+                                "theorem": "law-missing_trace_consumes_one_slot"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "2c47113e4977fddeca47bce8ed0b2bc019ab2638d65d2ebbcc92ca7b0a81dd7e",
+            "results": [
+                {
+                    "fn": "waiver",
+                    "args": [true, true, 15],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "waiver",
+                    "args": [false, true, 15],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "waiver",
+                    "args": [true, false, 15],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "waiver",
+                    "args": [true, true, 16],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood_verified",
+                    "args": [false],
+                    "expected": 9,
+                    "argTypes": ["Bool"],
+                    "resultType": "Nat",
+                    "native": 9,
+                    "rust": 9,
+                    "wasm": 9,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood_verified",
+                    "args": [true],
+                    "expected": 10,
+                    "argTypes": ["Bool"],
+                    "resultType": "Nat",
+                    "native": 10,
+                    "rust": 10,
+                    "wasm": 10,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "acc82032a86b751fd71cd099ab492106b388438920848fffeeb901ad5c4fdf3c",
+            "exported": [
+                "can_act",
+                "credit",
+                "verified",
+                "rate",
+                "rollout",
+                "after_audit",
+                "step",
+                "waiver",
+                "flood_rows",
+                "flood_verified"
+            ],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

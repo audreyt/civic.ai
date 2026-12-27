@@ -230,6 +230,16 @@ Ollama 免費，能在 macOS、Windows 和 Linux 上執行，OpenClaw 應用程�
 <figcaption>範例：虛構的群體，榆樹街社區食物櫃。</figcaption>
 </figure>
 
+<aside class="instrument-card promise" data-pack="3" data-commitment="release">
+<p><strong>拿《榆樹街報》試試。</strong>食物櫃改成中午打烊，公告網址沒變。編輯凍結頁面之後，投稿人又撤回一首新詩。守護者還能核准舊版嗎？</p>
+<details><summary>查查守護者怎麼決定</summary>
+<p>不能。要核對報上寫的打烊時間有沒有改，光看連結不夠。撤回要留下紀錄。守護者一旦查到撤回，即使把授權改回原狀，舊核准也不能復活。得把詩撤下，重新凍結、重新檢查。本機的確認指令不會發送訊息。</p>
+<p>分開看三件事：<a href="/assets/commitments/2026-12-27/story_policy.txt">稿件改了嗎？</a><a href="/assets/commitments/2026-12-27/standing_word.txt">還有哪些要求沒回覆？</a><a href="/assets/commitments/2026-12-27/release.txt">這一版還能寄嗎？</a></p>
+<p><strong>當面核對。</strong>撤回的消息可能根本沒傳到。已經核准、還沒寄出，怎麼攔下來？光看<a href="/assets/commitments/2026-12-27/delivery.txt">平台紀錄</a>，也不能證明預定的讀者已經收到。</p>
+<p><a href="/assets/commitments/2026-12-27/release.json">查核准規則的收據</a> · <a href="/assets/commitments/2026-12-27/traces.json">追蹤報紙交接</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">下載並重跑案例</a></p>
+</details>
+</aside>
+
 ## 一個網頁教不會的事
 
 這幾個步驟，給你一個工作明確的幫手。群體對它的信任，只能從守護長出來：一起擁有 Kami、質疑它、修好它的錯，並一起決定何時停下。我們的 Kami 靠的是許多雙手和很長的時間。
