@@ -1,0 +1,941 @@
+{
+    "model": "standing_word",
+    "laws": 26,
+    "targets": ["empty_night_empty_brief"],
+    "compared": 0,
+    "sources": {
+        "kernel.bend": "39305b231420253153e148a3af9caf81189760d05f1552889de2c0cda802c77d",
+        "LAWS.bend": "ff2284ae016613a77089e813362fc36a02475ec4fecd1d16c308902bf34ab840",
+        "PROOF.bend": "7a82189bd2c26bc8901cc254c4fa14e3533d752fa6d7d1832b4ff0e658fc3314",
+        "mutants/mutations.json": "761f748987bc726a16b29152008ae1327f0df5bb07122eea3c2557db5abfeef2",
+        "README.md": "3f6d9e6b529eb8395dc041eac83207076904559a3254991c824b8917a6f69e8c",
+        "clients/clients.json": "6e3697555720f5ee9b9c4b635f91ffb69ed98a80225c872c07ec5cd8278470cf",
+        "clients/theorems.antt": "4e7af7742eb9dbf4785e6bd61035bea824ec78edeabc297a997d4898ada627e1"
+    },
+    "readBack": "ROUNDTRIP functions=32 equations=60 confirmed=60 core=32 reader=0 laws=26 core_laws=26 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "standing_word",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "39305b231420253153e148a3af9caf81189760d05f1552889de2c0cda802c77d",
+                "LAWS.bend": "ff2284ae016613a77089e813362fc36a02475ec4fecd1d16c308902bf34ab840"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "39305b231420253153e148a3af9caf81189760d05f1552889de2c0cda802c77d"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "ff2284ae016613a77089e813362fc36a02475ec4fecd1d16c308902bf34ab840"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "29a54a0fa166fcd518d80c7f6a4a30268adf68a8aadec97c5738179aa5f74579",
+                "bend2rattle.manifest.json": "89b78bed7740fc48394e8ba4572b23314e5a55608b3189f4d59997f8eaf6852b",
+                "proofs/Invariants.antt": "b2f42fab650eccbba099da4ebb578f53f6effa2a029ed43b120479de528b7433",
+                "proofs/Lib.antt": "3c76a863c5897c7c8c1127aee09e64d5579939977cc0d6a87c9b86fee3d94d78",
+                "roundtrip/Back.bend": "adee36fb690eb10f659ff784c55fe9b045c94704fd4c5557d7d7753e410c43dc",
+                "roundtrip/Laws.bend": "a08dfcb8599fdba0b749869fdaf657708e1a18378ce1ec795166fb06a868fd1f",
+                "roundtrip/LawsCore.bend": "25d5c68707b9b60717c168ac96129ba802364641c74d4108149f98fb72fba09f",
+                "roundtrip/Original.bend": "39305b231420253153e148a3af9caf81189760d05f1552889de2c0cda802c77d",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "roundtrip/bin_lemmas.bend": "bdf028972757d78993d4a3d84067369b7d58f505a0160d8bb808cd82d9be4841",
+                "roundtrip/law_limit_lemmas.bend": "695ae6dd85654f850a88b3e4c474194d8675b1b501ad9ea118b3ba59bb1bb02c",
+                "roundtrip/u32_lemmas.bend": "83611e521dcc80b89bb3706d899a0982b6f6ee4116948a57ba1f891c197ce2ba",
+                "roundtrip/word_lemmas.bend": "5d961f9ddf20a844ebefc92d7e2f375340bd583855a89eab6b3666c64a5f5f6d",
+                "specs/Lib.antt": "f09b8655a0e47b68b2a7cc342ef3613f74665e4e77a8d08c793ca19f88b0c548",
+                "src/kernel.rt": "7b647da4ae4a4bd81f65cddad8dd89436e44dc1c69f17e6b1603f53f4aa83c23",
+                "src/laws.rt": "fad7565f22853106e53e12b789dd2dcab0be168df074737587d8027780de10f8",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 32,
+            "equations": 60,
+            "confirmed": 60,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "implies": "core",
+                "hasNat": "core",
+                "hasNote": "core",
+                "lookup": "core",
+                "snocNote": "core",
+                "removeNote": "core",
+                "addNat": "core",
+                "uniqueNotes": "core",
+                "comesBefore": "core",
+                "canReplaceNote": "core",
+                "allIn": "core",
+                "hasBank": "core",
+                "bankAnswers": "core",
+                "preservesIds": "core",
+                "preservesBankWord": "core",
+                "keepAnswered": "core",
+                "canReplace": "core",
+                "emptyNight": "core",
+                "brief": "core",
+                "isDue": "core",
+                "notRemoved": "core",
+                "step": "core",
+                "runTrace": "core",
+                "bankDecision": "core",
+                "bankReason": "core",
+                "nightWithdrawn": "core",
+                "nightNotes": "core",
+                "briefNotes": "core",
+                "briefLocks": "core",
+                "nightBank": "core",
+                "Char_is_eq": "core",
+                "String_eq": "core"
+            },
+            "laws": 26,
+            "lawsCheckedBy": {
+                "remembered": "core",
+                "remembered_existing": "core",
+                "same_brief": "core",
+                "running_forgets_nothing": "core",
+                "locks_stay": "core",
+                "withdrawn_stays_out": "core",
+                "no_double_idempotent": "core",
+                "no_double_unique": "core",
+                "order_kept": "core",
+                "newest_word_can_win_old_out": "core",
+                "newest_word_can_win_by_stays": "core",
+                "newest_word_replaces_bank": "core",
+                "replaced_needs_a_later_word": "core",
+                "bank_guard_gates": "core",
+                "bank_guard_locks": "core",
+                "bank_guard_given": "core",
+                "bank_guard_refused": "core",
+                "bank_guard_only_if": "core",
+                "bank_keeps_word": "core",
+                "late_word_not_answered": "core",
+                "late_word_stays_due": "core",
+                "never_paperless_refused": "core",
+                "never_paperless_trace": "core",
+                "empty_night_empty_brief": "core",
+                "quiet_night_first_draft": "core",
+                "bank_decision_matches_can_replace": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 61,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "remembered",
+                    "declName": "law-remembered",
+                    "status": "proved"
+                },
+                {
+                    "name": "remembered_existing",
+                    "declName": "law-remembered_existing",
+                    "status": "proved"
+                },
+                {
+                    "name": "same_brief",
+                    "declName": "law-same_brief",
+                    "status": "proved"
+                },
+                {
+                    "name": "running_forgets_nothing",
+                    "declName": "law-running_forgets_nothing",
+                    "status": "proved"
+                },
+                {
+                    "name": "locks_stay",
+                    "declName": "law-locks_stay",
+                    "status": "proved"
+                },
+                {
+                    "name": "withdrawn_stays_out",
+                    "declName": "law-withdrawn_stays_out",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_double_idempotent",
+                    "declName": "law-no_double_idempotent",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_double_unique",
+                    "declName": "law-no_double_unique",
+                    "status": "proved"
+                },
+                {
+                    "name": "order_kept",
+                    "declName": "law-order_kept",
+                    "status": "proved"
+                },
+                {
+                    "name": "newest_word_can_win_old_out",
+                    "declName": "law-newest_word_can_win_old_out",
+                    "status": "proved"
+                },
+                {
+                    "name": "newest_word_can_win_by_stays",
+                    "declName": "law-newest_word_can_win_by_stays",
+                    "status": "proved"
+                },
+                {
+                    "name": "newest_word_replaces_bank",
+                    "declName": "law-newest_word_replaces_bank",
+                    "status": "proved"
+                },
+                {
+                    "name": "replaced_needs_a_later_word",
+                    "declName": "law-replaced_needs_a_later_word",
+                    "status": "proved"
+                },
+                {
+                    "name": "bank_guard_gates",
+                    "declName": "law-bank_guard_gates",
+                    "status": "proved"
+                },
+                {
+                    "name": "bank_guard_locks",
+                    "declName": "law-bank_guard_locks",
+                    "status": "proved"
+                },
+                {
+                    "name": "bank_guard_given",
+                    "declName": "law-bank_guard_given",
+                    "status": "proved"
+                },
+                {
+                    "name": "bank_guard_refused",
+                    "declName": "law-bank_guard_refused",
+                    "status": "proved"
+                },
+                {
+                    "name": "bank_guard_only_if",
+                    "declName": "law-bank_guard_only_if",
+                    "status": "proved"
+                },
+                {
+                    "name": "bank_keeps_word",
+                    "declName": "law-bank_keeps_word",
+                    "status": "proved"
+                },
+                {
+                    "name": "late_word_not_answered",
+                    "declName": "law-late_word_not_answered",
+                    "status": "proved"
+                },
+                {
+                    "name": "late_word_stays_due",
+                    "declName": "law-late_word_stays_due",
+                    "status": "proved"
+                },
+                {
+                    "name": "never_paperless_refused",
+                    "declName": "law-never_paperless_refused",
+                    "status": "proved"
+                },
+                {
+                    "name": "never_paperless_trace",
+                    "declName": "law-never_paperless_trace",
+                    "status": "proved"
+                },
+                {
+                    "name": "empty_night_empty_brief",
+                    "declName": "law-empty_night_empty_brief",
+                    "status": "proved"
+                },
+                {
+                    "name": "quiet_night_first_draft",
+                    "declName": "law-quiet_night_first_draft",
+                    "status": "proved"
+                },
+                {
+                    "name": "bank_decision_matches_can_replace",
+                    "declName": "law-bank_decision_matches_can_replace",
+                    "status": "proved"
+                }
+            ],
+            "theorems": [
+                {
+                    "name": "hasNat_addNat_self",
+                    "declName": "hasNat_addNat_self",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNat_addNat_keep",
+                    "declName": "hasNat_addNat_keep",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNote_snoc_self",
+                    "declName": "hasNote_snoc_self",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNote_snoc_keep",
+                    "declName": "hasNote_snoc_keep",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNote_snoc_other_false",
+                    "declName": "hasNote_snoc_other_false",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNote_remove_self",
+                    "declName": "hasNote_remove_self",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNote_remove_other",
+                    "declName": "hasNote_remove_other",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNote_remove_false",
+                    "declName": "hasNote_remove_false",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "lookup_of_hasNote_false",
+                    "declName": "lookup_of_hasNote_false",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "lookup_snoc_new",
+                    "declName": "lookup_snoc_new",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "lookup_snoc_keep",
+                    "declName": "lookup_snoc_keep",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "lookup_remove_other",
+                    "declName": "lookup_remove_other",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "unique_snoc",
+                    "declName": "unique_snoc",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "unique_remove",
+                    "declName": "unique_remove",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "comesBefore_snoc_new",
+                    "declName": "comesBefore_snoc_new",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "comesBefore_snoc_keep",
+                    "declName": "comesBefore_snoc_keep",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "comesBefore_remove_other",
+                    "declName": "comesBefore_remove_other",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "preservesIds_lookup",
+                    "declName": "preservesIds_lookup",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "keepAnswered_has",
+                    "declName": "keepAnswered_has",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "keepAnswered_absent",
+                    "declName": "keepAnswered_absent",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "lookup_step",
+                    "declName": "lookup_step",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "lookup_trace",
+                    "declName": "lookup_trace",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "briefNotes_eq",
+                    "declName": "briefNotes_eq",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-remembered",
+                    "declName": "law-remembered",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-remembered_existing",
+                    "declName": "law-remembered_existing",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "locks_step",
+                    "declName": "locks_step",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "locks_trace",
+                    "declName": "locks_trace",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "briefLocks_ignores_kind",
+                    "declName": "briefLocks_ignores_kind",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-locks_stay",
+                    "declName": "law-locks_stay",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "withdrawn_step_w",
+                    "declName": "withdrawn_step_w",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "withdrawn_step_abs",
+                    "declName": "withdrawn_step_abs",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "withdrawn_trace",
+                    "declName": "withdrawn_trace",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-withdrawn_stays_out",
+                    "declName": "law-withdrawn_stays_out",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-newest_word_can_win_old_out",
+                    "declName": "law-newest_word_can_win_old_out",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-newest_word_can_win_by_stays",
+                    "declName": "law-newest_word_can_win_by_stays",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-newest_word_replaces_bank",
+                    "declName": "law-newest_word_replaces_bank",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-no_double_idempotent",
+                    "declName": "law-no_double_idempotent",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "unique_step",
+                    "declName": "unique_step",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "unique_trace",
+                    "declName": "unique_trace",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-no_double_unique",
+                    "declName": "law-no_double_unique",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "order_step",
+                    "declName": "order_step",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "order_trace",
+                    "declName": "order_trace",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-order_kept",
+                    "declName": "law-order_kept",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasNote_step",
+                    "declName": "hasNote_step",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "bank_keeps_word_step",
+                    "declName": "bank_keeps_word_step",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "bank_keeps_word_trace",
+                    "declName": "bank_keeps_word_trace",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-bank_keeps_word",
+                    "declName": "law-bank_keeps_word",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "late_word_not_answered_core",
+                    "declName": "late_word_not_answered_core",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-late_word_not_answered",
+                    "declName": "law-late_word_not_answered",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "isDue_of",
+                    "declName": "isDue_of",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "step_heard_has_self",
+                    "declName": "step_heard_has_self",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-late_word_stays_due",
+                    "declName": "law-late_word_stays_due",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "hasBank_step",
+                    "declName": "hasBank_step",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "never_paperless_core",
+                    "declName": "never_paperless_core",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                },
+                {
+                    "name": "law-never_paperless_trace",
+                    "declName": "law-never_paperless_trace",
+                    "status": "proved",
+                    "file": "theorems.antt"
+                }
+            ]
+        },
+        "coverage": [
+            {
+                "law": "remembered",
+                "declaration": "law-remembered",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-remembered",
+                    "law": "remembered"
+                }
+            },
+            {
+                "law": "remembered_existing",
+                "declaration": "law-remembered_existing",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-remembered_existing",
+                    "law": "remembered_existing"
+                }
+            },
+            {
+                "law": "same_brief",
+                "declaration": "law-same_brief",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "running_forgets_nothing",
+                "declaration": "law-running_forgets_nothing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "locks_stay",
+                "declaration": "law-locks_stay",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-locks_stay",
+                    "law": "locks_stay"
+                }
+            },
+            {
+                "law": "withdrawn_stays_out",
+                "declaration": "law-withdrawn_stays_out",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-withdrawn_stays_out",
+                    "law": "withdrawn_stays_out"
+                }
+            },
+            {
+                "law": "no_double_idempotent",
+                "declaration": "law-no_double_idempotent",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-no_double_idempotent",
+                    "law": "no_double_idempotent"
+                }
+            },
+            {
+                "law": "no_double_unique",
+                "declaration": "law-no_double_unique",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-no_double_unique",
+                    "law": "no_double_unique"
+                }
+            },
+            {
+                "law": "order_kept",
+                "declaration": "law-order_kept",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-order_kept",
+                    "law": "order_kept"
+                }
+            },
+            {
+                "law": "newest_word_can_win_old_out",
+                "declaration": "law-newest_word_can_win_old_out",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-newest_word_can_win_old_out",
+                    "law": "newest_word_can_win_old_out"
+                }
+            },
+            {
+                "law": "newest_word_can_win_by_stays",
+                "declaration": "law-newest_word_can_win_by_stays",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-newest_word_can_win_by_stays",
+                    "law": "newest_word_can_win_by_stays"
+                }
+            },
+            {
+                "law": "newest_word_replaces_bank",
+                "declaration": "law-newest_word_replaces_bank",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-newest_word_replaces_bank",
+                    "law": "newest_word_replaces_bank"
+                }
+            },
+            {
+                "law": "replaced_needs_a_later_word",
+                "declaration": "law-replaced_needs_a_later_word",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "bank_guard_gates",
+                "declaration": "law-bank_guard_gates",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "bank_guard_locks",
+                "declaration": "law-bank_guard_locks",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "bank_guard_given",
+                "declaration": "law-bank_guard_given",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "bank_guard_refused",
+                "declaration": "law-bank_guard_refused",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "bank_guard_only_if",
+                "declaration": "law-bank_guard_only_if",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "bank_keeps_word",
+                "declaration": "law-bank_keeps_word",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-bank_keeps_word",
+                    "law": "bank_keeps_word"
+                }
+            },
+            {
+                "law": "late_word_not_answered",
+                "declaration": "law-late_word_not_answered",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-late_word_not_answered",
+                    "law": "late_word_not_answered"
+                }
+            },
+            {
+                "law": "late_word_stays_due",
+                "declaration": "law-late_word_stays_due",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-late_word_stays_due",
+                    "law": "late_word_stays_due"
+                }
+            },
+            {
+                "law": "never_paperless_refused",
+                "declaration": "law-never_paperless_refused",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "never_paperless_trace",
+                "declaration": "law-never_paperless_trace",
+                "readBack": "core",
+                "proof": {
+                    "file": "theorems.antt",
+                    "theorem": "law-never_paperless_trace",
+                    "law": "never_paperless_trace"
+                }
+            },
+            {
+                "law": "empty_night_empty_brief",
+                "declaration": "law-empty_night_empty_brief",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "quiet_night_first_draft",
+                "declaration": "law-quiet_night_first_draft",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "bank_decision_matches_can_replace",
+                "declaration": "law-bank_decision_matches_can_replace",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [
+            {
+                "file": "theorems.antt",
+                "sha256": "4e7af7742eb9dbf4785e6bd61035bea824ec78edeabc297a997d4898ada627e1",
+                "theorems": [
+                    "hasNat_addNat_self",
+                    "hasNat_addNat_keep",
+                    "hasNote_snoc_self",
+                    "hasNote_snoc_keep",
+                    "hasNote_snoc_other_false",
+                    "hasNote_remove_self",
+                    "hasNote_remove_other",
+                    "hasNote_remove_false",
+                    "lookup_of_hasNote_false",
+                    "lookup_snoc_new",
+                    "lookup_snoc_keep",
+                    "lookup_remove_other",
+                    "unique_snoc",
+                    "unique_remove",
+                    "comesBefore_snoc_new",
+                    "comesBefore_snoc_keep",
+                    "comesBefore_remove_other",
+                    "preservesIds_lookup",
+                    "keepAnswered_has",
+                    "keepAnswered_absent",
+                    "lookup_step",
+                    "lookup_trace",
+                    "briefNotes_eq",
+                    "law-remembered",
+                    "law-remembered_existing",
+                    "locks_step",
+                    "locks_trace",
+                    "briefLocks_ignores_kind",
+                    "law-locks_stay",
+                    "withdrawn_step_w",
+                    "withdrawn_step_abs",
+                    "withdrawn_trace",
+                    "law-withdrawn_stays_out",
+                    "law-newest_word_can_win_old_out",
+                    "law-newest_word_can_win_by_stays",
+                    "law-newest_word_replaces_bank",
+                    "law-no_double_idempotent",
+                    "unique_step",
+                    "unique_trace",
+                    "law-no_double_unique",
+                    "order_step",
+                    "order_trace",
+                    "law-order_kept",
+                    "hasNote_step",
+                    "bank_keeps_word_step",
+                    "bank_keeps_word_trace",
+                    "law-bank_keeps_word",
+                    "late_word_not_answered_core",
+                    "law-late_word_not_answered",
+                    "isDue_of",
+                    "step_heard_has_self",
+                    "law-late_word_stays_due",
+                    "hasBank_step",
+                    "never_paperless_core",
+                    "law-never_paperless_trace"
+                ]
+            }
+        ],
+        "clientsManifestSha256": "6e3697555720f5ee9b9c4b635f91ffb69ed98a80225c872c07ec5cd8278470cf",
+        "mutations": {
+            "planSha256": "761f748987bc726a16b29152008ae1327f0df5bb07122eea3c2557db5abfeef2",
+            "results": [
+                {
+                    "name": "carry a stale section lock into a new issue",
+                    "target": {
+                        "kind": "law",
+                        "law": "empty_night_empty_brief"
+                    },
+                    "kernelSha256": "831f14ed65cd59ec8fd175e84bb40b5f66dbc973b58eed2f77fbfea4443933fa",
+                    "specSha256": "96ff3b93823068ced5d5e65218adf42e64c88feab4c4e52ff30b53527a821511",
+                    "refuted": [
+                        {
+                            "name": "empty_night_empty_brief",
+                            "declName": "law-empty_night_empty_brief",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.brief specs.emptyNight b2r_arg0 ≡ specs.MkBrief specs.MNil specs.NNil`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": null,
+        "wasm": {
+            "binary": "not-requested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

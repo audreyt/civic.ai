@@ -132,9 +132,10 @@ Bengio、SAI 作者群與谷口解的是不同問題。一方在問如何讓預�
 <p><strong>試一次交接。</strong>一尊地神能讀私人筆記，另一尊能發布公報。協調器請前者把筆記摘要交給後者。誰准許把內容公開了？</p>
 <details><summary>查整條鏈的權限</summary>
 <p>兩份授權都沒准許這樣轉交。要查哪些資訊能跨界、協調器受了什麼委託，以及煞車能不能停下整條鏈。「有人這樣說」和「此事已核實」也要分開。第二個模型再講一遍，並沒有增加證據。</p>
-<p>聽者接受了對方提議的詞義，不等於授權對方行動。這些<a href="/assets/commitments/2026-12-27/kami.txt">參考規則</a>只處理有界的交換。它們不能證明模型誠實、社群會形成共識，或在座的人具有正當性，也不是已部署的協調器。</p>
-<p>試試<a href="/assets/commitments/2026-12-27/mathlib.txt">只有兩個狀態的例子</a>。雙方各提一個交換量，都按較小的數量轉出。就算兩邊都提零，流量依然平衡。光憑平衡，連有沒有人開口都看不出來。另一個證明則說明，為什麼有一種分歧成本拆不成兩個人的個別成本。</p>
-<p><a href="/assets/commitments/2026-12-27/kami.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p>聽者接受了對方提議的詞義，不等於授權對方行動。這些<a href="/assets/commitments/2026-12-27-r2/kami.txt">參考規則</a>只處理有界的交換。它們不能證明模型誠實、社群會形成共識，或在座的人具有正當性，也不是已部署的協調器。</p>
+<p>試試<a href="/assets/commitments/2026-12-27-r2/mathlib.txt">只有兩個狀態的例子</a>。雙方各提一個交換量，都按較小的數量轉出。就算兩邊都提零，流量依然平衡。光憑平衡，連有沒有人開口都看不出來。另一個證明則說明，為什麼有一種分歧成本拆不成兩個人的個別成本。</p>
+<p><a href="/assets/commitments/2026-12-27-r2/kami.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p>解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun scripts/commitments.ts kami</code>。這個案例沒有實地稽核。若要<a href="https://github.com/audreyt/civic.ai/issues/new?title=Amendment%20proposed%3A%20%2Ftw%2Finside-the-kami%2F">提出修正</a>，請註明版本與案例，不要附私人紀錄。</p>
 </details>
 </aside>
 

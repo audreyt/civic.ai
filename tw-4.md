@@ -89,9 +89,10 @@ Pack 3 檢查流程是否依承諾運作；Pack 4 檢查關懷是否真的落地
 <aside class="instrument-card promise" data-pack="4" data-commitment="responsiveness">
 <p><strong>查查這項承諾：申訴之後改了什麼？</strong>有人通報誤譯，承辦人回覆：「已經修好了。」光憑這則回覆，你會結案嗎？</p>
 <details><summary>追查這次修復</summary>
-<p>分開記下原決定、異議、補救措施和防止重犯的測試。試著拿掉測試。回覆還在，修復紀錄卻不完整。譯文有疑義，就得轉交雙語審查，不能自動駁回。</p>
+<p>分開記下原決定、異議、補救措施和防止重犯的測試。申訴須能對回原決定採用的規則版本。如果修的是第二版，第一版通過的測試不能用來結案。譯文有疑義，就得轉交雙語審查，不能自動駁回。</p>
 <p><strong>問問申訴的人。</strong>找得到審查人嗎？撤回申訴，是因為事情解決了，還是已經問累了？結案紀錄不會告訴我們。</p>
-<p><a href="/assets/commitments/2026-12-27/responsiveness.txt">看規則</a> · <a href="/assets/commitments/2026-12-27/responsiveness.json">查收據</a> · <a href="/tw/6/#一個案例洪水機器人">追蹤最後一刻的申訴</a></p>
+<p><a href="/assets/commitments/2026-12-27-r2/responsiveness.txt">看規則</a> · <a href="/assets/commitments/2026-12-27-r2/responsiveness.json">查收據</a> · <a href="/tw/6/#一個案例洪水機器人">追蹤最後一刻的申訴</a></p>
+<p>解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun scripts/commitments.ts responsiveness</code>。這個案例沒有實地稽核。若要<a href="https://github.com/audreyt/civic.ai/issues/new?title=Amendment%20proposed%3A%20%2Ftw%2F4%2F">提出修正</a>，請註明版本與案例，不要附私人紀錄。</p>
 </details>
 </aside>
 

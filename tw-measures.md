@@ -129,9 +129,10 @@ nav_next:
 <li><a href="/tw/6/#一個案例洪水機器人">誰接手？</a>找出關機前才提出的申訴。</li>
 </ol>
 <details><summary>如果全數通過，代表什麼？</summary>
-<p>固定抽查名單之後，每一件分到三類之一：已驗證、軌跡缺漏、其他檢查未過。軌跡缺漏優先歸類，同一件只算一次。<a href="/assets/commitments/2026-12-27/mathlib.txt">算式的證明</a>能說明三類如何加總，不能保證抽樣公平。只查服務最周全的一區，即使全數通過，其他區仍然沒查。</p>
-<p>試試兩區各抽一件。甲區一份都沒交，乙區交了兩份合格紀錄。混在一起算，可能變成兩件全過。先各自核對原名單，才看得出<strong>兩件只過一件</strong>。<a href="/assets/commitments/2026-12-27/traces.json">逐步查對兩個虛構情境</a>。</p>
+<p>固定抽查名單之後，每一件分到三類之一：已驗證、軌跡缺漏、其他檢查未過。軌跡缺漏優先歸類，同一件只算一次。<a href="/assets/commitments/2026-12-27-r2/mathlib.txt">算式的證明</a>能說明三類如何加總，不能保證抽樣公平。只查服務最周全的一區，即使全數通過，其他區仍然沒查。</p>
+<p>試試兩區各抽一件。甲區一份都沒交，乙區交了兩份合格紀錄。混在一起算，可能變成兩件全過。先各自核對原名單，才看得出<strong>兩件只過一件</strong>。<a href="/assets/commitments/2026-12-27-r2/traces.json">逐步查對兩個虛構情境</a>。</p>
 <p><a href="/tw/3/#收尾意象掛著檢查標籤的橋">讀檢查標籤，重跑檢查</a>。對抽樣有異議，請從頁尾的「紀錄」提出修正，指明漏掉的群體與決定。別在公開紀錄裡留下私人案情。</p>
+<p>要重跑兩個案例，請解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun examples/commitments/run.ts</code>。</p>
 </details>
 </aside>
 

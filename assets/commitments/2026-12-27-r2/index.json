@@ -1,0 +1,170 @@
+{
+    "format": "kami-replay-v1",
+    "edition": "2026-12-27-r2",
+    "b2r": "0.5.0",
+    "fieldAudit": null,
+    "binaryEquivalence": "not-proved",
+    "reference": [
+        {
+            "model": "attention",
+            "laws": 18,
+            "refutations": [
+                "flood_with_dissent",
+                "flood_yes_corrected_to_dissent"
+            ],
+            "comparisons": 12
+        },
+        {
+            "model": "responsibility",
+            "laws": 17,
+            "refutations": [
+                "unfunded_flood_case_waits",
+                "reversal_reinstates_a_previously_enabled_waiver"
+            ],
+            "comparisons": 18
+        },
+        {
+            "model": "competence",
+            "laws": 28,
+            "refutations": [
+                "geographic_balance_required",
+                "one_appeal_over_stops_the_waiver",
+                "nine_of_ten"
+            ],
+            "comparisons": 6
+        },
+        {
+            "model": "responsiveness",
+            "laws": 25,
+            "refutations": [
+                "clear_appeal_gets_a_caseworker",
+                "uncertainty_gets_bilingual_review",
+                "another_incidents_test_does_not_count",
+                "sentiment_alone_earns_nothing",
+                "another_versions_passing_test_does_not_count"
+            ],
+            "comparisons": 14
+        },
+        {
+            "model": "solidarity",
+            "laws": 28,
+            "refutations": [
+                "flood_copied_signature",
+                "agreement_on_another_plan",
+                "dropping_renters_earns_nothing",
+                "files_stay_local",
+                "no_forced_move",
+                "equal_headcounts_can_hide_a_replacement"
+            ],
+            "comparisons": 5
+        },
+        {
+            "model": "symbiosis",
+            "laws": 21,
+            "refutations": [
+                "switch_off",
+                "old_manifest_fails",
+                "duplicate_hides_appeal",
+                "appeal_counted_twice"
+            ],
+            "comparisons": 10
+        },
+        {
+            "model": "kami",
+            "laws": 26,
+            "refutations": [
+                "a_second_model_is_not_a_check",
+                "private_summary_blocked",
+                "later_agreement_does_not_erase_refusal"
+            ],
+            "comparisons": 4
+        },
+        {
+            "model": "story_policy",
+            "laws": 25,
+            "refutations": ["paraphrase_cannot_clear_reused_link"],
+            "comparisons": 0
+        },
+        {
+            "model": "standing_word",
+            "laws": 26,
+            "refutations": ["empty_night_empty_brief"],
+            "comparisons": 0
+        },
+        {
+            "model": "intake",
+            "laws": 47,
+            "refutations": ["intake_image_is_separate"],
+            "comparisons": 0
+        },
+        {
+            "model": "permit",
+            "laws": 52,
+            "refutations": ["pin_rejects_replacement", "arm_duplicate_denied"],
+            "comparisons": 0
+        },
+        {
+            "model": "delivery",
+            "laws": 37,
+            "refutations": [
+                "fanout_is_not_endpoint",
+                "other_contents_fanout_held"
+            ],
+            "comparisons": 0
+        },
+        {
+            "model": "editorial",
+            "laws": 49,
+            "refutations": [
+                "a_general_grant_cannot_rewrite_an_extendable_lock",
+                "five_still_fits",
+                "a_broken_section_costs_thirteen_at_twelve"
+            ],
+            "comparisons": 0
+        },
+        {
+            "model": "release",
+            "laws": 8,
+            "refutations": ["regrant_does_not_revive_old_ticket"],
+            "comparisons": 4
+        }
+    ],
+    "sha256": {
+        "traces.json": "feeedc325d782d29164b0a01c3757f3ae4a114f0f145291661c8a69b88b611d3",
+        "press_kernel.json": "a01fa428aec1afca3a6cfdf3937ba52a23dd23421ac831470fa5837abee2a344",
+        "press_kernel.txt": "556a33ad805d263b02b8165c5c8e2a5a8eaf06f75b7c298f3a9e8a570f0c37a1",
+        "desk_check.json": "0eb721658dd9316011a4e92419b60aa343bbdce5c8dfff57a7a7d42e4776ff9e",
+        "desk_check.txt": "638f9d2ee7efcecbb157206b9be71c3017569a32392b5a24a7a0dfa3393b3841",
+        "attention.txt": "f6dae14118bb04093a42158146e36b9a4d95631585c70009bc806c3b2a33bfd3",
+        "attention.json": "6afffe11153ba1839d008dc06aa369dd49c64b6d586c92d34e32fa8700822fd2",
+        "responsibility.txt": "f56074448ad3a63818c6020c94cc2802dab5a329e50459f1024792bd6e6cf5b9",
+        "responsibility.json": "b258591354564ba2426bbef4138f77ba2164a9c24ace9739ef10e9a77674d864",
+        "competence.txt": "2a3dd972369a1a0047456af72521a97a3c7b8a65c081028e1b1548de71580c82",
+        "competence.json": "ae661d20e9c492d53a7a6f85385049d62a50dfb14e7bd501172f7f74dba3c405",
+        "responsiveness.txt": "42e8efe67d930f9e5d19b164230b90b12e5421f332ad74fe038f7337f85b1a1f",
+        "responsiveness.json": "f642a9cdd51566856050c7e6d3b82e3d655b3acf39e7cd4799dfc8e4835baf82",
+        "solidarity.txt": "9b6cfca98bc43913b192d7c061e53779ac8a3230bed7b023cc503cd4a90b3ce7",
+        "solidarity.json": "f12b21d255f28b7b9ba290ba474d612af39094cc18944af0b418a7d081ad5b0e",
+        "symbiosis.txt": "1e29ed56758153406fc8f9d83dd9a15d19f1262f47dd01aeebdf65c54823cab5",
+        "symbiosis.json": "6a0c727b625ecec6a774989b21c7a13c96efce82426d61a73172152710dc90b2",
+        "kami.txt": "683bf51bce25070a157e4922aeab250791d72617d5e8d7e3aa0846f10e894d3d",
+        "kami.json": "f76c91a86c4e30270798689ef68faee9d9231f437c18a5bf45e43099844f0d26",
+        "story_policy.txt": "f7f2df06fc6084ab548647f65cc2d52902fbf101a94fe21f354ab83326cb2fc8",
+        "story_policy.json": "6cc027f98416b941290801ee19d9796cb5400957c839a48d3cc467670025d291",
+        "standing_word.txt": "ff2284ae016613a77089e813362fc36a02475ec4fecd1d16c308902bf34ab840",
+        "standing_word.json": "caedb8e619c1c94d4de83323816734d0f081a916e19d3f06c9632563c29dae9d",
+        "intake.txt": "df819ad2abc5687591d9c77caa0220781f7b67d7bbe36995b68c8f9850999554",
+        "intake.json": "ab6420a7aa4a1bdd558f8d678958bbd2a3b20ebf0e0f6e33ae24f006751d058e",
+        "permit.txt": "21ee39966ead7d4bb904aec1ae15ba5c3fea2147a42979310ddb90e98ea609b8",
+        "permit.json": "d54c54c2691945b896f111ad69edfb8a25781f579977de3bddc7acd4499d6d5c",
+        "delivery.txt": "d7af4999cf8bea36ff198f9e73a124ea774d5a13cc3d5f434997eba09cc2c634",
+        "delivery.json": "fda7a266a39e9a19756dc539cd8ce0cb2a145c2f7983121058fa3901b346f7db",
+        "editorial.txt": "fce7fb02410e429fe3f04b198bd6e74b531413171c5895cca29c0b60f9480723",
+        "editorial.json": "b1a5852a69d117490305e847f23f6a67b7c9f58e57af66669c370d8f53f53071",
+        "release.txt": "8c7c511f08b22e9a6abd0502460137e6ab39b9589057bf5ab8455ca3c4d7a168",
+        "release.json": "3bd2d6f9263921db8f68a72b479b0ba6db97b854417b94df6cef665bcc2f8481",
+        "mathlib.json": "a57c1aa23efa13ad675b9a0531f2c46dfc08641b4fb44459e050455e643afc88",
+        "mathlib.txt": "217fffbdd16e50a889610dece3318646da23b2f2206853efcb7f6a4698eaa1fa",
+        "replay.zip": "5970117dfcee802060e5fe579baf9df35c557bbd74b23ec86d285aea6b0a5c8a"
+    }
+}

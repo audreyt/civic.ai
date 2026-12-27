@@ -1,0 +1,728 @@
+{
+    "model": "intake",
+    "laws": 47,
+    "targets": ["intake_image_is_separate"],
+    "compared": 0,
+    "sources": {
+        "kernel.bend": "a4026b826e4acb8bf02ba637efcf9fe37726b6aa32c47fdf6add82e4182cd614",
+        "LAWS.bend": "df819ad2abc5687591d9c77caa0220781f7b67d7bbe36995b68c8f9850999554",
+        "PROOF.bend": "4ad00e22016f25c846e88fc406c4d53fbe21d945cf4aa7f22c966cdf4ef23eae",
+        "mutants/mutations.json": "523bba808a92c597d733102062c0f3b0c4c93d5b2ee01211e109ab1ac4013c8e",
+        "README.md": "cec7051964dbf2708f889f91e574b7977a0c88dfaff12854dd8261c94aaa500f"
+    },
+    "readBack": "ROUNDTRIP functions=17 equations=81 confirmed=81 core=17 reader=0 laws=47 core_laws=47 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "intake",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "a4026b826e4acb8bf02ba637efcf9fe37726b6aa32c47fdf6add82e4182cd614",
+                "LAWS.bend": "df819ad2abc5687591d9c77caa0220781f7b67d7bbe36995b68c8f9850999554"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "a4026b826e4acb8bf02ba637efcf9fe37726b6aa32c47fdf6add82e4182cd614"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "df819ad2abc5687591d9c77caa0220781f7b67d7bbe36995b68c8f9850999554"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "98fae4700040663d8c960b772ace99f962e9f26c336d7cbffacbb15da7e90b4b",
+                "bend2rattle.manifest.json": "17c66333d5ad7a8aeadbacd4cc19e4ed22dfee7e08ec86d847edad113b523dde",
+                "proofs/Invariants.antt": "eeccc3b424780343938e95f07d683716530baf12eaa20d89ff20358073e61949",
+                "proofs/Lib.antt": "c757ef01b776a88b1e271334cb519d4fdd710160ff768b5cfd44a2c9708a277a",
+                "roundtrip/Back.bend": "45ef18a0e939a15228674bcb4b5a2395cc05971a360655422e19adf0b95d81d4",
+                "roundtrip/LawsCore.bend": "88da7892c7610e2f47a2309b7963c310fa6556be9b62f793095dcd0719562a7d",
+                "roundtrip/Original.bend": "a4026b826e4acb8bf02ba637efcf9fe37726b6aa32c47fdf6add82e4182cd614",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "d1893915407543a1bbfdeb5011054758f7feedf3df3d035c367cabb44a812a3d",
+                "src/kernel.rt": "2fa48cedd1b5fbc35c2f431ce682f32fd3e3f0f0f0cd22d35540a6e0df894b83",
+                "src/laws.rt": "36618595bdf413717a606e91128454119ac179734a06e71b1900623cc480b29f",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 17,
+            "equations": 81,
+            "confirmed": 81,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "tagged": "core",
+                "ledger": "core",
+                "unused": "core",
+                "available": "core",
+                "in_window": "core",
+                "fresh": "core",
+                "independent": "core",
+                "media": "core",
+                "complete": "core",
+                "explicit": "core",
+                "mandated": "core",
+                "recognized": "core",
+                "authorized": "core",
+                "standing": "core",
+                "public_grant": "core",
+                "permitted": "core",
+                "admit": "core"
+            },
+            "laws": 47,
+            "lawsCheckedBy": {
+                "submission_tagged": "core",
+                "submission_embedded": "core",
+                "submission_missing": "core",
+                "submission_absent": "core",
+                "submission_zero": "core",
+                "submission_other": "core",
+                "submission_empty_text": "core",
+                "submission_nonempty_text": "core",
+                "missing_row_stops_every_filing": "core",
+                "printed_row_stops_every_filing": "core",
+                "window_requires_newer": "core",
+                "window_requires_as_of": "core",
+                "window_equal_send_denied": "core",
+                "window_first_millisecond": "core",
+                "window_future_denied": "core",
+                "replay_is_never_new": "core",
+                "no_timestamp_no_admission": "core",
+                "stale_even_if_unused_and_explicit": "core",
+                "new_direct_submission": "core",
+                "intake_unprintable": "core",
+                "intake_blocked": "core",
+                "intake_no_anonymous_key": "core",
+                "intake_alias_is_one": "core",
+                "intake_archive_is_text_only": "core",
+                "intake_image_is_separate": "core",
+                "intake_both_pairs": "core",
+                "intake_protected_needs_keys": "core",
+                "intake_protected_explicit": "core",
+                "proxy_cannot_replace_image_grants": "core",
+                "proxy_cannot_replace_text_grants": "core",
+                "unknown_proxy_cannot_file": "core",
+                "standing_cannot_replace_explicit": "core",
+                "intake_no_approval_prefix": "core",
+                "intake_no_silence": "core",
+                "intake_excluded_source": "core",
+                "intake_private_explicit_only": "core",
+                "intake_speech_public": "core",
+                "intake_post_public": "core",
+                "intake_no_post_extension": "core",
+                "intake_activity_actor": "core",
+                "intake_no_other_feed": "core",
+                "public_grant_needs_publication": "core",
+                "no_automatic_scope_without_grant": "core",
+                "intake_feed_mandate": "core",
+                "intake_no_feed_transfer": "core",
+                "document_mandate": "core",
+                "a_feed_is_not_a_document": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 38,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "submission_tagged",
+                    "declName": "law-submission_tagged",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_embedded",
+                    "declName": "law-submission_embedded",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_missing",
+                    "declName": "law-submission_missing",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_absent",
+                    "declName": "law-submission_absent",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_zero",
+                    "declName": "law-submission_zero",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_other",
+                    "declName": "law-submission_other",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_empty_text",
+                    "declName": "law-submission_empty_text",
+                    "status": "proved"
+                },
+                {
+                    "name": "submission_nonempty_text",
+                    "declName": "law-submission_nonempty_text",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_row_stops_every_filing",
+                    "declName": "law-missing_row_stops_every_filing",
+                    "status": "proved"
+                },
+                {
+                    "name": "printed_row_stops_every_filing",
+                    "declName": "law-printed_row_stops_every_filing",
+                    "status": "proved"
+                },
+                {
+                    "name": "window_requires_newer",
+                    "declName": "law-window_requires_newer",
+                    "status": "proved"
+                },
+                {
+                    "name": "window_requires_as_of",
+                    "declName": "law-window_requires_as_of",
+                    "status": "proved"
+                },
+                {
+                    "name": "window_equal_send_denied",
+                    "declName": "law-window_equal_send_denied",
+                    "status": "proved"
+                },
+                {
+                    "name": "window_first_millisecond",
+                    "declName": "law-window_first_millisecond",
+                    "status": "proved"
+                },
+                {
+                    "name": "window_future_denied",
+                    "declName": "law-window_future_denied",
+                    "status": "proved"
+                },
+                {
+                    "name": "replay_is_never_new",
+                    "declName": "law-replay_is_never_new",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_timestamp_no_admission",
+                    "declName": "law-no_timestamp_no_admission",
+                    "status": "proved"
+                },
+                {
+                    "name": "stale_even_if_unused_and_explicit",
+                    "declName": "law-stale_even_if_unused_and_explicit",
+                    "status": "proved"
+                },
+                {
+                    "name": "new_direct_submission",
+                    "declName": "law-new_direct_submission",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_unprintable",
+                    "declName": "law-intake_unprintable",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_blocked",
+                    "declName": "law-intake_blocked",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_no_anonymous_key",
+                    "declName": "law-intake_no_anonymous_key",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_alias_is_one",
+                    "declName": "law-intake_alias_is_one",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_archive_is_text_only",
+                    "declName": "law-intake_archive_is_text_only",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_image_is_separate",
+                    "declName": "law-intake_image_is_separate",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_both_pairs",
+                    "declName": "law-intake_both_pairs",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_protected_needs_keys",
+                    "declName": "law-intake_protected_needs_keys",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_protected_explicit",
+                    "declName": "law-intake_protected_explicit",
+                    "status": "proved"
+                },
+                {
+                    "name": "proxy_cannot_replace_image_grants",
+                    "declName": "law-proxy_cannot_replace_image_grants",
+                    "status": "proved"
+                },
+                {
+                    "name": "proxy_cannot_replace_text_grants",
+                    "declName": "law-proxy_cannot_replace_text_grants",
+                    "status": "proved"
+                },
+                {
+                    "name": "unknown_proxy_cannot_file",
+                    "declName": "law-unknown_proxy_cannot_file",
+                    "status": "proved"
+                },
+                {
+                    "name": "standing_cannot_replace_explicit",
+                    "declName": "law-standing_cannot_replace_explicit",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_no_approval_prefix",
+                    "declName": "law-intake_no_approval_prefix",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_no_silence",
+                    "declName": "law-intake_no_silence",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_excluded_source",
+                    "declName": "law-intake_excluded_source",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_private_explicit_only",
+                    "declName": "law-intake_private_explicit_only",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_speech_public",
+                    "declName": "law-intake_speech_public",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_post_public",
+                    "declName": "law-intake_post_public",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_no_post_extension",
+                    "declName": "law-intake_no_post_extension",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_activity_actor",
+                    "declName": "law-intake_activity_actor",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_no_other_feed",
+                    "declName": "law-intake_no_other_feed",
+                    "status": "proved"
+                },
+                {
+                    "name": "public_grant_needs_publication",
+                    "declName": "law-public_grant_needs_publication",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_automatic_scope_without_grant",
+                    "declName": "law-no_automatic_scope_without_grant",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_feed_mandate",
+                    "declName": "law-intake_feed_mandate",
+                    "status": "proved"
+                },
+                {
+                    "name": "intake_no_feed_transfer",
+                    "declName": "law-intake_no_feed_transfer",
+                    "status": "proved"
+                },
+                {
+                    "name": "document_mandate",
+                    "declName": "law-document_mandate",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_feed_is_not_a_document",
+                    "declName": "law-a_feed_is_not_a_document",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "submission_tagged",
+                "declaration": "law-submission_tagged",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_embedded",
+                "declaration": "law-submission_embedded",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_missing",
+                "declaration": "law-submission_missing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_absent",
+                "declaration": "law-submission_absent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_zero",
+                "declaration": "law-submission_zero",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_other",
+                "declaration": "law-submission_other",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_empty_text",
+                "declaration": "law-submission_empty_text",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "submission_nonempty_text",
+                "declaration": "law-submission_nonempty_text",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_row_stops_every_filing",
+                "declaration": "law-missing_row_stops_every_filing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "printed_row_stops_every_filing",
+                "declaration": "law-printed_row_stops_every_filing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "window_requires_newer",
+                "declaration": "law-window_requires_newer",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "window_requires_as_of",
+                "declaration": "law-window_requires_as_of",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "window_equal_send_denied",
+                "declaration": "law-window_equal_send_denied",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "window_first_millisecond",
+                "declaration": "law-window_first_millisecond",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "window_future_denied",
+                "declaration": "law-window_future_denied",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "replay_is_never_new",
+                "declaration": "law-replay_is_never_new",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_timestamp_no_admission",
+                "declaration": "law-no_timestamp_no_admission",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "stale_even_if_unused_and_explicit",
+                "declaration": "law-stale_even_if_unused_and_explicit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "new_direct_submission",
+                "declaration": "law-new_direct_submission",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_unprintable",
+                "declaration": "law-intake_unprintable",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_blocked",
+                "declaration": "law-intake_blocked",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_no_anonymous_key",
+                "declaration": "law-intake_no_anonymous_key",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_alias_is_one",
+                "declaration": "law-intake_alias_is_one",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_archive_is_text_only",
+                "declaration": "law-intake_archive_is_text_only",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_image_is_separate",
+                "declaration": "law-intake_image_is_separate",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_both_pairs",
+                "declaration": "law-intake_both_pairs",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_protected_needs_keys",
+                "declaration": "law-intake_protected_needs_keys",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_protected_explicit",
+                "declaration": "law-intake_protected_explicit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "proxy_cannot_replace_image_grants",
+                "declaration": "law-proxy_cannot_replace_image_grants",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "proxy_cannot_replace_text_grants",
+                "declaration": "law-proxy_cannot_replace_text_grants",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "unknown_proxy_cannot_file",
+                "declaration": "law-unknown_proxy_cannot_file",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "standing_cannot_replace_explicit",
+                "declaration": "law-standing_cannot_replace_explicit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_no_approval_prefix",
+                "declaration": "law-intake_no_approval_prefix",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_no_silence",
+                "declaration": "law-intake_no_silence",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_excluded_source",
+                "declaration": "law-intake_excluded_source",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_private_explicit_only",
+                "declaration": "law-intake_private_explicit_only",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_speech_public",
+                "declaration": "law-intake_speech_public",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_post_public",
+                "declaration": "law-intake_post_public",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_no_post_extension",
+                "declaration": "law-intake_no_post_extension",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_activity_actor",
+                "declaration": "law-intake_activity_actor",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_no_other_feed",
+                "declaration": "law-intake_no_other_feed",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "public_grant_needs_publication",
+                "declaration": "law-public_grant_needs_publication",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_automatic_scope_without_grant",
+                "declaration": "law-no_automatic_scope_without_grant",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_feed_mandate",
+                "declaration": "law-intake_feed_mandate",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intake_no_feed_transfer",
+                "declaration": "law-intake_no_feed_transfer",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "document_mandate",
+                "declaration": "law-document_mandate",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_feed_is_not_a_document",
+                "declaration": "law-a_feed_is_not_a_document",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "523bba808a92c597d733102062c0f3b0c4c93d5b2ee01211e109ab1ac4013c8e",
+            "results": [
+                {
+                    "name": "allow a missing image grant once the text is cleared",
+                    "target": {
+                        "kind": "law",
+                        "law": "intake_image_is_separate"
+                    },
+                    "kernelSha256": "452ce2b1e9e8517c39a1937f6c2827e4f30c3dee8ce14cb1b12673a83c17f259",
+                    "specSha256": "68548bfc3c99288f71ef83506427fafeb89d4bd2f9d110fb7aa19e3846c9f19b",
+                    "refuted": [
+                        {
+                            "name": "intake_image_is_separate",
+                            "declName": "law-intake_image_is_separate",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `true ≡ false` long terms are shown computed here, as a hole's goal is"
+                        },
+                        {
+                            "name": "proxy_cannot_replace_image_grants",
+                            "declName": "law-proxy_cannot_replace_image_grants",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.complete (cond (specs.independent b2r_arg0) specs.Cleared specs.NeedImage) ≡ specs.independent b2r_arg0`, at `specs.complete (cond (specs.independent b2r_arg0) specs.Cleared specs.NeedImage)` = `true`, `b2r_arg0` = `specs.MkKeys specs.Unconfirmed specs.Unconfirmed`, `specs.independent b2r_arg0` = `false`, `cond (specs.independent b2r_arg0) specs.Cleared specs.NeedImage` = `specs.NeedImage` long terms are shown computed here, as a hole's goal is"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": null,
+        "wasm": {
+            "binary": "not-requested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

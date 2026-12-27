@@ -1,0 +1,243 @@
+-- A two-state exercise, not a theorem about an assembly or a learning model.
+from Prim.Native.Nat use min, ℕ, ◌+◌, ◌-◌, ◌≤◌
+from mathlib.Base.Nat.Laws.Nat use add, add_native
+from std.Path use refl, ◌≡◌
+
+-- Integer masses in a common unit. Each side can offer at most its mass.
+-- Accept only matched flows and retain rejected proposals at the source.
+abbrev pub flow : ℕ → ℕ → ℕ
+flow out back = min out back
+
+abbrev pub after : ℕ → ℕ → ℕ → ℕ
+after mass out back = add (mass - flow out back) (flow back out)
+
+pub detailed_balance : (a b : ℕ) → flow a b ≡ flow b a
+detailed_balance a b = omega
+
+pub stationary : (mass out back : ℕ) → out ≤ mass → after mass out back ≡ mass
+stationary mass out back h =
+  omega (add_native (mass - flow out back) (flow back out), detailed_balance out back)
+
+-- Neither side has to move. Balanced exchange need not find agreement.
+pub frozen : (m : ℕ) → after m 0 0 ≡ m
+frozen m = stationary m 0 0 omega
+
+-- Disagreement costs one unit, agreement zero. Even a common baseline
+-- cannot make this table the sum of two one-person costs. A shared offset
+-- permits any finite signed integer costs to be shifted to naturals.
+pub no_individual_sum : (a b c d offset : ℕ) →
+  a + c ≡ offset → a + d ≡ offset + 1 →
+  b + c ≡ offset + 1 → b + d ≡ offset → ⊥
+no_individual_sum a b c d offset ac ad bc bd = omega
+
+pub witnessed : (after 3 2 1 ≡ 3) × (after 5 1 2 ≡ 5)
+witnessed = (refl, refl)
+
+-- Pack 3: one slot per decision in a sample fixed before inspecting traces.
+from mathlib.Base.Nat.Laws.Nat use add, add_native
+from Prim.Native.Nat use ℕ, suc, zero, ◌+◌, ◌≤◌
+from std.Bool use Bool, false, true
+from std.Logic use ◌↔◌
+from std.Path use ap, refl, ◌≡◌
+
+-- The two flags are guardrails passed and release within bounds, in that order.
+pub data Decision : Type 0 where
+  missing : Bool → Bool → Decision
+  incomplete : Bool → Bool → Decision
+  reconstructed : Bool → Bool → Decision
+
+pub data Sample : Type 0 where
+  empty : Sample
+  entry : Decision → Sample → Sample
+
+abbrev pub credit : Decision → ℕ
+credit (missing g b) = 0
+credit (incomplete g b) = 0
+credit (reconstructed false b) = 0
+credit (reconstructed true false) = 0
+credit (reconstructed true true) = 1
+
+-- Conservation alone would permit swapping a failure and a success.
+only_pass : (d : Decision) → credit d ≡ 1 → d ≡ reconstructed true true
+only_pass (missing g b) h = grind
+only_pass (incomplete g b) h = grind
+only_pass (reconstructed false b) h = grind
+only_pass (reconstructed true false) h = grind
+only_pass (reconstructed true true) h = refl
+
+pub credit_iff : (d : Decision) → (credit d ≡ 1) ↔ (d ≡ reconstructed true true)
+credit_iff d = (only_pass d, λ e. ap credit e)
+
+abbrev pub gap : Decision → ℕ
+gap (missing g b) = 1
+gap (incomplete g b) = 1
+gap (reconstructed g b) = 0
+
+pub trace_status : (g b : Bool) →
+  (gap (missing g b) ≡ 1) × (gap (incomplete g b) ≡ 1) × (gap (reconstructed g b) ≡ 0)
+trace_status g b = (refl, refl, refl)
+
+-- A trace gap takes priority, even when another check also failed.
+abbrev pub other_failure : Decision → ℕ
+other_failure (missing g b) = 0
+other_failure (incomplete g b) = 0
+other_failure (reconstructed false b) = 1
+other_failure (reconstructed true false) = 1
+other_failure (reconstructed true true) = 0
+
+pub one_bucket : (d : Decision) → credit d + gap d + other_failure d ≡ 1
+one_bucket (missing g b) = refl
+one_bucket (incomplete g b) = refl
+one_bucket (reconstructed false b) = refl
+one_bucket (reconstructed true false) = refl
+one_bucket (reconstructed true true) = refl
+
+unfoldable pub total : (Decision → ℕ) → Sample → ℕ
+total f empty = 0
+total f (entry d rest) = add (total f rest) (f d)
+
+pub total_step : (f : Decision → ℕ) (d : Decision) (rest : Sample) →
+  total f (entry d rest) ≡ f d + total f rest
+unfolding total
+total_step f d rest = add_native (total f rest) (f d)
+
+abbrev pub sampled : Sample → ℕ
+sampled = total (λ d. 1)
+
+abbrev pub verified : Sample → ℕ
+verified = total credit
+
+pub every_slot_counts : (d : Decision) (xs : Sample) →
+  sampled (entry d xs) ≡ sampled xs + 1
+every_slot_counts d xs = omega (total_step (λ x. 1) d xs)
+
+pub gap_adds_no_credit : (d : Decision) (xs : Sample) →
+  gap d ≡ 1 → verified (entry d xs) ≡ verified xs
+gap_adds_no_credit d xs h = omega (one_bucket d, total_step credit d xs)
+
+pub partition : (xs : Sample) →
+  verified xs + total gap xs + total other_failure xs ≡ sampled xs
+unfolding total
+partition empty = refl
+partition (entry d xs) =
+  omega (partition xs, one_bucket d, every_slot_counts d xs,
+         total_step credit d xs, total_step gap d xs, total_step other_failure d xs)
+
+unfoldable pub append : Sample → Sample → Sample
+append empty ys = ys
+append (entry d xs) ys = entry d (append xs ys)
+
+-- Applies to all four counts, including the constant-one denominator.
+pub total_append : (f : Decision → ℕ) (xs ys : Sample) →
+  total f (append xs ys) ≡ total f xs + total f ys
+unfolding append total
+total_append f empty ys = omega
+total_append f (entry d xs) ys =
+  omega (total_append f xs ys, total_step f d (append xs ys), total_step f d xs)
+
+pub gap_anywhere : (xs ys : Sample) (d : Decision) → gap d ≡ 1 →
+  verified (append xs (entry d ys)) + 1 ≤ sampled (append xs (entry d ys))
+gap_anywhere xs ys d h =
+  omega (partition (append xs (entry d ys)), total_append gap xs (entry d ys),
+         total_step gap d ys)
+
+pub equal_counts_iff : (xs : Sample) → (verified xs ≡ sampled xs) ↔
+  (total gap xs + total other_failure xs ≡ 0)
+equal_counts_iff xs = (λ h. omega (partition xs), λ h. omega (partition xs))
+
+-- Align each batch to its own frozen size before combining batches.
+-- A missing interior row must already have a placeholder at its original slot.
+unfoldable pub align : ℕ → Sample → Sample
+align zero rows = empty
+align (suc n) empty = entry (missing false false) (align n empty)
+align (suc n) (entry d rows) = entry d (align n rows)
+
+pub frozen_denominator : (n : ℕ) (rows : Sample) → sampled (align n rows) ≡ n
+unfolding align total
+frozen_denominator zero rows = refl
+frozen_denominator (suc n) empty = ap suc (frozen_denominator n empty)
+frozen_denominator (suc n) (entry d rows) = ap suc (frozen_denominator n rows)
+
+pub extra_rows_ignored : (xs ys : Sample) → align (sampled xs) (append xs ys) ≡ xs
+unfolding align total append
+extra_rows_ignored empty ys = refl
+extra_rows_ignored (entry d xs) ys = ap (entry d) (extra_rows_ignored xs ys)
+
+-- Count each absent trailing slot in addition to any gaps already recorded.
+pub padded_gaps : (n : ℕ) (rows : Sample) → sampled rows ≤ n →
+  total gap (align n rows) + sampled rows ≡ total gap rows + n
+unfolding align total
+padded_gaps zero empty h = refl
+padded_gaps zero (entry d rows) h = omega (every_slot_counts d rows)
+padded_gaps (suc n) empty h = omega (padded_gaps n empty omega)
+padded_gaps (suc n) (entry d rows) h =
+  omega (padded_gaps n rows (omega (every_slot_counts d rows)), every_slot_counts d rows,
+         total_step gap d rows, total_step gap d (align n rows))
+
+pub short_cannot_pass : (n : ℕ) (rows : Sample) → sampled rows + 1 ≤ n →
+  verified (align n rows) + 1 ≤ n
+short_cannot_pass n rows h =
+  omega (padded_gaps n rows omega, partition (align n rows), frozen_denominator n rows)
+
+-- The prefix recurrence stops at either end. It does not construct padding.
+unfoldable pub prefix_credit : ℕ → Sample → ℕ
+prefix_credit zero rows = 0
+prefix_credit (suc n) empty = 0
+prefix_credit (suc n) (entry d rows) = credit d + prefix_credit n rows
+
+pub alignment_preserves_credit : (n : ℕ) (rows : Sample) →
+  verified (align n rows) ≡ prefix_credit n rows
+unfolding align total prefix_credit
+alignment_preserves_credit zero rows = refl
+alignment_preserves_credit (suc n) empty =
+  omega (padded_gaps (suc n) empty omega, partition (align (suc n) empty),
+         frozen_denominator (suc n) empty)
+alignment_preserves_credit (suc n) (entry d rows) =
+  omega (alignment_preserves_credit n rows, total_step credit d (align n rows))
+
+-- Zero observations carry no percentage. A reported denominator is positive.
+pub data Result : Type 0 where
+  unmeasured : Result
+  ratio : (n d : ℕ) → 1 ≤ d → n ≤ d → Result
+
+pub report : ℕ → Sample → Result
+report zero rows = unmeasured
+report (suc n) rows =
+  ratio (prefix_credit (suc n) rows) (suc n) omega
+    (omega (alignment_preserves_credit (suc n) rows, partition (align (suc n) rows),
+            frozen_denominator (suc n) rows))
+
+-- Reference audit over an arbitrary finite batch, not the host's review collector.
+pub mod Execution
+pub mod Exchange
+
+from mathlib.Base.Nat.Laws.Nat use add, add_native
+from press_kernel use hardBlockerCount
+from Prim.Native.Nat use ℕ, ◌+◌, ◌≤◌
+from std.Bool use Bool, false, true
+from std.Path use ◌≡◌
+
+pub data Reviews : Type 0 where
+  done : Reviews
+  review : Bool → ℕ → Reviews → Reviews
+
+-- The left side counts failed dimensions, not the number of messages they produced.
+unfoldable pub failures : Reviews → ℕ
+failures done = 0
+failures (review false n rest) = failures rest
+failures (review true n rest) = failures rest + 1
+
+unfoldable pub blockers : Reviews → ℕ
+blockers done = 0
+blockers (review failed n rest) = add (hardBlockerCount failed n) (blockers rest)
+
+pub failed_reviews_survive : (rs : Reviews) → failures rs ≤ blockers rs
+unfolding failures blockers hardBlockerCount
+failed_reviews_survive done = omega
+failed_reviews_survive (review false n rest) =
+  rw (add_native (hardBlockerCount false n) (blockers rest)) (omega (failed_reviews_survive rest))
+failed_reviews_survive (review true n rest) =
+  rw (add_native (hardBlockerCount true n) (blockers rest)) (grind (failed_reviews_survive rest))
+
+pub zero_hides_no_failure : (rs : Reviews) → blockers rs ≡ 0 → failures rs ≡ 0
+zero_hides_no_failure rs h = omega (failed_reviews_survive rs)

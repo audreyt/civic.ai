@@ -1,0 +1,312 @@
+{
+    "model": "release",
+    "laws": 8,
+    "targets": ["regrant_does_not_revive_old_ticket"],
+    "compared": 4,
+    "sources": {
+        "kernel.bend": "aa829a223b7aad91f5d53f2b3e07e6f6b578e47f134ac0a868726fac43b4329e",
+        "LAWS.bend": "8c7c511f08b22e9a6abd0502460137e6ab39b9589057bf5ab8455ca3c4d7a168",
+        "PROOF.bend": "fe4817e81d16bdbc05bef0d9f8503efa56cac103dbfae08d5763fed7af67f67c",
+        "mutants/mutations.json": "1a90b25a1de1370dbc0a59c7cf71a3953720746c2f018075dd524a80bcba6bb8",
+        "README.md": "9ede1fc70aa615701dc513ac5fb0acd7f9216a628b6934ae4370a01467c24bf1",
+        "cases.json": "72eb603e2f657997ead20e91b0b80005153fdd7dade91a7647885d427b4139c7"
+    },
+    "readBack": "ROUNDTRIP functions=3 equations=3 confirmed=3 core=3 reader=0 laws=8 core_laws=8 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "release",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "aa829a223b7aad91f5d53f2b3e07e6f6b578e47f134ac0a868726fac43b4329e",
+                "LAWS.bend": "8c7c511f08b22e9a6abd0502460137e6ab39b9589057bf5ab8455ca3c4d7a168"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "aa829a223b7aad91f5d53f2b3e07e6f6b578e47f134ac0a868726fac43b4329e"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "8c7c511f08b22e9a6abd0502460137e6ab39b9589057bf5ab8455ca3c4d7a168"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "36e696d89285ef6f8767c82fcf0b7d4570357f7438fcad28edd9d83e740c8eea",
+                "bend2rattle.manifest.json": "79714a369fd2f0be8058b3c9da2b1ec0c142c269f3aeaf7d61e0a7629da2ccec",
+                "proofs/Lib.antt": "714414854b8d64094afa7d10e34de7d6dba920d3ff1d9ddfff94f29247b1700b",
+                "roundtrip/Back.bend": "aae1a1319c31a134aca35af911405a9bdf7b8de0ddbd7a3f669cff4b294572e5",
+                "roundtrip/LawsCore.bend": "a78d635ef9a116633831bf4b214b92ab532b22ebec87e6eb500bc8c834285842",
+                "roundtrip/Original.bend": "aa829a223b7aad91f5d53f2b3e07e6f6b578e47f134ac0a868726fac43b4329e",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "0ad40e33d831da735d01c954a9653be3e38fbc090b822293b68b0c13b9d2b81a",
+                "src/kernel.rt": "7a86639b5b7fc30f725899a7038a98874306aba528e8f71babd68a4b1238ff91",
+                "src/laws.rt": "3145da75bc4ba601ec5b3e1c2eded73d73e6d597679c6f4679091644ddfa9cc5",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "59b0573123ae08cfda46fe5bcca31ee55b023285e60997ba9b260f264099fedb",
+                "wasm/index.js": "646b64fdd2c1290a9516ca3df2f25f1e3a310515978efe25bafafd738cb84118",
+                "wasm/kernel.rs": "d91d13d21ed258757d2fc0fffc94e83e9535f0bb0152861b80f96eedb6bb5566",
+                "wasm/lib.rs": "9360183420364f62de672e0b5a8481c813e164fd26dc918c2262da3fdda20097"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 3,
+            "equations": 3,
+            "confirmed": 3,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "retain": "core",
+                "confirm": "core",
+                "revisit": "core"
+            },
+            "laws": 8,
+            "lawsCheckedBy": {
+                "invalidation_is_absorbing": "core",
+                "withdrawal_overrides_approval": "core",
+                "scope_change_requires_restaging": "core",
+                "old_proof_cannot_cover_new_bytes": "core",
+                "gates_and_keeper_both_required": "core",
+                "regrant_does_not_revive_old_ticket": "core",
+                "late_withdrawal_blocks": "core",
+                "intact_ticket_can_pass": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 5,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "invalidation_is_absorbing",
+                    "declName": "law-invalidation_is_absorbing",
+                    "status": "proved"
+                },
+                {
+                    "name": "withdrawal_overrides_approval",
+                    "declName": "law-withdrawal_overrides_approval",
+                    "status": "proved"
+                },
+                {
+                    "name": "scope_change_requires_restaging",
+                    "declName": "law-scope_change_requires_restaging",
+                    "status": "proved"
+                },
+                {
+                    "name": "old_proof_cannot_cover_new_bytes",
+                    "declName": "law-old_proof_cannot_cover_new_bytes",
+                    "status": "proved"
+                },
+                {
+                    "name": "gates_and_keeper_both_required",
+                    "declName": "law-gates_and_keeper_both_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "regrant_does_not_revive_old_ticket",
+                    "declName": "law-regrant_does_not_revive_old_ticket",
+                    "status": "proved"
+                },
+                {
+                    "name": "late_withdrawal_blocks",
+                    "declName": "law-late_withdrawal_blocks",
+                    "status": "proved"
+                },
+                {
+                    "name": "intact_ticket_can_pass",
+                    "declName": "law-intact_ticket_can_pass",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "invalidation_is_absorbing",
+                "declaration": "law-invalidation_is_absorbing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "withdrawal_overrides_approval",
+                "declaration": "law-withdrawal_overrides_approval",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "scope_change_requires_restaging",
+                "declaration": "law-scope_change_requires_restaging",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "old_proof_cannot_cover_new_bytes",
+                "declaration": "law-old_proof_cannot_cover_new_bytes",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "gates_and_keeper_both_required",
+                "declaration": "law-gates_and_keeper_both_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "regrant_does_not_revive_old_ticket",
+                "declaration": "law-regrant_does_not_revive_old_ticket",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "late_withdrawal_blocks",
+                "declaration": "law-late_withdrawal_blocks",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "intact_ticket_can_pass",
+                "declaration": "law-intact_ticket_can_pass",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "1a90b25a1de1370dbc0a59c7cf71a3953720746c2f018075dd524a80bcba6bb8",
+            "results": [
+                {
+                    "name": "discard the invalidation observed at first review",
+                    "target": {
+                        "kind": "law",
+                        "law": "regrant_does_not_revive_old_ticket"
+                    },
+                    "kernelSha256": "33802b6687dfe015d2d3ed56c0444070ff038afd654c63f75aca90f23197d9f9",
+                    "specSha256": "fb36ddcd9ff58fee87095c07032d8040224ab529ef23411952961f6e1da3da90",
+                    "refuted": [
+                        {
+                            "name": "regrant_does_not_revive_old_ticket",
+                            "declName": "law-regrant_does_not_revive_old_ticket",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.revisit false true ≡ false`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "72eb603e2f657997ead20e91b0b80005153fdd7dade91a7647885d427b4139c7",
+            "results": [
+                {
+                    "fn": "revisit",
+                    "args": [false, true],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "revisit",
+                    "args": [true, false],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "revisit",
+                    "args": [true, true],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "confirm",
+                    "args": [true, true, true, false, true, true],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "318c3edfb349f1b6dc9aecc64d8b6cc285b10e42f26bc75b61334c6d9e3c9bbd",
+            "exported": ["retain", "confirm", "revisit"],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

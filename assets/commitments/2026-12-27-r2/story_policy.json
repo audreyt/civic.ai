@@ -1,0 +1,448 @@
+{
+    "model": "story_policy",
+    "laws": 25,
+    "targets": ["paraphrase_cannot_clear_reused_link"],
+    "compared": 0,
+    "sources": {
+        "kernel.bend": "daa9530644e21fa7d1c5863fb3c82bc57a913ec628b466447905b919c3339722",
+        "LAWS.bend": "f7f2df06fc6084ab548647f65cc2d52902fbf101a94fe21f354ab83326cb2fc8",
+        "PROOF.bend": "259d8934e968ab99712d183f1bbb5b5e9fb59a04cf95238259008d1fef598977",
+        "mutants/mutations.json": "ccc69b52e938f5554b733f6fa58f973c7b9ee1237c6b8adc4254dc3d564d0e56",
+        "README.md": "fbd5721a27c1717cd386157cf1f7c79fddfbd14350ec727ead96e42c0a43654f"
+    },
+    "readBack": "ROUNDTRIP functions=4 equations=10 confirmed=10 core=4 reader=0 laws=25 core_laws=25 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "story_policy",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "daa9530644e21fa7d1c5863fb3c82bc57a913ec628b466447905b919c3339722",
+                "LAWS.bend": "f7f2df06fc6084ab548647f65cc2d52902fbf101a94fe21f354ab83326cb2fc8"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "daa9530644e21fa7d1c5863fb3c82bc57a913ec628b466447905b919c3339722"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "f7f2df06fc6084ab548647f65cc2d52902fbf101a94fe21f354ab83326cb2fc8"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "10440ae5a5724d722d5058620d945a9122aed6af45caf44f11d6e87c7347bdc4",
+                "bend2rattle.manifest.json": "2a8f93efcfde9c650615fb591de00cc097160088a5dac1e63635b9da8589d011",
+                "proofs/Invariants.antt": "fcc50b5dd84b90866cf75f661c3c129d95bf1c7ffbadcea3a382d7c0ab225d0c",
+                "proofs/Lib.antt": "f4f97f938edfe74e3c7f37c9e130fa45fd61c99435cef7aff504aa26872396e8",
+                "roundtrip/Back.bend": "03982b56516704a5ac7c94eb121cf3136dc363c93bf97f914a28e43f160f08e8",
+                "roundtrip/LawsCore.bend": "ba684c1c26be8d84f852d700aaa1c68dee69f70485b91c3dc0f65a13b32de90c",
+                "roundtrip/Original.bend": "daa9530644e21fa7d1c5863fb3c82bc57a913ec628b466447905b919c3339722",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "roundtrip/bin_lemmas.bend": "bdf028972757d78993d4a3d84067369b7d58f505a0160d8bb808cd82d9be4841",
+                "roundtrip/u32_lemmas.bend": "83611e521dcc80b89bb3706d899a0982b6f6ee4116948a57ba1f891c197ce2ba",
+                "roundtrip/word_lemmas.bend": "5d961f9ddf20a844ebefc92d7e2f375340bd583855a89eab6b3666c64a5f5f6d",
+                "specs/Lib.antt": "c8972922743297874b46d76edd1860d788fd2f7ba6f46232b635fd312ccd5a3f",
+                "src/kernel.rt": "b83b405718a058ecc7603598bda58bf94a8f533e2a0984732f0a641cf57da79c",
+                "src/laws.rt": "3d92a677cc18774c90af3b9f182253f33175a07ebad6b4daac9aa683a17a10f8",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 4,
+            "equations": 10,
+            "confirmed": 10,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "storyAction": "core",
+                "canCredit": "core",
+                "uniqueStory": "core",
+                "revisionWritten": "core"
+            },
+            "laws": 25,
+            "lawsCheckedBy": {
+                "stale_ignores": "core",
+                "fresh_locked_queues": "core",
+                "fresh_unauthorized_queues": "core",
+                "fresh_failed_review_queues": "core",
+                "fresh_authorized_reviewed_merges": "core",
+                "failed_gates_no_credit": "core",
+                "wrong_issue_no_credit": "core",
+                "wrong_parent_no_credit": "core",
+                "wrong_request_no_credit": "core",
+                "wrong_bundle_no_credit": "core",
+                "exact_binding_can_credit": "core",
+                "absent_stays_absent": "core",
+                "one_slot_allowed": "core",
+                "no_slot_loss": "core",
+                "no_split": "core",
+                "split_one_to_three_rejected": "core",
+                "split_three_to_four_rejected": "core",
+                "split_four_to_five_rejected": "core",
+                "deleting_owned_slot_rejected": "core",
+                "initial_split_rejected": "core",
+                "attribution_is_required": "core",
+                "citation_only_never_clears": "core",
+                "paraphrase_cannot_clear_reused_link": "core",
+                "reported_revision_clears": "core",
+                "new_link_and_new_copy": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 11,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "stale_ignores",
+                    "declName": "law-stale_ignores",
+                    "status": "proved"
+                },
+                {
+                    "name": "fresh_locked_queues",
+                    "declName": "law-fresh_locked_queues",
+                    "status": "proved"
+                },
+                {
+                    "name": "fresh_unauthorized_queues",
+                    "declName": "law-fresh_unauthorized_queues",
+                    "status": "proved"
+                },
+                {
+                    "name": "fresh_failed_review_queues",
+                    "declName": "law-fresh_failed_review_queues",
+                    "status": "proved"
+                },
+                {
+                    "name": "fresh_authorized_reviewed_merges",
+                    "declName": "law-fresh_authorized_reviewed_merges",
+                    "status": "proved"
+                },
+                {
+                    "name": "failed_gates_no_credit",
+                    "declName": "law-failed_gates_no_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "wrong_issue_no_credit",
+                    "declName": "law-wrong_issue_no_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "wrong_parent_no_credit",
+                    "declName": "law-wrong_parent_no_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "wrong_request_no_credit",
+                    "declName": "law-wrong_request_no_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "wrong_bundle_no_credit",
+                    "declName": "law-wrong_bundle_no_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "exact_binding_can_credit",
+                    "declName": "law-exact_binding_can_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "absent_stays_absent",
+                    "declName": "law-absent_stays_absent",
+                    "status": "proved"
+                },
+                {
+                    "name": "one_slot_allowed",
+                    "declName": "law-one_slot_allowed",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_slot_loss",
+                    "declName": "law-no_slot_loss",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_split",
+                    "declName": "law-no_split",
+                    "status": "proved"
+                },
+                {
+                    "name": "split_one_to_three_rejected",
+                    "declName": "law-split_one_to_three_rejected",
+                    "status": "proved"
+                },
+                {
+                    "name": "split_three_to_four_rejected",
+                    "declName": "law-split_three_to_four_rejected",
+                    "status": "proved"
+                },
+                {
+                    "name": "split_four_to_five_rejected",
+                    "declName": "law-split_four_to_five_rejected",
+                    "status": "proved"
+                },
+                {
+                    "name": "deleting_owned_slot_rejected",
+                    "declName": "law-deleting_owned_slot_rejected",
+                    "status": "proved"
+                },
+                {
+                    "name": "initial_split_rejected",
+                    "declName": "law-initial_split_rejected",
+                    "status": "proved"
+                },
+                {
+                    "name": "attribution_is_required",
+                    "declName": "law-attribution_is_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "citation_only_never_clears",
+                    "declName": "law-citation_only_never_clears",
+                    "status": "proved"
+                },
+                {
+                    "name": "paraphrase_cannot_clear_reused_link",
+                    "declName": "law-paraphrase_cannot_clear_reused_link",
+                    "status": "proved"
+                },
+                {
+                    "name": "reported_revision_clears",
+                    "declName": "law-reported_revision_clears",
+                    "status": "proved"
+                },
+                {
+                    "name": "new_link_and_new_copy",
+                    "declName": "law-new_link_and_new_copy",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "stale_ignores",
+                "declaration": "law-stale_ignores",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "fresh_locked_queues",
+                "declaration": "law-fresh_locked_queues",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "fresh_unauthorized_queues",
+                "declaration": "law-fresh_unauthorized_queues",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "fresh_failed_review_queues",
+                "declaration": "law-fresh_failed_review_queues",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "fresh_authorized_reviewed_merges",
+                "declaration": "law-fresh_authorized_reviewed_merges",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "failed_gates_no_credit",
+                "declaration": "law-failed_gates_no_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "wrong_issue_no_credit",
+                "declaration": "law-wrong_issue_no_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "wrong_parent_no_credit",
+                "declaration": "law-wrong_parent_no_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "wrong_request_no_credit",
+                "declaration": "law-wrong_request_no_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "wrong_bundle_no_credit",
+                "declaration": "law-wrong_bundle_no_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "exact_binding_can_credit",
+                "declaration": "law-exact_binding_can_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "absent_stays_absent",
+                "declaration": "law-absent_stays_absent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "one_slot_allowed",
+                "declaration": "law-one_slot_allowed",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_slot_loss",
+                "declaration": "law-no_slot_loss",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_split",
+                "declaration": "law-no_split",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "split_one_to_three_rejected",
+                "declaration": "law-split_one_to_three_rejected",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "split_three_to_four_rejected",
+                "declaration": "law-split_three_to_four_rejected",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "split_four_to_five_rejected",
+                "declaration": "law-split_four_to_five_rejected",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "deleting_owned_slot_rejected",
+                "declaration": "law-deleting_owned_slot_rejected",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "initial_split_rejected",
+                "declaration": "law-initial_split_rejected",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "attribution_is_required",
+                "declaration": "law-attribution_is_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "citation_only_never_clears",
+                "declaration": "law-citation_only_never_clears",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "paraphrase_cannot_clear_reused_link",
+                "declaration": "law-paraphrase_cannot_clear_reused_link",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "reported_revision_clears",
+                "declaration": "law-reported_revision_clears",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "new_link_and_new_copy",
+                "declaration": "law-new_link_and_new_copy",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "ccc69b52e938f5554b733f6fa58f973c7b9ee1237c6b8adc4254dc3d564d0e56",
+            "results": [
+                {
+                    "name": "credit rewritten copy at a reused link without identifying the revision",
+                    "target": {
+                        "kind": "law",
+                        "law": "paraphrase_cannot_clear_reused_link"
+                    },
+                    "kernelSha256": "40bd7691336bee706bf3f5ed622877a145ee502d16d895fd3b8f4791e14e49ad",
+                    "specSha256": "9deb7c44781c5f50f0e7c96e0ff07e6758b4856b640ebb15b7166c16f7cc9357",
+                    "refuted": [
+                        {
+                            "name": "paraphrase_cannot_clear_reused_link",
+                            "declName": "law-paraphrase_cannot_clear_reused_link",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.revisionWritten true true true false ≡ false`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": null,
+        "wasm": {
+            "binary": "not-requested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

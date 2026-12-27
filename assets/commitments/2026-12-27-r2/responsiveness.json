@@ -1,0 +1,782 @@
+{
+    "model": "responsiveness",
+    "laws": 25,
+    "targets": [
+        "clear_appeal_gets_a_caseworker",
+        "uncertainty_gets_bilingual_review",
+        "another_incidents_test_does_not_count",
+        "sentiment_alone_earns_nothing",
+        "another_versions_passing_test_does_not_count"
+    ],
+    "compared": 14,
+    "sources": {
+        "kernel.bend": "6eeccca172f1571457cb004e2c1732a09a9b6a1e92f55c9daa99fb8c1408ece6",
+        "LAWS.bend": "42e8efe67d930f9e5d19b164230b90b12e5421f332ad74fe038f7337f85b1a1f",
+        "PROOF.bend": "7f7e0df7db176ce5ddd07689d6ef73a20ac945f167fa00193ee1258bc5eaf844",
+        "mutants/mutations.json": "12a382c562fd67ef4b81413399981b73a5f0fcd7bc4d96b36041afec77e58fa5",
+        "README.md": "182bfcfe488dd68a5ae9c16745f3d8b4b599eb7d5c6682bfdc9dae608b06705b",
+        "clients/clients.json": "375e10c38d8785d1e74aa41302c520ba1601c00041981d41858179d394895de7",
+        "clients/repair.antt": "214cfb825c92ffaa15947df17d28899e8eae35b6a1727827c693e29baf9403be",
+        "cases.json": "911161636b004febb196db28c658d5d72291dabb800d4e9e459577af9c3f0424"
+    },
+    "readBack": "ROUNDTRIP functions=11 equations=23 confirmed=23 core=11 reader=0 laws=25 core_laws=25 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "responsiveness",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "6eeccca172f1571457cb004e2c1732a09a9b6a1e92f55c9daa99fb8c1408ece6",
+                "LAWS.bend": "42e8efe67d930f9e5d19b164230b90b12e5421f332ad74fe038f7337f85b1a1f"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "6eeccca172f1571457cb004e2c1732a09a9b6a1e92f55c9daa99fb8c1408ece6"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "42e8efe67d930f9e5d19b164230b90b12e5421f332ad74fe038f7337f85b1a1f"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "222e4d2f2e3a9f7958b6e9d83379b07967c1cb32a4ff277a2ea5ccacee37189c",
+                "bend2rattle.manifest.json": "91b0825c38416396cf9e79fcc0be4bb4650148c66200fed87f2df94b1659273b",
+                "proofs/Invariants.antt": "320a8a9a8b4ae5bc22c6d7828f441605da27607e98bf81f3f20544cc3dba5d86",
+                "proofs/Lib.antt": "91fa774aa7c64047749551af182c5629dd60b5ce62707df63ed6325f84eafcec",
+                "roundtrip/Back.bend": "7715ecd68a43461e73874c288055ed7db3e90be8c3fc1889b2195db36aa89b5f",
+                "roundtrip/LawsCore.bend": "9160919e870d084f5c346cf8f574d513a0dbf3434ae19a99b39652af9e209bfa",
+                "roundtrip/Original.bend": "6eeccca172f1571457cb004e2c1732a09a9b6a1e92f55c9daa99fb8c1408ece6",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "4ebe490f4842a19a5c81bfa1dd63ec9b8e096368068ee59e51bb55435ce0b7a5",
+                "src/kernel.rt": "9189a84c903d31d845c319ad2a4911f96ce674f593863e3d03d988789589737a",
+                "src/laws.rt": "71e2f2e09b8e3e3c4fe8e3e92ff3cabac2b3715962c99fab7b24a82181bc7f37",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "57b81f1a723b3b88172a0bbb65bfefbd88abcad96de44f0721604913747b0764",
+                "wasm/index.js": "010507d87283ed3b503fcf5fb51f2ab54a584eacaeae21bfe185381d9d821b4c",
+                "wasm/kernel.rs": "80549d55191576db84f264ebe290c93cd5ac68008956ff030fee05c2a9e37efc",
+                "wasm/lib.rs": "59dd6bcbc1e7cd558f8607073f69fadd4029e52a90711d1f51d0b42ddf05fef9"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 11,
+            "equations": 23,
+            "confirmed": 23,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "route": "core",
+                "may_run": "core",
+                "automatic": "core",
+                "same": "core",
+                "linked": "core",
+                "complete": "core",
+                "revision": "core",
+                "version_pair": "core",
+                "bound_versions": "core",
+                "checked_revision": "core",
+                "credit": "core"
+            },
+            "laws": 25,
+            "lawsCheckedBy": {
+                "appeal_interrupts": "core",
+                "clear_appeal_gets_a_caseworker": "core",
+                "uncertainty_gets_bilingual_review": "core",
+                "uncertainty_holds_automation": "core",
+                "clear_uncontested_claim_can_proceed": "core",
+                "decision_required": "core",
+                "challenge_required": "core",
+                "reply_required": "core",
+                "missing_incident": "core",
+                "missing_remedy": "core",
+                "reply_without_regression_is_incomplete": "core",
+                "matching_records_complete_the_repair": "core",
+                "another_incidents_remedy_does_not_count": "core",
+                "another_incidents_test_does_not_count": "core",
+                "failed_regression_blocks_revision": "core",
+                "passing_still_requires_a_complete_record": "core",
+                "closure_cannot_change_credit": "core",
+                "no_positive_report": "core",
+                "no_accountable_source": "core",
+                "sentiment_alone_earns_nothing": "core",
+                "supported_report_counts": "core",
+                "missing_original_version_holds_repair": "core",
+                "another_rules_appeal_does_not_count": "core",
+                "another_versions_passing_test_does_not_count": "core",
+                "tested_repair_of_the_applied_rule_counts": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 24,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "appeal_interrupts",
+                    "declName": "law-appeal_interrupts",
+                    "status": "proved"
+                },
+                {
+                    "name": "clear_appeal_gets_a_caseworker",
+                    "declName": "law-clear_appeal_gets_a_caseworker",
+                    "status": "proved"
+                },
+                {
+                    "name": "uncertainty_gets_bilingual_review",
+                    "declName": "law-uncertainty_gets_bilingual_review",
+                    "status": "proved"
+                },
+                {
+                    "name": "uncertainty_holds_automation",
+                    "declName": "law-uncertainty_holds_automation",
+                    "status": "proved"
+                },
+                {
+                    "name": "clear_uncontested_claim_can_proceed",
+                    "declName": "law-clear_uncontested_claim_can_proceed",
+                    "status": "proved"
+                },
+                {
+                    "name": "decision_required",
+                    "declName": "law-decision_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "challenge_required",
+                    "declName": "law-challenge_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "reply_required",
+                    "declName": "law-reply_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_incident",
+                    "declName": "law-missing_incident",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_remedy",
+                    "declName": "law-missing_remedy",
+                    "status": "proved"
+                },
+                {
+                    "name": "reply_without_regression_is_incomplete",
+                    "declName": "law-reply_without_regression_is_incomplete",
+                    "status": "proved"
+                },
+                {
+                    "name": "matching_records_complete_the_repair",
+                    "declName": "law-matching_records_complete_the_repair",
+                    "status": "proved"
+                },
+                {
+                    "name": "another_incidents_remedy_does_not_count",
+                    "declName": "law-another_incidents_remedy_does_not_count",
+                    "status": "proved"
+                },
+                {
+                    "name": "another_incidents_test_does_not_count",
+                    "declName": "law-another_incidents_test_does_not_count",
+                    "status": "proved"
+                },
+                {
+                    "name": "failed_regression_blocks_revision",
+                    "declName": "law-failed_regression_blocks_revision",
+                    "status": "proved"
+                },
+                {
+                    "name": "passing_still_requires_a_complete_record",
+                    "declName": "law-passing_still_requires_a_complete_record",
+                    "status": "proved"
+                },
+                {
+                    "name": "closure_cannot_change_credit",
+                    "declName": "law-closure_cannot_change_credit",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_positive_report",
+                    "declName": "law-no_positive_report",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_accountable_source",
+                    "declName": "law-no_accountable_source",
+                    "status": "proved"
+                },
+                {
+                    "name": "sentiment_alone_earns_nothing",
+                    "declName": "law-sentiment_alone_earns_nothing",
+                    "status": "proved"
+                },
+                {
+                    "name": "supported_report_counts",
+                    "declName": "law-supported_report_counts",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_original_version_holds_repair",
+                    "declName": "law-missing_original_version_holds_repair",
+                    "status": "proved"
+                },
+                {
+                    "name": "another_rules_appeal_does_not_count",
+                    "declName": "law-another_rules_appeal_does_not_count",
+                    "status": "proved"
+                },
+                {
+                    "name": "another_versions_passing_test_does_not_count",
+                    "declName": "law-another_versions_passing_test_does_not_count",
+                    "status": "proved"
+                },
+                {
+                    "name": "tested_repair_of_the_applied_rule_counts",
+                    "declName": "law-tested_repair_of_the_applied_rule_counts",
+                    "status": "proved"
+                }
+            ],
+            "theorems": [
+                {
+                    "name": "matches",
+                    "declName": "matches",
+                    "status": "proved",
+                    "file": "repair.antt"
+                },
+                {
+                    "name": "law-matching_records_complete_the_repair",
+                    "declName": "law-matching_records_complete_the_repair",
+                    "status": "proved",
+                    "file": "repair.antt"
+                }
+            ]
+        },
+        "coverage": [
+            {
+                "law": "appeal_interrupts",
+                "declaration": "law-appeal_interrupts",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "clear_appeal_gets_a_caseworker",
+                "declaration": "law-clear_appeal_gets_a_caseworker",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "uncertainty_gets_bilingual_review",
+                "declaration": "law-uncertainty_gets_bilingual_review",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "uncertainty_holds_automation",
+                "declaration": "law-uncertainty_holds_automation",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "clear_uncontested_claim_can_proceed",
+                "declaration": "law-clear_uncontested_claim_can_proceed",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "decision_required",
+                "declaration": "law-decision_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "challenge_required",
+                "declaration": "law-challenge_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "reply_required",
+                "declaration": "law-reply_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_incident",
+                "declaration": "law-missing_incident",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_remedy",
+                "declaration": "law-missing_remedy",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "reply_without_regression_is_incomplete",
+                "declaration": "law-reply_without_regression_is_incomplete",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "matching_records_complete_the_repair",
+                "declaration": "law-matching_records_complete_the_repair",
+                "readBack": "core",
+                "proof": {
+                    "file": "repair.antt",
+                    "theorem": "law-matching_records_complete_the_repair",
+                    "law": "matching_records_complete_the_repair"
+                }
+            },
+            {
+                "law": "another_incidents_remedy_does_not_count",
+                "declaration": "law-another_incidents_remedy_does_not_count",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "another_incidents_test_does_not_count",
+                "declaration": "law-another_incidents_test_does_not_count",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "failed_regression_blocks_revision",
+                "declaration": "law-failed_regression_blocks_revision",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "passing_still_requires_a_complete_record",
+                "declaration": "law-passing_still_requires_a_complete_record",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "closure_cannot_change_credit",
+                "declaration": "law-closure_cannot_change_credit",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_positive_report",
+                "declaration": "law-no_positive_report",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_accountable_source",
+                "declaration": "law-no_accountable_source",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "sentiment_alone_earns_nothing",
+                "declaration": "law-sentiment_alone_earns_nothing",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "supported_report_counts",
+                "declaration": "law-supported_report_counts",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_original_version_holds_repair",
+                "declaration": "law-missing_original_version_holds_repair",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "another_rules_appeal_does_not_count",
+                "declaration": "law-another_rules_appeal_does_not_count",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "another_versions_passing_test_does_not_count",
+                "declaration": "law-another_versions_passing_test_does_not_count",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "tested_repair_of_the_applied_rule_counts",
+                "declaration": "law-tested_repair_of_the_applied_rule_counts",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [
+            {
+                "file": "repair.antt",
+                "sha256": "214cfb825c92ffaa15947df17d28899e8eae35b6a1727827c693e29baf9403be",
+                "theorems": [
+                    "matches",
+                    "law-matching_records_complete_the_repair"
+                ]
+            }
+        ],
+        "clientsManifestSha256": "375e10c38d8785d1e74aa41302c520ba1601c00041981d41858179d394895de7",
+        "mutations": {
+            "planSha256": "12a382c562fd67ef4b81413399981b73a5f0fcd7bc4d96b36041afec77e58fa5",
+            "results": [
+                {
+                    "name": "carry on after a clear appeal",
+                    "target": {
+                        "kind": "law",
+                        "law": "clear_appeal_gets_a_caseworker"
+                    },
+                    "kernelSha256": "0529337f72fe024cff3402381b94e856c31c11ada7a1800118e82e05916d95b8",
+                    "specSha256": "8c7c40a39f35518ab33580f9c6db303b4f6d0d592430c4276ae9faaa6ff5c9ea",
+                    "refuted": [
+                        {
+                            "name": "appeal_interrupts",
+                            "declName": "law-appeal_interrupts",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.automatic b2r_arg0 true ≡ false`, at `specs.automatic b2r_arg0 true` = `true`, `b2r_arg0` = `false`, `specs.route b2r_arg0 true` = `specs.Proceed`"
+                        },
+                        {
+                            "name": "clear_appeal_gets_a_caseworker",
+                            "declName": "law-clear_appeal_gets_a_caseworker",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.route false true ≡ specs.Caseworker`"
+                        }
+                    ]
+                },
+                {
+                    "name": "send a translation doubt to the ordinary queue",
+                    "target": {
+                        "kind": "law",
+                        "law": "uncertainty_gets_bilingual_review"
+                    },
+                    "kernelSha256": "11cf6d2a819810f6eb34a387f78e8de41596e34328ec84fc859cde51071d143c",
+                    "specSha256": "dd085760c0706adfcd2061ff8f76fa4ec9ad8a1400808c07e170ab508cd05368",
+                    "refuted": [
+                        {
+                            "name": "uncertainty_gets_bilingual_review",
+                            "declName": "law-uncertainty_gets_bilingual_review",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.route true b2r_arg0 ≡ specs.Bilingual`"
+                        }
+                    ]
+                },
+                {
+                    "name": "accept the remedy without checking which test passed",
+                    "target": {
+                        "kind": "law",
+                        "law": "another_incidents_test_does_not_count"
+                    },
+                    "kernelSha256": "30be47072a1fa0c65e77ec0f1c5668f3567b566c8ea3bcc779767ed4db3bd113",
+                    "specSha256": "533c050bd37326fc0a5d8c98ed390da6d34868e7e8936df85d5811ba5647a2a0",
+                    "refuted": [
+                        {
+                            "name": "another_incidents_test_does_not_count",
+                            "declName": "law-another_incidents_test_does_not_count",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.revision (specs.MkHistory true true true) (specs.MkRepair 2 2 3) true ≡ false`"
+                        }
+                    ],
+                    "notFound": [
+                        {
+                            "name": "reply_without_regression_is_incomplete",
+                            "declName": "law-reply_without_regression_is_incomplete",
+                            "status": "not found",
+                            "detail": "`grind` found no proof. It did not look into `specs.same (x' + 1) b2r_arg1`, so these may not break the goal: the goal fails, where it asks for `specs.complete (specs.MkHistory true true true) (specs.MkRepair b2r_arg0 b2r_arg1 0) ≡ false`, at `specs.complete (specs.MkHistory true true true) (specs.MkRepair b2r_arg0 b2r_arg1 0)` = `true`, `b2r_arg0` = `1`"
+                        }
+                    ]
+                },
+                {
+                    "name": "substitute closure for independent corroboration",
+                    "target": {
+                        "kind": "law",
+                        "law": "sentiment_alone_earns_nothing"
+                    },
+                    "kernelSha256": "935b7cce6d394c6dfb6b658a7aae1523c2a0a7ff0439995f1d805ef2f976d86c",
+                    "specSha256": "54d58f1449e62c33efba5e4f5122bf6be56257d5269232b2d84a49ab4bdca9a9",
+                    "refuted": [
+                        {
+                            "name": "closure_cannot_change_credit",
+                            "declName": "law-closure_cannot_change_credit",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.credit (specs.MkFeedback true b2r_arg0 b2r_arg1 b2r_arg2) ≡ specs.credit (specs.MkFeedback false b2r_arg0 b2r_arg1 b2r_arg2)`, at `specs.credit (specs.MkFeedback true b2r_arg0 b2r_arg1 b2r_arg2)` = `true`, `specs.credit (specs.MkFeedback false b2r_arg0 b2r_arg1 b2r_arg2)` = `false`, `b2r_arg0` = `true`, `b2r_arg1` = `true`, `b2r_arg2` = `false`, `b2r_arg1 && (true || b2r_arg2)` = `true`, `b2r_arg1 && (false || b2r_arg2)` = `false`"
+                        },
+                        {
+                            "name": "sentiment_alone_earns_nothing",
+                            "declName": "law-sentiment_alone_earns_nothing",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.credit (specs.MkFeedback true true true false) ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "credit a passing regression from a different rule version",
+                    "target": {
+                        "kind": "law",
+                        "law": "another_versions_passing_test_does_not_count"
+                    },
+                    "kernelSha256": "04eed2ac039c6371c1b30851aec4ea787dc0594fe6c0b7bc3de54091e89badb0",
+                    "specSha256": "0ecbe97b5b6ea0c9d196be469adb0a6c241d9d13d3ffd40779003910904a07b7",
+                    "refuted": [
+                        {
+                            "name": "another_versions_passing_test_does_not_count",
+                            "declName": "law-another_versions_passing_test_does_not_count",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.checked_revision (specs.MkHistory true true true) (specs.MkRepair 2 2 2) true (specs.MkVersions 1 1 2 1) ≡ false`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "911161636b004febb196db28c658d5d72291dabb800d4e9e459577af9c3f0424",
+            "results": [
+                {
+                    "fn": "automatic",
+                    "args": [false, false],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "automatic",
+                    "args": [false, true],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "automatic",
+                    "args": [true, false],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "automatic",
+                    "args": [true, true],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "linked",
+                    "args": [2, 2, 2],
+                    "expected": true,
+                    "argTypes": ["Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "linked",
+                    "args": [2, 2, 0],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "linked",
+                    "args": [2, 2, 3],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "linked",
+                    "args": [2, 1, 2],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "linked",
+                    "args": [0, 0, 0],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bound_versions",
+                    "args": [1, 1, 2, 2],
+                    "expected": true,
+                    "argTypes": ["Nat", "Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bound_versions",
+                    "args": [1, 3, 2, 2],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bound_versions",
+                    "args": [1, 1, 2, 1],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bound_versions",
+                    "args": [0, 0, 2, 2],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bound_versions",
+                    "args": [1, 1, 0, 0],
+                    "expected": false,
+                    "argTypes": ["Nat", "Nat", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "d35cebfe6b872a711ea91b50665a2b241a195dc2c47518c9e01c02e88c313849",
+            "exported": [
+                "route",
+                "may_run",
+                "automatic",
+                "same",
+                "linked",
+                "complete",
+                "revision",
+                "version_pair",
+                "bound_versions",
+                "checked_revision",
+                "credit"
+            ],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

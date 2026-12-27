@@ -1,0 +1,735 @@
+{
+    "model": "responsibility",
+    "laws": 17,
+    "targets": [
+        "unfunded_flood_case_waits",
+        "reversal_reinstates_a_previously_enabled_waiver"
+    ],
+    "compared": 18,
+    "sources": {
+        "kernel.bend": "d0aad2a7fabb55904fe5d91c5a97a750c1dd51b6e98180d37f453b3994f60ce0",
+        "LAWS.bend": "f56074448ad3a63818c6020c94cc2802dab5a329e50459f1024792bd6e6cf5b9",
+        "PROOF.bend": "b5dd2b306d4a386839d6b93a5287828e186b28446d1f9c003bdba7217a50727c",
+        "mutants/mutations.json": "0032af2c47acd6182d0b3e7537fc568bdd04b7c82d82d342895310b9ff43b961",
+        "README.md": "a03407fb06d29fbe7d72440a320b0cb0d3cfcaf548910efb3ba4fe66c79ac973",
+        "cases.json": "48d5086810803297c1813487aa15e67c387ae351ed9115929462e18b3997031e"
+    },
+    "readBack": "ROUNDTRIP functions=6 equations=9 confirmed=9 core=6 reader=0 laws=17 core_laws=17 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "responsibility",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "d0aad2a7fabb55904fe5d91c5a97a750c1dd51b6e98180d37f453b3994f60ce0",
+                "LAWS.bend": "f56074448ad3a63818c6020c94cc2802dab5a329e50459f1024792bd6e6cf5b9"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "d0aad2a7fabb55904fe5d91c5a97a750c1dd51b6e98180d37f453b3994f60ce0"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "f56074448ad3a63818c6020c94cc2802dab5a329e50459f1024792bd6e6cf5b9"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "4edadf6e9c5e301f92c35c2287d68b9fc2fac90da62b9e6b918f42c7d63e8399",
+                "bend2rattle.manifest.json": "70ae11af9b00fafb443db667a3d63124b9cf800ea1b1a248ef15ce2842d57328",
+                "proofs/Lib.antt": "e3826bd73b4a5dd4143ca8f0805963e7b6f8edbfdc44205f0748b1209f190c74",
+                "roundtrip/Back.bend": "a6cff7b9e4a4f01f9325b91e95d3a460299d4b5e45616353b4456e616301c61f",
+                "roundtrip/LawsCore.bend": "71a82dd2b1d5bb013a0876a7ea8856ecc4ac45fb13d2fdc28f7003cd767fa243",
+                "roundtrip/Original.bend": "d0aad2a7fabb55904fe5d91c5a97a750c1dd51b6e98180d37f453b3994f60ce0",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "64afb8d65c7d2a382240fed3ca77af3cbc3318d021e00e3cf617b04d56beda12",
+                "src/kernel.rt": "e928e4fc728418422ad54edd9946d174225e30160ed3a6c2417f2e792420e030",
+                "src/laws.rt": "d02f1a8abdd46c9736490017a2d39a133eb9ebe8b91742a353be3f760c0df2e1",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "3049a7c1862f7a72707b221cc8aa69bc94e404778bd905495ffd0569871483ec",
+                "wasm/index.js": "365623ce5dd411e17a926b676d452602d31ce1b8bb31613a22e5c7b735251252",
+                "wasm/kernel.rs": "b0295a6e24341968ce3267cee6efc1f7972a58b3512ba1dee83779b13f1a7eed",
+                "wasm/lib.rs": "5c419c2f27321d8399a34e46339c30c608ecd4e940a101a76383f9b5a3853ef2"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 6,
+            "equations": 9,
+            "confirmed": 9,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "ready": "core",
+                "answered": "core",
+                "kept": "core",
+                "narrow": "core",
+                "mayAct": "core",
+                "step": "core"
+            },
+            "laws": 17,
+            "lawsCheckedBy": {
+                "no_owner_no_assignment": "core",
+                "money_does_not_confer_authority": "core",
+                "resources_must_cover_the_duty": "core",
+                "adoption_answers_the_recommendation": "core",
+                "deviation_needs_reason_and_remedy": "core",
+                "a_promise_is_not_delivery": "core",
+                "delivery_counts_through_the_deadline": "core",
+                "upgrades_intersect_existing_permissions": "core",
+                "new_capability_cannot_open_an_ungranted_action": "core",
+                "the_brake_holds_every_action": "core",
+                "outstanding_cases_may_start_only_before_the_deadline": "core",
+                "unfunded_flood_case_waits": "core",
+                "reversal_restores_the_prior_rule": "core",
+                "expiry_restores_the_prior_rule": "core",
+                "a_live_exception_stays_temporary": "core",
+                "restoring_time_cannot_revive_a_reversed_exception": "core",
+                "reversal_reinstates_a_previously_enabled_waiver": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 9,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "no_owner_no_assignment",
+                    "declName": "law-no_owner_no_assignment",
+                    "status": "proved"
+                },
+                {
+                    "name": "money_does_not_confer_authority",
+                    "declName": "law-money_does_not_confer_authority",
+                    "status": "proved"
+                },
+                {
+                    "name": "resources_must_cover_the_duty",
+                    "declName": "law-resources_must_cover_the_duty",
+                    "status": "proved"
+                },
+                {
+                    "name": "adoption_answers_the_recommendation",
+                    "declName": "law-adoption_answers_the_recommendation",
+                    "status": "proved"
+                },
+                {
+                    "name": "deviation_needs_reason_and_remedy",
+                    "declName": "law-deviation_needs_reason_and_remedy",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_promise_is_not_delivery",
+                    "declName": "law-a_promise_is_not_delivery",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_counts_through_the_deadline",
+                    "declName": "law-delivery_counts_through_the_deadline",
+                    "status": "proved"
+                },
+                {
+                    "name": "upgrades_intersect_existing_permissions",
+                    "declName": "law-upgrades_intersect_existing_permissions",
+                    "status": "proved"
+                },
+                {
+                    "name": "new_capability_cannot_open_an_ungranted_action",
+                    "declName": "law-new_capability_cannot_open_an_ungranted_action",
+                    "status": "proved"
+                },
+                {
+                    "name": "the_brake_holds_every_action",
+                    "declName": "law-the_brake_holds_every_action",
+                    "status": "proved"
+                },
+                {
+                    "name": "outstanding_cases_may_start_only_before_the_deadline",
+                    "declName": "law-outstanding_cases_may_start_only_before_the_deadline",
+                    "status": "proved"
+                },
+                {
+                    "name": "unfunded_flood_case_waits",
+                    "declName": "law-unfunded_flood_case_waits",
+                    "status": "proved"
+                },
+                {
+                    "name": "reversal_restores_the_prior_rule",
+                    "declName": "law-reversal_restores_the_prior_rule",
+                    "status": "proved"
+                },
+                {
+                    "name": "expiry_restores_the_prior_rule",
+                    "declName": "law-expiry_restores_the_prior_rule",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_live_exception_stays_temporary",
+                    "declName": "law-a_live_exception_stays_temporary",
+                    "status": "proved"
+                },
+                {
+                    "name": "restoring_time_cannot_revive_a_reversed_exception",
+                    "declName": "law-restoring_time_cannot_revive_a_reversed_exception",
+                    "status": "proved"
+                },
+                {
+                    "name": "reversal_reinstates_a_previously_enabled_waiver",
+                    "declName": "law-reversal_reinstates_a_previously_enabled_waiver",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "no_owner_no_assignment",
+                "declaration": "law-no_owner_no_assignment",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "money_does_not_confer_authority",
+                "declaration": "law-money_does_not_confer_authority",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "resources_must_cover_the_duty",
+                "declaration": "law-resources_must_cover_the_duty",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "adoption_answers_the_recommendation",
+                "declaration": "law-adoption_answers_the_recommendation",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "deviation_needs_reason_and_remedy",
+                "declaration": "law-deviation_needs_reason_and_remedy",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_promise_is_not_delivery",
+                "declaration": "law-a_promise_is_not_delivery",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_counts_through_the_deadline",
+                "declaration": "law-delivery_counts_through_the_deadline",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "upgrades_intersect_existing_permissions",
+                "declaration": "law-upgrades_intersect_existing_permissions",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "new_capability_cannot_open_an_ungranted_action",
+                "declaration": "law-new_capability_cannot_open_an_ungranted_action",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "the_brake_holds_every_action",
+                "declaration": "law-the_brake_holds_every_action",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "outstanding_cases_may_start_only_before_the_deadline",
+                "declaration": "law-outstanding_cases_may_start_only_before_the_deadline",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "unfunded_flood_case_waits",
+                "declaration": "law-unfunded_flood_case_waits",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "reversal_restores_the_prior_rule",
+                "declaration": "law-reversal_restores_the_prior_rule",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "expiry_restores_the_prior_rule",
+                "declaration": "law-expiry_restores_the_prior_rule",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_live_exception_stays_temporary",
+                "declaration": "law-a_live_exception_stays_temporary",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "restoring_time_cannot_revive_a_reversed_exception",
+                "declaration": "law-restoring_time_cannot_revive_a_reversed_exception",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "reversal_reinstates_a_previously_enabled_waiver",
+                "declaration": "law-reversal_reinstates_a_previously_enabled_waiver",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "0032af2c47acd6182d0b3e7537fc568bdd04b7c82d82d342895310b9ff43b961",
+            "results": [
+                {
+                    "name": "count one unavailable resource unit as funded",
+                    "target": {
+                        "kind": "law",
+                        "law": "unfunded_flood_case_waits"
+                    },
+                    "kernelSha256": "682385f84efa157332a3d7b8a72cf6cf471ac351d91c3c47b1ed1c02775e3e4d",
+                    "specSha256": "fa9cbfd6ee50b90042580ed8a337fec8ec178bd7541f29fd858675714e23fb8d",
+                    "refuted": [
+                        {
+                            "name": "resources_must_cover_the_duty",
+                            "declName": "law-resources_must_cover_the_duty",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.ready true true b2r_arg0 b2r_arg1 ≡ leb b2r_arg0 b2r_arg1`, at `specs.ready true true b2r_arg0 b2r_arg1` = `true`, `leb b2r_arg0 b2r_arg1` = `false`, `b2r_arg0` = `1`, `compare b2r_arg0 b2r_arg1` = `gt`, `b2r_arg1` = `0` (to paste this, add: from Prim.Native.Nat use compare, gt)"
+                        },
+                        {
+                            "name": "unfunded_flood_case_waits",
+                            "declName": "law-unfunded_flood_case_waits",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.mayAct false 47 48 true true true true 3 2 ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "always switch off the waiver instead of restoring its previous setting",
+                    "target": {
+                        "kind": "law",
+                        "law": "reversal_reinstates_a_previously_enabled_waiver"
+                    },
+                    "kernelSha256": "fbadf382ed95c698195808ba7ad0785f3c7c584c43d81ec284e40b1fe29000fc",
+                    "specSha256": "f1f5b337e0af1afeecac3a2829283e129ed42fde42002f1b4c3e36af0182e4bc",
+                    "refuted": [
+                        {
+                            "name": "reversal_restores_the_prior_rule",
+                            "declName": "law-reversal_restores_the_prior_rule",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `false ≡ b2r_arg0`, at `b2r_arg0` = `true`"
+                        },
+                        {
+                            "name": "restoring_time_cannot_revive_a_reversed_exception",
+                            "declName": "law-restoring_time_cannot_revive_a_reversed_exception",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `false ≡ b2r_arg0`, at `b2r_arg0` = `true`"
+                        },
+                        {
+                            "name": "reversal_reinstates_a_previously_enabled_waiver",
+                            "declName": "law-reversal_reinstates_a_previously_enabled_waiver",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.step (specs.Emergency true false) true 2 ≡ specs.Stable true`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "48d5086810803297c1813487aa15e67c387ae351ed9115929462e18b3997031e",
+            "results": [
+                {
+                    "fn": "ready",
+                    "args": [true, true, 3, 3],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "ready",
+                    "args": [true, true, 3, 2],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "ready",
+                    "args": [true, false, 3, 3],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "ready",
+                    "args": [false, true, 3, 3],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "answered",
+                    "args": [true, false, false],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "answered",
+                    "args": [false, true, true],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "answered",
+                    "args": [false, true, false],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "answered",
+                    "args": [false, false, true],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "kept",
+                    "args": [true, 48, 48, true, true, 3, 3],
+                    "expected": true,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "kept",
+                    "args": [true, 49, 48, true, true, 3, 3],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "kept",
+                    "args": [false, 47, 48, true, true, 3, 3],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "kept",
+                    "args": [true, 47, 48, true, true, 3, 2],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "mayAct",
+                    "args": [false, 47, 48, true, true, true, true, 3, 3],
+                    "expected": true,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "mayAct",
+                    "args": [false, 47, 48, true, true, true, true, 3, 2],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "mayAct",
+                    "args": [true, 47, 48, true, true, true, true, 3, 3],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "mayAct",
+                    "args": [false, 48, 48, true, true, true, true, 3, 3],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "mayAct",
+                    "args": [false, 47, 48, false, true, true, true, 3, 3],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "mayAct",
+                    "args": [false, 47, 48, true, false, true, true, 3, 3],
+                    "expected": false,
+                    "argTypes": [
+                        "Bool",
+                        "Nat",
+                        "Nat",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Bool",
+                        "Nat",
+                        "Nat"
+                    ],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "7fee533214b4fbf7c49fb5f29075fce52221e93bb2981a9cc339557a0632d349",
+            "exported": [
+                "ready",
+                "answered",
+                "kept",
+                "narrow",
+                "mayAct",
+                "step"
+            ],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

@@ -92,7 +92,8 @@ Carol Gilligan 在《In a Human Voice》（2023）中點出這種修練鍛鍊的
 <details><summary>查對更正後的紀錄</summary>
 <p>不能。地圖要保留這份異議，不能把它算成贊成。試著在虛構案例裡沿用先前的贊成票，就會違反一條已證明的規則。規則擋下的是那句話，急難救助照常進行。</p>
 <p><strong>到現場問。</strong>名冊是誰列的？租屋者能用自己的語言讀到紀錄、提出更正嗎？證明補不上缺席的聲音。</p>
-<p><a href="/assets/commitments/2026-12-27/attention.txt">看規則</a> · <a href="/assets/commitments/2026-12-27/attention.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p><a href="/assets/commitments/2026-12-27-r2/attention.txt">看規則</a> · <a href="/assets/commitments/2026-12-27-r2/attention.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p>解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun scripts/commitments.ts attention</code>。這個案例沒有實地稽核。若要<a href="https://github.com/audreyt/civic.ai/issues/new?title=Amendment%20proposed%3A%20%2Ftw%2F1%2F">提出修正</a>，請註明版本與案例，不要附私人紀錄。</p>
 </details>
 </aside>
 

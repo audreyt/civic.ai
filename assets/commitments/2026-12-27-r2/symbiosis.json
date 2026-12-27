@@ -1,0 +1,660 @@
+{
+    "model": "symbiosis",
+    "laws": 21,
+    "targets": [
+        "switch_off",
+        "old_manifest_fails",
+        "duplicate_hides_appeal",
+        "appeal_counted_twice"
+    ],
+    "compared": 10,
+    "sources": {
+        "kernel.bend": "34d52ece92be08e96b44f78232118e70d955193567f8e9ef3707972ba932dec1",
+        "LAWS.bend": "1e29ed56758153406fc8f9d83dd9a15d19f1262f47dd01aeebdf65c54823cab5",
+        "PROOF.bend": "3c7536dacde01abd1a106ffd231febdeab39b47e901498dbf200680f4c566ae2",
+        "mutants/mutations.json": "45c648dbe288b64c892729c7197c81b61255f8514dff8cdce376935080a6750d",
+        "README.md": "258843d4f0d6af78997e08bb7903553613022d36767d8e3d2c1a9e5778bcefbc",
+        "cases.json": "79e528697d5a64584b40a4902f5667195db33e2bb53a92ba5688102d9a94729d"
+    },
+    "readBack": "ROUNDTRIP functions=5 equations=11 confirmed=11 core=5 reader=0 laws=21 core_laws=21 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "symbiosis",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "34d52ece92be08e96b44f78232118e70d955193567f8e9ef3707972ba932dec1",
+                "LAWS.bend": "1e29ed56758153406fc8f9d83dd9a15d19f1262f47dd01aeebdf65c54823cab5"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "34d52ece92be08e96b44f78232118e70d955193567f8e9ef3707972ba932dec1"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "1e29ed56758153406fc8f9d83dd9a15d19f1262f47dd01aeebdf65c54823cab5"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "39b0ba773ae7e130de76c4bc9e7f3a0be5fa48ddf4b10e3f723fb650bd3f8db6",
+                "bend2rattle.manifest.json": "deaec235489822360b74d8dc69db7fea44e364eeae9b2bc68d0fa2764b29a790",
+                "proofs/Invariants.antt": "e4d6455d7307b5650b1f48e812bdf93faca8976c059e593910608e4fa35004c5",
+                "proofs/Lib.antt": "26b5b5620e225df733f037bf2148a0df405f15c74d4bdcd2be4e9e19520ba63b",
+                "roundtrip/Back.bend": "a3ee4b886d2f9f06ef27080cfafe9bccb3c687f6ee8cdaed4d3ac6aa68aecb3e",
+                "roundtrip/LawsCore.bend": "7c5dd880b6cdb874faaa3f6039cdf55b435fafe379db7cb03d8d0e7494604914",
+                "roundtrip/Original.bend": "34d52ece92be08e96b44f78232118e70d955193567f8e9ef3707972ba932dec1",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "7c62d258cd341578bdaca27af611e2b508ef24f50b85f1966159d21d0122482e",
+                "src/kernel.rt": "111a67b0cefc21f8f8a6c9727d31d833b313ec75ff45c1f0ff3657139335ed29",
+                "src/laws.rt": "20a0ab089f7e7bf0c9fa4cab98978d5cb2db43d0d527e1623d1d2d7a69493b90",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "9eb094035fa3ac9c5b4555d4863655017b97f37375275d48cf1fe2aa21f0a0c1",
+                "wasm/index.js": "b0b2b1402b1da7353b8d61f91916f168a76c498409a9ea425e26818d282e55c4",
+                "wasm/kernel.rs": "f4d77151652fdfb2cd2806ffe620310a7be48d99adb474b33e90517f0db6369e",
+                "wasm/lib.rs": "d97c0e04e41e39d3a88fe6b29dca68acc03061d10232516aaa0b8f0638e7fcab"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 5,
+            "equations": 11,
+            "confirmed": 11,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "act": "core",
+                "Bool_xor": "core",
+                "reconcile": "core",
+                "ready": "core",
+                "flood": "core"
+            },
+            "laws": 21,
+            "lawsCheckedBy": {
+                "sunset_stops_every_act": "core",
+                "no_expansion": "core",
+                "cap_stops_relief": "core",
+                "relief_window": "core",
+                "histories_block_export": "core",
+                "empty_docket": "core",
+                "surplus_receipt": "core",
+                "missing_receipt": "core",
+                "check_the_entire_docket": "core",
+                "appeal_adds_one_duty": "core",
+                "neither_fails": "core",
+                "both_fail": "core",
+                "handover_step": "core",
+                "resolution_step": "core",
+                "settling_appeal_preserves_earlier_duties": "core",
+                "previous_slot_cannot_take_appeal": "core",
+                "switch_off": "core",
+                "old_manifest_fails": "core",
+                "appeal_received": "core",
+                "duplicate_hides_appeal": "core",
+                "appeal_counted_twice": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 13,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "sunset_stops_every_act",
+                    "declName": "law-sunset_stops_every_act",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_expansion",
+                    "declName": "law-no_expansion",
+                    "status": "proved"
+                },
+                {
+                    "name": "cap_stops_relief",
+                    "declName": "law-cap_stops_relief",
+                    "status": "proved"
+                },
+                {
+                    "name": "relief_window",
+                    "declName": "law-relief_window",
+                    "status": "proved"
+                },
+                {
+                    "name": "histories_block_export",
+                    "declName": "law-histories_block_export",
+                    "status": "proved"
+                },
+                {
+                    "name": "empty_docket",
+                    "declName": "law-empty_docket",
+                    "status": "proved"
+                },
+                {
+                    "name": "surplus_receipt",
+                    "declName": "law-surplus_receipt",
+                    "status": "proved"
+                },
+                {
+                    "name": "missing_receipt",
+                    "declName": "law-missing_receipt",
+                    "status": "proved"
+                },
+                {
+                    "name": "check_the_entire_docket",
+                    "declName": "law-check_the_entire_docket",
+                    "status": "proved"
+                },
+                {
+                    "name": "appeal_adds_one_duty",
+                    "declName": "law-appeal_adds_one_duty",
+                    "status": "proved"
+                },
+                {
+                    "name": "neither_fails",
+                    "declName": "law-neither_fails",
+                    "status": "proved"
+                },
+                {
+                    "name": "both_fail",
+                    "declName": "law-both_fail",
+                    "status": "proved"
+                },
+                {
+                    "name": "handover_step",
+                    "declName": "law-handover_step",
+                    "status": "proved"
+                },
+                {
+                    "name": "resolution_step",
+                    "declName": "law-resolution_step",
+                    "status": "proved"
+                },
+                {
+                    "name": "settling_appeal_preserves_earlier_duties",
+                    "declName": "law-settling_appeal_preserves_earlier_duties",
+                    "status": "proved"
+                },
+                {
+                    "name": "previous_slot_cannot_take_appeal",
+                    "declName": "law-previous_slot_cannot_take_appeal",
+                    "status": "proved"
+                },
+                {
+                    "name": "switch_off",
+                    "declName": "law-switch_off",
+                    "status": "proved"
+                },
+                {
+                    "name": "old_manifest_fails",
+                    "declName": "law-old_manifest_fails",
+                    "status": "proved"
+                },
+                {
+                    "name": "appeal_received",
+                    "declName": "law-appeal_received",
+                    "status": "proved"
+                },
+                {
+                    "name": "duplicate_hides_appeal",
+                    "declName": "law-duplicate_hides_appeal",
+                    "status": "proved"
+                },
+                {
+                    "name": "appeal_counted_twice",
+                    "declName": "law-appeal_counted_twice",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "sunset_stops_every_act",
+                "declaration": "law-sunset_stops_every_act",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_expansion",
+                "declaration": "law-no_expansion",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "cap_stops_relief",
+                "declaration": "law-cap_stops_relief",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "relief_window",
+                "declaration": "law-relief_window",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "histories_block_export",
+                "declaration": "law-histories_block_export",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "empty_docket",
+                "declaration": "law-empty_docket",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "surplus_receipt",
+                "declaration": "law-surplus_receipt",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "missing_receipt",
+                "declaration": "law-missing_receipt",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "check_the_entire_docket",
+                "declaration": "law-check_the_entire_docket",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "appeal_adds_one_duty",
+                "declaration": "law-appeal_adds_one_duty",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "neither_fails",
+                "declaration": "law-neither_fails",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "both_fail",
+                "declaration": "law-both_fail",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "handover_step",
+                "declaration": "law-handover_step",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "resolution_step",
+                "declaration": "law-resolution_step",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "settling_appeal_preserves_earlier_duties",
+                "declaration": "law-settling_appeal_preserves_earlier_duties",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "previous_slot_cannot_take_appeal",
+                "declaration": "law-previous_slot_cannot_take_appeal",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "switch_off",
+                "declaration": "law-switch_off",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "old_manifest_fails",
+                "declaration": "law-old_manifest_fails",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "appeal_received",
+                "declaration": "law-appeal_received",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "duplicate_hides_appeal",
+                "declaration": "law-duplicate_hides_appeal",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "appeal_counted_twice",
+                "declaration": "law-appeal_counted_twice",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "45c648dbe288b64c892729c7197c81b61255f8514dff8cdce376935080a6750d",
+            "results": [
+                {
+                    "name": "extend the old mandate through the cutoff",
+                    "target": {
+                        "kind": "law",
+                        "law": "switch_off"
+                    },
+                    "kernelSha256": "6fe51fa6185393e56aaa82857d50ea16b875e9d1bc67d76f6e190e4d0c7853f1",
+                    "specSha256": "c573f43d65e795b316e09df194837d37d51c5f39a339ebcb6011dd371e0f5f8a",
+                    "refuted": [
+                        {
+                            "name": "sunset_stops_every_act",
+                            "declName": "law-sunset_stops_every_act",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.act (6 + b2r_arg0) b2r_arg1 b2r_arg2 ≡ false`, at `specs.act (6 + b2r_arg0) b2r_arg1 b2r_arg2` = `true`, `b2r_arg1` = `true`, `b2r_arg2` = `true`, `leb (6 + b2r_arg0) 6` = `true`, `b2r_arg2 && leb (6 + b2r_arg0) 6` = `true`, `b2r_arg0` = `0`"
+                        },
+                        {
+                            "name": "relief_window",
+                            "declName": "law-relief_window",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.act b2r_arg0 true true ≡ ltb b2r_arg0 6`, at `specs.act b2r_arg0 true true` = `true`, `ltb b2r_arg0 6` = `false`, `b2r_arg0` = `6`, `compare (suc b2r_arg0) 6` = `gt` (to paste this, add: from Prim.Native.Nat use compare, gt)"
+                        },
+                        {
+                            "name": "switch_off",
+                            "declName": "law-switch_off",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.act 6 true true ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "freeze the docket before the last appeal",
+                    "target": {
+                        "kind": "law",
+                        "law": "old_manifest_fails"
+                    },
+                    "kernelSha256": "3a3007173ce440c7c4c6d1e880308f72a0c923d11749b2a0abf295b8d99e80fc",
+                    "specSha256": "477c5aef586e4bcac74276e594f48ac27aa05f0ab4203fcb2806f6fb3be8da50",
+                    "refuted": [
+                        {
+                            "name": "appeal_adds_one_duty",
+                            "declName": "law-appeal_adds_one_duty",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.ready false (specs.MkDocket b2r_arg0 true) b2r_arg1 ≡ specs.ready false (specs.MkDocket (b2r_arg0 + 1) false) b2r_arg1`, at `specs.ready false (specs.MkDocket (b2r_arg0 + 1) false) b2r_arg1` = `false`, `specs.ready false (specs.MkDocket b2r_arg0 true) b2r_arg1` = `true`, `b2r_arg1` = `specs.NilReceipt`, `b2r_arg0` = `0`"
+                        },
+                        {
+                            "name": "settling_appeal_preserves_earlier_duties",
+                            "declName": "law-settling_appeal_preserves_earlier_duties",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.reconcile b2r_arg0 (specs.ConReceipt (specs.MkReceipt b2r_arg0 b2r_arg1 (not b2r_arg1)) b2r_arg2) ≡ specs.reconcile b2r_arg0 b2r_arg2`, at `specs.ready false (specs.MkDocket b2r_arg0 true) (specs.ConReceipt (specs.MkReceipt b2r_arg0 b2r_arg1 (not b2r_arg1)) b2r_arg2)` = `false`, `specs.reconcile b2r_arg0 b2r_arg2` = `true`, `b2r_arg2` = `specs.NilReceipt`, `b2r_arg1` = `false`, `not b2r_arg1` = `true`, `b2r_arg0` = `0` long terms are shown computed here, as a hole's goal is"
+                        },
+                        {
+                            "name": "previous_slot_cannot_take_appeal",
+                            "declName": "law-previous_slot_cannot_take_appeal",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.ready false (specs.MkDocket (b2r_arg0 + 1) true) (specs.ConReceipt (specs.MkReceipt b2r_arg0 true false) b2r_arg1) ≡ false`, at `specs.ready false (specs.MkDocket (b2r_arg0 + 1) true) (specs.ConReceipt (specs.MkReceipt b2r_arg0 true false) b2r_arg1)` = `true`, `b2r_arg1` = `specs.NilReceipt`, `b2r_arg0` = `0`"
+                        },
+                        {
+                            "name": "old_manifest_fails",
+                            "declName": "law-old_manifest_fails",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.ready false (specs.MkDocket 1 true) (specs.ConReceipt (specs.MkReceipt 0 false true) specs.NilReceipt) ≡ false`"
+                        },
+                        {
+                            "name": "appeal_received",
+                            "declName": "law-appeal_received",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.flood 1 true false ≡ true`"
+                        }
+                    ]
+                },
+                {
+                    "name": "count receipts without matching their slots",
+                    "target": {
+                        "kind": "law",
+                        "law": "duplicate_hides_appeal"
+                    },
+                    "kernelSha256": "f7d694a974a4f935c0a4a5bcac6bf65730eb14fe170ed40390f9be679587ff47",
+                    "specSha256": "d1ba1266e458887b9f99e9d9e800c63c42407325b999b62d0223d4625ad5da66",
+                    "refuted": [
+                        {
+                            "name": "handover_step",
+                            "declName": "law-handover_step",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.reconcile (0 + 1) (specs.ConReceipt (specs.MkReceipt b2r_arg0 true false) specs.NilReceipt) ≡ eqb b2r_arg0 0 && specs.reconcile 0 specs.NilReceipt`, at `eqb b2r_arg0 0 && specs.reconcile 0 specs.NilReceipt` = `false`, `b2r_arg0` = `1`, `eqb b2r_arg0 0` = `false`"
+                        },
+                        {
+                            "name": "resolution_step",
+                            "declName": "law-resolution_step",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.reconcile (0 + 1) (specs.ConReceipt (specs.MkReceipt b2r_arg0 false true) specs.NilReceipt) ≡ eqb b2r_arg0 0 && specs.reconcile 0 specs.NilReceipt`, at `eqb b2r_arg0 0 && specs.reconcile 0 specs.NilReceipt` = `false`, `b2r_arg0` = `1`, `eqb b2r_arg0 0` = `false`"
+                        },
+                        {
+                            "name": "duplicate_hides_appeal",
+                            "declName": "law-duplicate_hides_appeal",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.flood 0 true false ≡ false`"
+                        }
+                    ],
+                    "notFound": [
+                        {
+                            "name": "previous_slot_cannot_take_appeal",
+                            "declName": "law-previous_slot_cannot_take_appeal",
+                            "status": "not found",
+                            "detail": "`grind` found no proof. It did not look into `specs.ready false (specs.MkDocket (b2r_arg0 + 1) true) (specs.ConReceipt (specs.MkReceipt b2r_arg0 true false) b2r_arg1)`, so these may not break the goal: the goal fails, where it asks for `specs.ready false (specs.MkDocket (b2r_arg0 + 1) true) (specs.ConReceipt (specs.MkReceipt b2r_arg0 true false) b2r_arg1) ≡ false`, at `specs.ready false (specs.MkDocket (b2r_arg0 + 1) true) (specs.ConReceipt (specs.MkReceipt b2r_arg0 true false) b2r_arg1)` = `true`"
+                        }
+                    ]
+                },
+                {
+                    "name": "allow the same appeal to be handed over and resolved",
+                    "target": {
+                        "kind": "law",
+                        "law": "appeal_counted_twice"
+                    },
+                    "kernelSha256": "c54670bac7da291502f8019961abe4431c1653fb1fde0d33075b8147fa50719e",
+                    "specSha256": "c5d6c361d4d39406e2446b3cf42cd90dc4658c71c1a59b4028bf88e47ab27008",
+                    "refuted": [
+                        {
+                            "name": "both_fail",
+                            "declName": "law-both_fail",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.reconcile (b2r_arg0 + 1) (specs.ConReceipt (specs.MkReceipt b2r_arg1 true true) b2r_arg2) ≡ false`, at `specs.reconcile (b2r_arg0 + 1) (specs.ConReceipt (specs.MkReceipt b2r_arg1 true true) b2r_arg2)` = `true`, `b2r_arg2` = `specs.NilReceipt`, `b2r_arg0` = `0`, `b2r_arg1` = `0`"
+                        },
+                        {
+                            "name": "appeal_counted_twice",
+                            "declName": "law-appeal_counted_twice",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.flood 1 true true ≡ false`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "79e528697d5a64584b40a4902f5667195db33e2bb53a92ba5688102d9a94729d",
+            "results": [
+                {
+                    "fn": "act",
+                    "args": [5, true, true],
+                    "expected": true,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "act",
+                    "args": [6, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "act",
+                    "args": [7, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "act",
+                    "args": [5, false, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "act",
+                    "args": [5, true, false],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [1, true, false],
+                    "expected": true,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [1, false, true],
+                    "expected": true,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [1, false, false],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [1, true, true],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "flood",
+                    "args": [0, true, false],
+                    "expected": false,
+                    "argTypes": ["Nat", "Bool", "Bool"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "ee8c0d5b88bb3a3f4280a396f8d69eaa53a429d6a97ea84a2a049e9a6bdf2b0a",
+            "exported": ["act", "reconcile", "ready", "flood"],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

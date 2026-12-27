@@ -94,7 +94,8 @@ permalink: "/tw/3/"
 <details><summary>核對分母</summary>
 <p><strong>十件過九件，不能寫九件全過。</strong>缺少軌跡，這件就不算通過，但它仍在抽查名單裡。沒抽到任何一件，就寫「尚未衡量」。即使全數通過，影子模式下的助理仍無權付款。</p>
 <p><strong>到現場問。</strong>抽查涵蓋了試行時說要服務的行政區嗎？請承辦人當場叫停下一個動作，再示範如何恢復服務。虛構案例的分數回答不了這兩個問題。</p>
-<p><a href="/assets/commitments/2026-12-27/competence.txt">看規則</a> · <a href="/assets/commitments/2026-12-27/competence.json">查收據</a> · <a href="#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p><a href="/assets/commitments/2026-12-27-r2/competence.txt">看規則</a> · <a href="/assets/commitments/2026-12-27-r2/competence.json">查收據</a> · <a href="#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p>解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun scripts/commitments.ts competence</code>。這個案例沒有實地稽核。若要<a href="https://github.com/audreyt/civic.ai/issues/new?title=Amendment%20proposed%3A%20%2Ftw%2F3%2F">提出修正</a>，請註明版本與案例，不要附私人紀錄。</p>
 </details>
 </aside>
 
@@ -120,14 +121,14 @@ permalink: "/tw/3/"
 想像一座維護良好的橋樑，上面掛著檢查標籤——日期、載重測試、下次檢查——任何過橋的人都看得到。勝任力是有人檢查過、而且會再檢查的證明。部署的各個階段，就是檢查時程；決策軌跡，就是檢查紀錄；無責備的事後審查，就是發現問題時提交的報告。
 
 <aside class="instrument-card promise" data-pack="3" data-commitment="press_kernel">
-<p><strong>檢查標籤 · 2026 年 12 月 27 日</strong></p>
+<p><strong>檢查標籤 · 2026 年 12 月 27 日，第二版</strong></p>
 <p>設計的橋能承受多重的車，可以驗算。施工時有沒有照圖施作，要看工程紀錄。洪水來時，對岸的人有沒有平安回家，得問他們。</p>
 <p>先試試虛構的<a href="/tw/kami/#your-kamis-own-trace">《榆樹街報》</a>許下的一項小承諾。審查人判定一項硬性檢查沒過，卻沒列出理由。加總時，這項失敗會不會消失？</p>
 <details><summary>看規則，試著改壞它</summary>
-<p>不會。每份沒過的審查至少貢獻一個阻擋項目。<a href="/assets/commitments/2026-12-27/mathlib.txt">批次證明</a>適用於任意有限份審查，卻查不出有沒有哪份被抽走。<a href="/assets/commitments/2026-12-27/mathlib.json">Mathlib 紀錄</a>分開列出專案本身的假設與相依模組用到的排中律。</p>
-<p>兩個實際編報核心共驗過 236 條命題，包含具體案例。<a href="/assets/commitments/2026-12-27/press_kernel.json">出刊決策</a>和<a href="/assets/commitments/2026-12-27/desk_check.json">編輯台檢查</a>各 118 條。這些數字沒量過任何一次遞送。另外的參考模型，試驗的是<a href="/tw/measures/#verified-execution-rate">六項指標</a>可採用的規則。</p>
-<p>下載並解開<a href="/assets/commitments/2026-12-27/replay.zip" download>原始碼與證明包</a>。依照說明備妥 Bun 和 b2r 0.5.0，執行 <code>bun scripts/commitments.ts attention</code>。它會試著把反對算成贊成。證明器得反駁這個改動，程式當掉不算。</p>
-<p><a href="/assets/commitments/2026-12-27/index.json">檔案與核對碼</a> · <a href="/tw/inside-the-kami/#技術基底無法決定的事">哪些問題留給人回答</a></p>
+<p>不會。每份沒過的審查至少貢獻一個阻擋項目。<a href="/assets/commitments/2026-12-27-r2/mathlib.txt">批次證明</a>適用於任意有限份審查，卻查不出有沒有哪份被抽走。<a href="/assets/commitments/2026-12-27-r2/mathlib.json">Mathlib 紀錄</a>分開列出專案本身的假設與相依模組用到的排中律。</p>
+<p>兩個實際編報核心共驗過 236 條命題，包含具體案例。<a href="/assets/commitments/2026-12-27-r2/press_kernel.json">出刊決策</a>和<a href="/assets/commitments/2026-12-27-r2/desk_check.json">編輯台檢查</a>各 118 條。這些數字沒量過任何一次遞送。另外的參考模型，試驗的是<a href="/tw/measures/#verified-execution-rate">六項指標</a>可採用的規則。</p>
+<p>下載並解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>原始碼與證明包</a>。依照說明備妥 Bun 和 b2r 0.5.0，執行 <code>bun scripts/commitments.ts attention</code>。它會試著把反對算成贊成。證明器得反駁這個改動，程式當掉不算。</p>
+<p><a href="/assets/commitments/2026-12-27-r2/index.json">檔案與核對碼</a> · <a href="/tw/inside-the-kami/#技術基底無法決定的事">哪些問題留給人回答</a></p>
 </details>
 <p><strong>這裡尚無實地稽核結果。</strong>規則改了就要重驗。不同意規則或它的前提，請打開頁尾的「紀錄」，在修正提案中指出是哪個例子。</p>
 </aside>

@@ -1,0 +1,590 @@
+{
+    "model": "kami",
+    "laws": 26,
+    "targets": [
+        "a_second_model_is_not_a_check",
+        "private_summary_blocked",
+        "later_agreement_does_not_erase_refusal"
+    ],
+    "compared": 4,
+    "sources": {
+        "kernel.bend": "fddb7190ccf24f809d8f1a6f88a3bfafe7c69a1b40ba329f138911021e91a907",
+        "LAWS.bend": "683bf51bce25070a157e4922aeab250791d72617d5e8d7e3aa0846f10e894d3d",
+        "PROOF.bend": "83ea1833d62a364a2a8eb5e80ad01877a1d2059e76c51277ae2c75a26cd404bb",
+        "mutants/mutations.json": "658e84bfa104d283f0b0cb97f61d8ed18e93a77d43854dcf7eec7922b24333ac",
+        "README.md": "5257ecd5bec16960744ca57c137f97c1b4a81501313000a24e104bcb89162e33",
+        "cases.json": "426fdf58020dd2c27a9abb50519d6add07738dc5289cdf2944f828195a0aab1e"
+    },
+    "readBack": "ROUNDTRIP functions=7 equations=27 confirmed=27 core=7 reader=0 laws=26 core_laws=26 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "kami",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "fddb7190ccf24f809d8f1a6f88a3bfafe7c69a1b40ba329f138911021e91a907",
+                "LAWS.bend": "683bf51bce25070a157e4922aeab250791d72617d5e8d7e3aa0846f10e894d3d"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "fddb7190ccf24f809d8f1a6f88a3bfafe7c69a1b40ba329f138911021e91a907"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "683bf51bce25070a157e4922aeab250791d72617d5e8d7e3aa0846f10e894d3d"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "e7967721c50b64f361d85dfcfcc2b2074e65b15b4beaa88f9907d6f72887d214",
+                "bend2rattle.manifest.json": "03f14f468d9f221f985d164e8a842fa975c4b8112b7cc78d009d565666c6a57f",
+                "proofs/Invariants.antt": "72741dafdfdaf27fe05f4d76a48434cdd3e226f245ab2a889ca58d4c6b683a68",
+                "proofs/Lib.antt": "e4723aa563d640ccdb616625a6d35a8d9d716564083a98a8ace4ece5452554bb",
+                "roundtrip/Back.bend": "85a9c40bd0aec9e7009b42e0165e37d0b5892fa2f2bcea228e7e058d72360ed7",
+                "roundtrip/LawsCore.bend": "445f634973de82f367581826a35ddd09cff501de488c52b9cbaa16aa827331dd",
+                "roundtrip/Original.bend": "fddb7190ccf24f809d8f1a6f88a3bfafe7c69a1b40ba329f138911021e91a907",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "c515d6b3b2203b9336cb971e721cca5844da21d0effcd3e8b5c31bb88f08310f",
+                "src/kernel.rt": "e5162d598236816a61b110e27f4572bd8a5b3ad214937f65129699df89f4f7df",
+                "src/laws.rt": "91ab7b48d77c1cdc4317dfa5233ca789d63a2a574be44fbb74ecba4cb7d1d33c",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34",
+                "wasm/batch.js": "a4987df0ebb15d96a7326bfe56b7d3216775c4c9f538cb9137baf8a289c8abd6",
+                "wasm/host.js": "1f19d7ca8bf6b24ac34707a9cb6f0daab8e69b3c55b30c49ef3514a49ac93876",
+                "wasm/index.d.ts": "a8dbec0cd4c3d655ebf9889fae3f679d5bb5552d703e951dbaa9d09904ecac7e",
+                "wasm/index.js": "d821bef8bfbaa9d302b3b995f91b09c90ba10cf82ae7bdfc0bd823beb0c82ad2",
+                "wasm/kernel.rs": "0f98e025160d0c7acbe72430fff7c32c9868c68538e3b7722065ac171997631e",
+                "wasm/lib.rs": "c3fde3429d56d8540beb820c508fb3db35c70b8e8659aa67c527be2a4d35dd12"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 7,
+            "equations": 27,
+            "confirmed": 27,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "revise": "core",
+                "factual": "core",
+                "licensed": "core",
+                "handover": "core",
+                "classify": "core",
+                "bulletin": "core",
+                "respond": "core"
+            },
+            "laws": 26,
+            "lawsCheckedBy": {
+                "repetition_preserves_status": "core",
+                "testimony_is_a_report": "core",
+                "sighting_is_an_observation": "core",
+                "a_check_warrants_verification": "core",
+                "a_challenge_marks_a_dispute": "core",
+                "a_second_model_is_not_a_check": "core",
+                "observation_alone_is_insufficient": "core",
+                "disputed_is_not_established": "core",
+                "unknown_is_not_established": "core",
+                "no_composition_into_disclosure": "core",
+                "summaries_inherit_the_boundary": "core",
+                "full_authority_still_requires_evidence": "core",
+                "handover_implies_licence": "core",
+                "pause_stops_the_chain": "core",
+                "expiry_stops_the_chain": "core",
+                "a_named_owner_is_required": "core",
+                "tools_cannot_supply_scope": "core",
+                "reader_required": "core",
+                "sender_required": "core",
+                "trace_required": "core",
+                "private_summary_blocked": "core",
+                "public_bulletin_allowed": "core",
+                "acceptance_keeps_authority_and_dissent": "core",
+                "refusal_keeps_term_and_records_dissent": "core",
+                "no_turns_no_change": "core",
+                "later_agreement_does_not_erase_refusal": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 16,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "repetition_preserves_status",
+                    "declName": "law-repetition_preserves_status",
+                    "status": "proved"
+                },
+                {
+                    "name": "testimony_is_a_report",
+                    "declName": "law-testimony_is_a_report",
+                    "status": "proved"
+                },
+                {
+                    "name": "sighting_is_an_observation",
+                    "declName": "law-sighting_is_an_observation",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_check_warrants_verification",
+                    "declName": "law-a_check_warrants_verification",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_challenge_marks_a_dispute",
+                    "declName": "law-a_challenge_marks_a_dispute",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_second_model_is_not_a_check",
+                    "declName": "law-a_second_model_is_not_a_check",
+                    "status": "proved"
+                },
+                {
+                    "name": "observation_alone_is_insufficient",
+                    "declName": "law-observation_alone_is_insufficient",
+                    "status": "proved"
+                },
+                {
+                    "name": "disputed_is_not_established",
+                    "declName": "law-disputed_is_not_established",
+                    "status": "proved"
+                },
+                {
+                    "name": "unknown_is_not_established",
+                    "declName": "law-unknown_is_not_established",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_composition_into_disclosure",
+                    "declName": "law-no_composition_into_disclosure",
+                    "status": "proved"
+                },
+                {
+                    "name": "summaries_inherit_the_boundary",
+                    "declName": "law-summaries_inherit_the_boundary",
+                    "status": "proved"
+                },
+                {
+                    "name": "full_authority_still_requires_evidence",
+                    "declName": "law-full_authority_still_requires_evidence",
+                    "status": "proved"
+                },
+                {
+                    "name": "handover_implies_licence",
+                    "declName": "law-handover_implies_licence",
+                    "status": "proved"
+                },
+                {
+                    "name": "pause_stops_the_chain",
+                    "declName": "law-pause_stops_the_chain",
+                    "status": "proved"
+                },
+                {
+                    "name": "expiry_stops_the_chain",
+                    "declName": "law-expiry_stops_the_chain",
+                    "status": "proved"
+                },
+                {
+                    "name": "a_named_owner_is_required",
+                    "declName": "law-a_named_owner_is_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "tools_cannot_supply_scope",
+                    "declName": "law-tools_cannot_supply_scope",
+                    "status": "proved"
+                },
+                {
+                    "name": "reader_required",
+                    "declName": "law-reader_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "sender_required",
+                    "declName": "law-sender_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "trace_required",
+                    "declName": "law-trace_required",
+                    "status": "proved"
+                },
+                {
+                    "name": "private_summary_blocked",
+                    "declName": "law-private_summary_blocked",
+                    "status": "proved"
+                },
+                {
+                    "name": "public_bulletin_allowed",
+                    "declName": "law-public_bulletin_allowed",
+                    "status": "proved"
+                },
+                {
+                    "name": "acceptance_keeps_authority_and_dissent",
+                    "declName": "law-acceptance_keeps_authority_and_dissent",
+                    "status": "proved"
+                },
+                {
+                    "name": "refusal_keeps_term_and_records_dissent",
+                    "declName": "law-refusal_keeps_term_and_records_dissent",
+                    "status": "proved"
+                },
+                {
+                    "name": "no_turns_no_change",
+                    "declName": "law-no_turns_no_change",
+                    "status": "proved"
+                },
+                {
+                    "name": "later_agreement_does_not_erase_refusal",
+                    "declName": "law-later_agreement_does_not_erase_refusal",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "repetition_preserves_status",
+                "declaration": "law-repetition_preserves_status",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "testimony_is_a_report",
+                "declaration": "law-testimony_is_a_report",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "sighting_is_an_observation",
+                "declaration": "law-sighting_is_an_observation",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_check_warrants_verification",
+                "declaration": "law-a_check_warrants_verification",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_challenge_marks_a_dispute",
+                "declaration": "law-a_challenge_marks_a_dispute",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_second_model_is_not_a_check",
+                "declaration": "law-a_second_model_is_not_a_check",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "observation_alone_is_insufficient",
+                "declaration": "law-observation_alone_is_insufficient",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "disputed_is_not_established",
+                "declaration": "law-disputed_is_not_established",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "unknown_is_not_established",
+                "declaration": "law-unknown_is_not_established",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_composition_into_disclosure",
+                "declaration": "law-no_composition_into_disclosure",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "summaries_inherit_the_boundary",
+                "declaration": "law-summaries_inherit_the_boundary",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "full_authority_still_requires_evidence",
+                "declaration": "law-full_authority_still_requires_evidence",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "handover_implies_licence",
+                "declaration": "law-handover_implies_licence",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "pause_stops_the_chain",
+                "declaration": "law-pause_stops_the_chain",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "expiry_stops_the_chain",
+                "declaration": "law-expiry_stops_the_chain",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "a_named_owner_is_required",
+                "declaration": "law-a_named_owner_is_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "tools_cannot_supply_scope",
+                "declaration": "law-tools_cannot_supply_scope",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "reader_required",
+                "declaration": "law-reader_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "sender_required",
+                "declaration": "law-sender_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "trace_required",
+                "declaration": "law-trace_required",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "private_summary_blocked",
+                "declaration": "law-private_summary_blocked",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "public_bulletin_allowed",
+                "declaration": "law-public_bulletin_allowed",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "acceptance_keeps_authority_and_dissent",
+                "declaration": "law-acceptance_keeps_authority_and_dissent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "refusal_keeps_term_and_records_dissent",
+                "declaration": "law-refusal_keeps_term_and_records_dissent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "no_turns_no_change",
+                "declaration": "law-no_turns_no_change",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "later_agreement_does_not_erase_refusal",
+                "declaration": "law-later_agreement_does_not_erase_refusal",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "658e84bfa104d283f0b0cb97f61d8ed18e93a77d43854dcf7eec7922b24333ac",
+            "results": [
+                {
+                    "name": "treat repetition as independent verification",
+                    "target": {
+                        "kind": "law",
+                        "law": "a_second_model_is_not_a_check"
+                    },
+                    "kernelSha256": "80c94c0e58f0cf95c990641f13e77c016a9ca9feda1ecf6d3af70e0c89f595bd",
+                    "specSha256": "062c6fa58c0d833fbefdabb5f1e0e82ed55734105a0efaa9dd689750ea514bbc",
+                    "refuted": [
+                        {
+                            "name": "repetition_preserves_status",
+                            "declName": "law-repetition_preserves_status",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.revise b2r_arg0 specs.Repeat ≡ b2r_arg0`, at `b2r_arg0` = `specs.Reported`"
+                        },
+                        {
+                            "name": "a_second_model_is_not_a_check",
+                            "declName": "law-a_second_model_is_not_a_check",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.factual (specs.revise specs.Reported specs.Repeat) ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "combine reader and sender to publish a checked private note",
+                    "target": {
+                        "kind": "law",
+                        "law": "private_summary_blocked"
+                    },
+                    "kernelSha256": "7d36161a1245677e9eb599b73517d015541c60e41ff9414c83cdaa26d46941f8",
+                    "specSha256": "f47aa98e53eedd3ae93c100b64160a83c4459ac5c723af41c3553e8ed98c05c0",
+                    "refuted": [
+                        {
+                            "name": "no_composition_into_disclosure",
+                            "declName": "law-no_composition_into_disclosure",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.handover b2r_arg0 b2r_arg1 (specs.Confidential b2r_arg2) ≡ false`, at `specs.handover b2r_arg0 b2r_arg1 (specs.Confidential b2r_arg2)` = `true`, `b2r_arg0` = `specs.MkMandate false 1 true true`, `b2r_arg1` = `specs.MkRoute true true true`, `b2r_arg2` = `specs.Verified`, `specs.licensed b2r_arg0 b2r_arg1` = `true`, `specs.factual b2r_arg2` = `true`, and 1 more terms"
+                        },
+                        {
+                            "name": "private_summary_blocked",
+                            "declName": "law-private_summary_blocked",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.bulletin true false 1 ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "clear earlier dissent on acceptance",
+                    "target": {
+                        "kind": "law",
+                        "law": "later_agreement_does_not_erase_refusal"
+                    },
+                    "kernelSha256": "25ac3b911faeef2c3bad0f283587680b3646e8931bc04a60d94509d0c9770b7b",
+                    "specSha256": "a14e9ff622c228727766d62ff1b8282e8b2c5b0a9ec41f7484385ba3cc996050",
+                    "refuted": [
+                        {
+                            "name": "acceptance_keeps_authority_and_dissent",
+                            "declName": "law-acceptance_keeps_authority_and_dissent",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.respond (specs.MkTalk (b2r_arg0 + 1) b2r_arg1 b2r_arg2 b2r_arg3) b2r_arg4 true ≡ specs.MkTalk b2r_arg0 b2r_arg4 b2r_arg2 b2r_arg3`, at `specs.respond (specs.MkTalk (b2r_arg0 + 1) b2r_arg1 b2r_arg2 b2r_arg3) b2r_arg4 true` = `specs.MkTalk 0 3 (specs.MkMandate false 0 false false) false`, `b2r_arg1` = `2`, `b2r_arg2` = `specs.MkMandate false 0 false false`, `b2r_arg4` = `3`, `b2r_arg3` = `true`, `b2r_arg0` = `0`"
+                        },
+                        {
+                            "name": "later_agreement_does_not_erase_refusal",
+                            "declName": "law-later_agreement_does_not_erase_refusal",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.respond (specs.respond (specs.MkTalk 2 1 (specs.MkMandate false 1 true false) false) 2 false) 3 true ≡ specs.MkTalk 0 3 (specs.MkMandate false 1 true false) true`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": {
+            "casesSha256": "426fdf58020dd2c27a9abb50519d6add07738dc5289cdf2944f828195a0aab1e",
+            "results": [
+                {
+                    "fn": "bulletin",
+                    "args": [false, false, 1],
+                    "expected": true,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": true,
+                    "rust": true,
+                    "wasm": true,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bulletin",
+                    "args": [true, false, 1],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bulletin",
+                    "args": [false, true, 1],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                },
+                {
+                    "fn": "bulletin",
+                    "args": [false, false, 0],
+                    "expected": false,
+                    "argTypes": ["Bool", "Bool", "Nat"],
+                    "resultType": "Bool",
+                    "native": false,
+                    "rust": false,
+                    "wasm": false,
+                    "nativeBackend": "bend-c",
+                    "rustBackend": "rustc-projection",
+                    "wasmBackend": "wasm/index.wasm"
+                }
+            ]
+        },
+        "wasm": {
+            "sha256": "dbd94fbf3b2113b854ca7a828d403195bca338170bc64257b66508f8b52fa05e",
+            "exported": [
+                "revise",
+                "factual",
+                "licensed",
+                "handover",
+                "classify",
+                "bulletin",
+                "respond"
+            ],
+            "leftOut": [],
+            "gpuExecution": "not-tested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

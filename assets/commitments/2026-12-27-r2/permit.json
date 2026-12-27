@@ -1,0 +1,814 @@
+{
+    "model": "permit",
+    "laws": 52,
+    "targets": ["pin_rejects_replacement", "arm_duplicate_denied"],
+    "compared": 0,
+    "sources": {
+        "kernel.bend": "525512e051cafc6ef8ad7ff3cfeab363a78db6d82ffaf5802ea94c8623c8fa15",
+        "LAWS.bend": "21ee39966ead7d4bb904aec1ae15ba5c3fea2147a42979310ddb90e98ea609b8",
+        "PROOF.bend": "c3f0352b07ff140c420b35453e0e6c688e194206f5a6c64e43333eb038f6f48a",
+        "mutants/mutations.json": "7f99e6c88f88179e2d94672b0ffac5f10c2b71231d37bb7adbdcc0622e5be3f4",
+        "README.md": "8ecad5620708a2d48bdae3294bb609cc9f9519db7a3ea1aa305f3d448a518920"
+    },
+    "readBack": "ROUNDTRIP functions=22 equations=32 confirmed=32 core=22 reader=0 laws=52 core_laws=52 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "permit",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "525512e051cafc6ef8ad7ff3cfeab363a78db6d82ffaf5802ea94c8623c8fa15",
+                "LAWS.bend": "21ee39966ead7d4bb904aec1ae15ba5c3fea2147a42979310ddb90e98ea609b8"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "525512e051cafc6ef8ad7ff3cfeab363a78db6d82ffaf5802ea94c8623c8fa15"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "21ee39966ead7d4bb904aec1ae15ba5c3fea2147a42979310ddb90e98ea609b8"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "0350ffcc9b0a66e4f0c207c2ff23843a58f953037d0385142d6f906b9ce4e4ba",
+                "bend2rattle.manifest.json": "72fa8fb6d1293a7f01bb7a006da98ddbb6fb752f219757ce57e8d205766a39df",
+                "proofs/Invariants.antt": "d8f1f1778370eb64379db0b329508201430cde7da730a6b00177134f852dbf3c",
+                "proofs/Lib.antt": "ba56425e03627e086a6281caa0c7d1a0a78db2e32d3dfecd0cb3e0ba577c3592",
+                "roundtrip/Back.bend": "5ef85c89a65d4f44f8b83aff9c7692e56753da97d12a4bddb92113e88b5afb64",
+                "roundtrip/LawsCore.bend": "44f1d568e0e30e95f4eac96a492277c011ed259ec0f336dbc408f33c5f1dd59b",
+                "roundtrip/Original.bend": "525512e051cafc6ef8ad7ff3cfeab363a78db6d82ffaf5802ea94c8623c8fa15",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "roundtrip/bin_lemmas.bend": "bdf028972757d78993d4a3d84067369b7d58f505a0160d8bb808cd82d9be4841",
+                "roundtrip/law_limit_lemmas.bend": "695ae6dd85654f850a88b3e4c474194d8675b1b501ad9ea118b3ba59bb1bb02c",
+                "roundtrip/u32_lemmas.bend": "83611e521dcc80b89bb3706d899a0982b6f6ee4116948a57ba1f891c197ce2ba",
+                "roundtrip/word_lemmas.bend": "5d961f9ddf20a844ebefc92d7e2f375340bd583855a89eab6b3666c64a5f5f6d",
+                "specs/Lib.antt": "eddc452873372f29608084379bde249e4111f202438241f158d74922d79bc38c",
+                "src/kernel.rt": "d44af98153f7369a2704e3efa6954f6e81a189e8d4d9e1c9ce83cee2ed19f085",
+                "src/laws.rt": "1ca9e5c17215ea1766852e7dbedcfdf8594fe5f7b0a4e61763910bc2575c4935",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 22,
+            "equations": 32,
+            "confirmed": 32,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "Char_is_eq": "core",
+                "String_eq": "core",
+                "manifest": "core",
+                "within": "core",
+                "fresh": "core",
+                "String_is_empty": "core",
+                "exact": "core",
+                "dates": "core",
+                "flag": "core",
+                "credentials": "core",
+                "fields": "core",
+                "operator": "core",
+                "accepts": "core",
+                "arm": "core",
+                "owner_clear": "core",
+                "covered": "core",
+                "supported": "core",
+                "inspected": "core",
+                "review": "core",
+                "complete": "core",
+                "bound": "core",
+                "finish": "core"
+            },
+            "laws": 52,
+            "lawsCheckedBy": {
+                "permit_production_pass": "core",
+                "permit_dry_run": "core",
+                "permit_failed_verdict_first": "core",
+                "permit_compile_cannot_grant": "core",
+                "permit_future_denied": "core",
+                "permit_compile_window": "core",
+                "permit_cutoff_window": "core",
+                "permit_approval_window": "core",
+                "permit_unknown_stamp": "core",
+                "permit_date_needs_today": "core",
+                "permit_date_needs_issue": "core",
+                "permit_schema_first": "core",
+                "permit_scope_first": "core",
+                "permit_workflow_before_operator": "core",
+                "permit_source_before_mode": "core",
+                "permit_requires_boolean_flag": "core",
+                "permit_fields_complete": "core",
+                "permit_only_named_operators": "core",
+                "permit_explicit_unseen": "core",
+                "permit_missing_pin": "core",
+                "permit_requires_matching_pin": "core",
+                "permit_pinned": "core",
+                "arm_unterminated_denied": "core",
+                "arm_no_forward_denied": "core",
+                "arm_multiple_forward_denied": "core",
+                "arm_duplicate_denied": "core",
+                "arm_one_forward": "core",
+                "owner_hold_blocks": "core",
+                "owner_link_blocks": "core",
+                "owner_no_hold": "core",
+                "review_complete": "core",
+                "review_cannot_skip_support": "core",
+                "review_requires_vision": "core",
+                "review_requires_support": "core",
+                "binding_needs_qa": "core",
+                "binding_needs_both": "core",
+                "finish_no_qa": "core",
+                "finish_foreign": "core",
+                "finish_incomplete": "core",
+                "finish_bound": "core",
+                "date_precedes_number": "core",
+                "number_precedes_process": "core",
+                "approver_precedes_time": "core",
+                "time_precedes_source": "core",
+                "valid_unseen_record": "core",
+                "malformed_flag_cannot_bind": "core",
+                "pin_rejects_replacement": "core",
+                "replacement_is_stale": "core",
+                "approval_last_instant": "core",
+                "approval_expired": "core",
+                "rounded_remainder": "core",
+                "invalid_remainder": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 52,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "permit_production_pass",
+                    "declName": "law-permit_production_pass",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_dry_run",
+                    "declName": "law-permit_dry_run",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_failed_verdict_first",
+                    "declName": "law-permit_failed_verdict_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_compile_cannot_grant",
+                    "declName": "law-permit_compile_cannot_grant",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_future_denied",
+                    "declName": "law-permit_future_denied",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_compile_window",
+                    "declName": "law-permit_compile_window",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_cutoff_window",
+                    "declName": "law-permit_cutoff_window",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_approval_window",
+                    "declName": "law-permit_approval_window",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_unknown_stamp",
+                    "declName": "law-permit_unknown_stamp",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_date_needs_today",
+                    "declName": "law-permit_date_needs_today",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_date_needs_issue",
+                    "declName": "law-permit_date_needs_issue",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_schema_first",
+                    "declName": "law-permit_schema_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_scope_first",
+                    "declName": "law-permit_scope_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_workflow_before_operator",
+                    "declName": "law-permit_workflow_before_operator",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_source_before_mode",
+                    "declName": "law-permit_source_before_mode",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_requires_boolean_flag",
+                    "declName": "law-permit_requires_boolean_flag",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_fields_complete",
+                    "declName": "law-permit_fields_complete",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_only_named_operators",
+                    "declName": "law-permit_only_named_operators",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_explicit_unseen",
+                    "declName": "law-permit_explicit_unseen",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_missing_pin",
+                    "declName": "law-permit_missing_pin",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_requires_matching_pin",
+                    "declName": "law-permit_requires_matching_pin",
+                    "status": "proved"
+                },
+                {
+                    "name": "permit_pinned",
+                    "declName": "law-permit_pinned",
+                    "status": "proved"
+                },
+                {
+                    "name": "arm_unterminated_denied",
+                    "declName": "law-arm_unterminated_denied",
+                    "status": "proved"
+                },
+                {
+                    "name": "arm_no_forward_denied",
+                    "declName": "law-arm_no_forward_denied",
+                    "status": "proved"
+                },
+                {
+                    "name": "arm_multiple_forward_denied",
+                    "declName": "law-arm_multiple_forward_denied",
+                    "status": "proved"
+                },
+                {
+                    "name": "arm_duplicate_denied",
+                    "declName": "law-arm_duplicate_denied",
+                    "status": "proved"
+                },
+                {
+                    "name": "arm_one_forward",
+                    "declName": "law-arm_one_forward",
+                    "status": "proved"
+                },
+                {
+                    "name": "owner_hold_blocks",
+                    "declName": "law-owner_hold_blocks",
+                    "status": "proved"
+                },
+                {
+                    "name": "owner_link_blocks",
+                    "declName": "law-owner_link_blocks",
+                    "status": "proved"
+                },
+                {
+                    "name": "owner_no_hold",
+                    "declName": "law-owner_no_hold",
+                    "status": "proved"
+                },
+                {
+                    "name": "review_complete",
+                    "declName": "law-review_complete",
+                    "status": "proved"
+                },
+                {
+                    "name": "review_cannot_skip_support",
+                    "declName": "law-review_cannot_skip_support",
+                    "status": "proved"
+                },
+                {
+                    "name": "review_requires_vision",
+                    "declName": "law-review_requires_vision",
+                    "status": "proved"
+                },
+                {
+                    "name": "review_requires_support",
+                    "declName": "law-review_requires_support",
+                    "status": "proved"
+                },
+                {
+                    "name": "binding_needs_qa",
+                    "declName": "law-binding_needs_qa",
+                    "status": "proved"
+                },
+                {
+                    "name": "binding_needs_both",
+                    "declName": "law-binding_needs_both",
+                    "status": "proved"
+                },
+                {
+                    "name": "finish_no_qa",
+                    "declName": "law-finish_no_qa",
+                    "status": "proved"
+                },
+                {
+                    "name": "finish_foreign",
+                    "declName": "law-finish_foreign",
+                    "status": "proved"
+                },
+                {
+                    "name": "finish_incomplete",
+                    "declName": "law-finish_incomplete",
+                    "status": "proved"
+                },
+                {
+                    "name": "finish_bound",
+                    "declName": "law-finish_bound",
+                    "status": "proved"
+                },
+                {
+                    "name": "date_precedes_number",
+                    "declName": "law-date_precedes_number",
+                    "status": "proved"
+                },
+                {
+                    "name": "number_precedes_process",
+                    "declName": "law-number_precedes_process",
+                    "status": "proved"
+                },
+                {
+                    "name": "approver_precedes_time",
+                    "declName": "law-approver_precedes_time",
+                    "status": "proved"
+                },
+                {
+                    "name": "time_precedes_source",
+                    "declName": "law-time_precedes_source",
+                    "status": "proved"
+                },
+                {
+                    "name": "valid_unseen_record",
+                    "declName": "law-valid_unseen_record",
+                    "status": "proved"
+                },
+                {
+                    "name": "malformed_flag_cannot_bind",
+                    "declName": "law-malformed_flag_cannot_bind",
+                    "status": "proved"
+                },
+                {
+                    "name": "pin_rejects_replacement",
+                    "declName": "law-pin_rejects_replacement",
+                    "status": "proved"
+                },
+                {
+                    "name": "replacement_is_stale",
+                    "declName": "law-replacement_is_stale",
+                    "status": "proved"
+                },
+                {
+                    "name": "approval_last_instant",
+                    "declName": "law-approval_last_instant",
+                    "status": "proved"
+                },
+                {
+                    "name": "approval_expired",
+                    "declName": "law-approval_expired",
+                    "status": "proved"
+                },
+                {
+                    "name": "rounded_remainder",
+                    "declName": "law-rounded_remainder",
+                    "status": "proved"
+                },
+                {
+                    "name": "invalid_remainder",
+                    "declName": "law-invalid_remainder",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "permit_production_pass",
+                "declaration": "law-permit_production_pass",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_dry_run",
+                "declaration": "law-permit_dry_run",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_failed_verdict_first",
+                "declaration": "law-permit_failed_verdict_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_compile_cannot_grant",
+                "declaration": "law-permit_compile_cannot_grant",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_future_denied",
+                "declaration": "law-permit_future_denied",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_compile_window",
+                "declaration": "law-permit_compile_window",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_cutoff_window",
+                "declaration": "law-permit_cutoff_window",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_approval_window",
+                "declaration": "law-permit_approval_window",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_unknown_stamp",
+                "declaration": "law-permit_unknown_stamp",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_date_needs_today",
+                "declaration": "law-permit_date_needs_today",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_date_needs_issue",
+                "declaration": "law-permit_date_needs_issue",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_schema_first",
+                "declaration": "law-permit_schema_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_scope_first",
+                "declaration": "law-permit_scope_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_workflow_before_operator",
+                "declaration": "law-permit_workflow_before_operator",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_source_before_mode",
+                "declaration": "law-permit_source_before_mode",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_requires_boolean_flag",
+                "declaration": "law-permit_requires_boolean_flag",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_fields_complete",
+                "declaration": "law-permit_fields_complete",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_only_named_operators",
+                "declaration": "law-permit_only_named_operators",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_explicit_unseen",
+                "declaration": "law-permit_explicit_unseen",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_missing_pin",
+                "declaration": "law-permit_missing_pin",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_requires_matching_pin",
+                "declaration": "law-permit_requires_matching_pin",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "permit_pinned",
+                "declaration": "law-permit_pinned",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "arm_unterminated_denied",
+                "declaration": "law-arm_unterminated_denied",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "arm_no_forward_denied",
+                "declaration": "law-arm_no_forward_denied",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "arm_multiple_forward_denied",
+                "declaration": "law-arm_multiple_forward_denied",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "arm_duplicate_denied",
+                "declaration": "law-arm_duplicate_denied",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "arm_one_forward",
+                "declaration": "law-arm_one_forward",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "owner_hold_blocks",
+                "declaration": "law-owner_hold_blocks",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "owner_link_blocks",
+                "declaration": "law-owner_link_blocks",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "owner_no_hold",
+                "declaration": "law-owner_no_hold",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "review_complete",
+                "declaration": "law-review_complete",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "review_cannot_skip_support",
+                "declaration": "law-review_cannot_skip_support",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "review_requires_vision",
+                "declaration": "law-review_requires_vision",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "review_requires_support",
+                "declaration": "law-review_requires_support",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "binding_needs_qa",
+                "declaration": "law-binding_needs_qa",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "binding_needs_both",
+                "declaration": "law-binding_needs_both",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "finish_no_qa",
+                "declaration": "law-finish_no_qa",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "finish_foreign",
+                "declaration": "law-finish_foreign",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "finish_incomplete",
+                "declaration": "law-finish_incomplete",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "finish_bound",
+                "declaration": "law-finish_bound",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "date_precedes_number",
+                "declaration": "law-date_precedes_number",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "number_precedes_process",
+                "declaration": "law-number_precedes_process",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "approver_precedes_time",
+                "declaration": "law-approver_precedes_time",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "time_precedes_source",
+                "declaration": "law-time_precedes_source",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "valid_unseen_record",
+                "declaration": "law-valid_unseen_record",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "malformed_flag_cannot_bind",
+                "declaration": "law-malformed_flag_cannot_bind",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "pin_rejects_replacement",
+                "declaration": "law-pin_rejects_replacement",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "replacement_is_stale",
+                "declaration": "law-replacement_is_stale",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "approval_last_instant",
+                "declaration": "law-approval_last_instant",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "approval_expired",
+                "declaration": "law-approval_expired",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "rounded_remainder",
+                "declaration": "law-rounded_remainder",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "invalid_remainder",
+                "declaration": "law-invalid_remainder",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "7f99e6c88f88179e2d94672b0ffac5f10c2b71231d37bb7adbdcc0622e5be3f4",
+            "results": [
+                {
+                    "name": "accept any nonempty pin even after replacement",
+                    "target": {
+                        "kind": "law",
+                        "law": "pin_rejects_replacement"
+                    },
+                    "kernelSha256": "1a9bda768104f08e951de8ec3413137af15bce3c81f5b463549d58533c64c677",
+                    "specSha256": "c4f1a54ccdabe6cab9f15dad793a175c0747e27fc651921211a03566378ffa4d",
+                    "refuted": [
+                        {
+                            "name": "permit_requires_matching_pin",
+                            "declName": "law-permit_requires_matching_pin",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.accepts specs.Pinned b2r_argvvvvvvvvvvv0 specs.SNil ≡ not (specs.String_is_empty b2r_argvvvvvvvvvvv0) && specs.String_eq specs.SNil b2r_argvvvvvvvvvvv0`, at `not (specs.String_is_empty b2r_argvvvvvvvvvvv0) && specs.String_eq specs.SNil b2r_argvvvvvvvvvvv0` = `false`, `b2r_argvvvvvvvvvvv0` = `specs.SCon 0 specs.SNil`, `specs.String_is_empty b2r_argvvvvvvvvvvv0` = `false`, `specs.accepts specs.Pinned b2r_argvvvvvvvvvvv0 specs.SNil` = `true`, `specs.b2r_in_Text b2r_argvvvvvvvvvvv0` = `true`"
+                        },
+                        {
+                            "name": "pin_rejects_replacement",
+                            "declName": "law-pin_rejects_replacement",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.accepts specs.Pinned specs.lit_v7 specs.lit_v8 ≡ false`"
+                        }
+                    ]
+                },
+                {
+                    "name": "allow a duplicate when one standing entry exists",
+                    "target": {
+                        "kind": "law",
+                        "law": "arm_duplicate_denied"
+                    },
+                    "kernelSha256": "7a480a95bc8e6777c34c36759c1617f6fdbd7b797362a1faf956aff16db57ab5",
+                    "specSha256": "dd16c894bb00c2eb675970c2219bf59f5e86bbedd505b9c7f881a1510e93bcfb",
+                    "refuted": [
+                        {
+                            "name": "arm_duplicate_denied",
+                            "declName": "law-arm_duplicate_denied",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.arm true 1 true ≡ specs.Duplicate`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": null,
+        "wasm": {
+            "binary": "not-requested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}

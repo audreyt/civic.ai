@@ -1,0 +1,15 @@
+{
+    "verdict": "accepted",
+    "projectSha256": "684c90616e226885bb0649d543d4260d7a71ba597469fef8890df6c155264dd1",
+    "admitted": 41,
+    "dependencies": 62,
+    "mathlibModules": 5,
+    "usedAxioms": [],
+    "reachedAxioms": ["Prim.Axiom.lem"],
+    "nativeExtensions": ["nat"],
+    "executableSha256": "4fce63aefb17ac8cb0fbce7faaa2426f9af467ed25c2ffddfcd9b4405c912df7",
+    "cacheUsed": false,
+    "statementPinChecked": true,
+    "specSha256": "7681488c190362eb6954a41fd0bb28ce1f6fd0ca10660a0d2622224a64670c06",
+    "standaloneLawsChecked": true
+}

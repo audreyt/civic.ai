@@ -3,12 +3,12 @@ import { createHash } from "node:crypto";
 import { lstatSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
-export const edition = "2026-12-27";
+export const edition = "2026-12-27-r2";
 export function sha256(bytes) {
     return createHash("sha256").update(bytes).digest("hex");
 }
 
-export function checkEdition(directory, pin) {
+export function checkEdition(directory, pin, expectedEdition = edition) {
     const data = (file) => {
         const path = join(directory, file);
         if (!lstatSync(path).isFile()) throw new Error(`Not a file: ${file}`);
@@ -19,7 +19,7 @@ export function checkEdition(directory, pin) {
         throw new Error("Commitment edition differs from the reviewed index");
     const index = JSON.parse(bytes.toString());
     if (
-        index.edition !== edition ||
+        index.edition !== expectedEdition ||
         index.format !== "kami-replay-v1" ||
         index.fieldAudit !== null ||
         index.binaryEquivalence !== "not-proved" ||

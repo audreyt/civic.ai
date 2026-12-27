@@ -27,10 +27,15 @@ const PASSTHROUGH = [
 const root = resolve(new URL("..", import.meta.url).pathname);
 const outDir = join(root, "public");
 
-// Check the independently reviewed edition before replacing any public files.
+// Older citations must keep resolving to the exact edition readers saw.
+checkEdition(
+    join(root, "assets", "commitments", "2026-12-27"),
+    "a983b409b186124109f7fc14c47aea3e516869d925e9e5bae49e1b25d71f1c72",
+    "2026-12-27"
+);
 checkEdition(
     join(root, "assets", "commitments", edition),
-    "a983b409b186124109f7fc14c47aea3e516869d925e9e5bae49e1b25d71f1c72"
+    "1dcb1bb23cd4b5be3dcfaa3e901a3b3b3bcd5c32deb09a5f1a3573f0ad53c1c9"
 );
 
 rmSync(outDir, { recursive: true, force: true });

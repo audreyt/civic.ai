@@ -91,9 +91,10 @@ permalink: "/tw/5/"
 <aside class="instrument-card promise" data-pack="5" data-commitment="solidarity">
 <p><strong>查查這項承諾：兩份連署，代表兩個群體嗎？</strong>市府收到兩份屋主的背書，租屋者還沒回覆。能說雙方已經共同決定了嗎？</p>
 <details><summary>再數一次有幾個群體</summary>
-<p>不能。同一份背書收兩次，仍然只有一個群體。要核對不同群體背書的是不是同一項提案。把租屋者從名冊上劃掉，比較的基準就變了。請對照<a href="/tw/1/#一個案例洪水機器人">最初的搭橋地圖</a>。</p>
+<p>不能。同一份背書收兩次，仍然只有一個群體。要核對不同群體背書的是不是同一項提案。即使人數不變，拿別的群體換掉租屋者，也不能沿用同一版名冊。名冊改版要另起一組紀錄，不能把新分數算成原來這一組的進步。請對照<a href="/tw/1/#一個案例洪水機器人">最初的搭橋地圖</a>。</p>
 <p><strong>到現場問。</strong>不同意，還能得到救助嗎？離開時，能把自己的紀錄帶走嗎？簽了名，並不能證明當時有得選。</p>
-<p><a href="/assets/commitments/2026-12-27/solidarity.txt">看規則</a> · <a href="/assets/commitments/2026-12-27/solidarity.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p><a href="/assets/commitments/2026-12-27-r2/solidarity.txt">看規則</a> · <a href="/assets/commitments/2026-12-27-r2/solidarity.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p>解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun scripts/commitments.ts solidarity</code>。這個案例沒有實地稽核。若要<a href="https://github.com/audreyt/civic.ai/issues/new?title=Amendment%20proposed%3A%20%2Ftw%2F5%2F">提出修正</a>，請註明版本與案例，不要附私人紀錄。</p>
 </details>
 </aside>
 

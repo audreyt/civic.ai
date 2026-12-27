@@ -129,9 +129,10 @@ These six measures are our proposals for public evaluation and have not been val
 <li><a href="/6/#one-case-the-flood-bot">Who takes over?</a> Find the appeal filed just before shutdown.</li>
 </ol>
 <details><summary>What would a perfect result mean?</summary>
-<p>For a fixed sample, every case goes into one of three counts: verified, trace missing or incomplete, or another check failed. A gap in the trace takes precedence, so a case counts once. The <a href="/assets/commitments/2026-12-27/mathlib.txt">arithmetic proof</a> shows how the counts add up. It cannot establish that the sample was fair. A perfect result from a single well-served district still leaves the other districts unexamined.</p>
-<p>Try two districts with one case each. The first sends nothing. The second sends two good records. Pool them first and you could report 2/2. Match each district to its own sample first and you get <strong>1/2</strong>. <a href="/assets/commitments/2026-12-27/traces.json">Follow both fictional exercises, step by step</a>.</p>
+<p>For a fixed sample, every case goes into one of three counts: verified, trace missing or incomplete, or another check failed. A gap in the trace takes precedence, so a case counts once. The <a href="/assets/commitments/2026-12-27-r2/mathlib.txt">arithmetic proof</a> shows how the counts add up. It cannot establish that the sample was fair. A perfect result from a single well-served district still leaves the other districts unexamined.</p>
+<p>Try two districts with one case each. The first sends nothing. The second sends two good records. Pool them first and you could report 2/2. Match each district to its own sample first and you get <strong>1/2</strong>. <a href="/assets/commitments/2026-12-27-r2/traces.json">Follow both fictional exercises, step by step</a>.</p>
 <p><a href="/3/#a-closing-image-the-bridge-with-inspection-tags">Read the inspection tag and run the checks</a>. To challenge the sample, name the missing group and the decision in an amendment through The Trace. Keep private case details out of the public record.</p>
+<p>To replay both cases, unpack the <a href="/assets/commitments/2026-12-27-r2/replay.zip" download>kit</a>, follow its README and run <code>bun examples/commitments/run.ts</code>.</p>
 </details>
 </aside>
 

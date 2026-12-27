@@ -99,7 +99,8 @@ Packs 1 到 4 描述的是關懷應該如何被實踐，Pack 5 描述它如何�
 <details><summary>核對交接清單</summary>
 <p>舊助理的權限失效，答覆居民的義務還在。每件未結案都要有人承接，或已妥善解決，不能兩邊都算。漏掉最後一件、或把它算了兩次，交接都不合格。交接失敗也不會讓舊授權自動展延。</p>
 <p><strong>實地演練。</strong>關掉助理。接手的人不必取得私人對話歷史，還找得到這件申訴嗎？問問居民，早上起來可以打電話給誰。</p>
-<p><a href="/assets/commitments/2026-12-27/symbiosis.txt">看規則</a> · <a href="/assets/commitments/2026-12-27/symbiosis.json">查收據</a> · <a href="/tw/4/#一個案例洪水機器人">回到申訴現場</a></p>
+<p><a href="/assets/commitments/2026-12-27-r2/symbiosis.txt">看規則</a> · <a href="/assets/commitments/2026-12-27-r2/symbiosis.json">查收據</a> · <a href="/tw/4/#一個案例洪水機器人">回到申訴現場</a></p>
+<p>解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun scripts/commitments.ts symbiosis</code>。這個案例沒有實地稽核。若要<a href="https://github.com/audreyt/civic.ai/issues/new?title=Amendment%20proposed%3A%20%2Ftw%2F6%2F">提出修正</a>，請註明版本與案例，不要附私人紀錄。</p>
 </details>
 </aside>
 

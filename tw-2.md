@@ -101,7 +101,8 @@ Tronto 也點出她所稱的*關懷赤字*：對關懷的需求太多、照顧�
 <details><summary>試試少一份經費會怎樣</summary>
 <p>不能。把沒經費的櫃檯也算進去，這個案例就過不了檢查。換上能力更強的模型，也不會讓原本沒獲授權的事變成可以做。期限一到，未決案件就得轉交真人。</p>
 <p><strong>到現場問。</strong>錢真的能動用嗎？誰在第三個櫃檯值班？光看承辦人姓名和預算科目，還答不出來。</p>
-<p><a href="/assets/commitments/2026-12-27/responsibility.txt">看規則</a> · <a href="/assets/commitments/2026-12-27/responsibility.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p><a href="/assets/commitments/2026-12-27-r2/responsibility.txt">看規則</a> · <a href="/assets/commitments/2026-12-27-r2/responsibility.json">查收據</a> · <a href="/tw/3/#收尾意象掛著檢查標籤的橋">重跑檢查</a></p>
+<p>解開<a href="/assets/commitments/2026-12-27-r2/replay.zip" download>驗算包</a>，依 README 的說明執行 <code>bun scripts/commitments.ts responsibility</code>。這個案例沒有實地稽核。若要<a href="https://github.com/audreyt/civic.ai/issues/new?title=Amendment%20proposed%3A%20%2Ftw%2F2%2F">提出修正</a>，請註明版本與案例，不要附私人紀錄。</p>
 </details>
 </aside>
 

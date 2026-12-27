@@ -1,0 +1,631 @@
+{
+    "model": "delivery",
+    "laws": 37,
+    "targets": ["fanout_is_not_endpoint", "other_contents_fanout_held"],
+    "compared": 0,
+    "sources": {
+        "kernel.bend": "130fdbe2f8fea40f443a19c04b5c1c2edef4e010d957b49e79c83ee757835e68",
+        "LAWS.bend": "d7af4999cf8bea36ff198f9e73a124ea774d5a13cc3d5f434997eba09cc2c634",
+        "PROOF.bend": "e64dbb76d45d5b369c9b5f9417e9a0a8d9f09ca0bfa2b7b10de1e017c07cde10",
+        "mutants/mutations.json": "5bbaeeebf050ed6bc4e929bcd4b8799d9c031c7c3725028e7a7319a24ccb799c",
+        "README.md": "4052b48decec179332fa20cd1bb20fee922fbd6ea0caaaee13b7f3b6b97b9310"
+    },
+    "readBack": "ROUNDTRIP functions=11 equations=25 confirmed=25 core=11 reader=0 laws=37 core_laws=37 reader_laws=0 outside=0 unread=0",
+    "receipt": {
+        "format": "b2r-assurance-v1",
+        "status": "passed",
+        "version": "0.5.0",
+        "locks": {
+            "bend": "f9980ebf605852713f254bcccb91d940c60353cbcf688b428688f6acce98199c",
+            "antt": "2832934509e015345ae8c21aa5ea875a745a9de821c8239d8ce543def8666a55"
+        },
+        "translation": {
+            "kernel": "kernel.bend",
+            "crateName": "delivery",
+            "status": "matches-fresh-translation",
+            "bendInputs": {
+                "kernel.bend": "130fdbe2f8fea40f443a19c04b5c1c2edef4e010d957b49e79c83ee757835e68",
+                "LAWS.bend": "d7af4999cf8bea36ff198f9e73a124ea774d5a13cc3d5f434997eba09cc2c634"
+            },
+            "sourceInputs": {
+                "kernel": {
+                    "path": "kernel.bend",
+                    "sha256": "130fdbe2f8fea40f443a19c04b5c1c2edef4e010d957b49e79c83ee757835e68"
+                },
+                "laws": {
+                    "path": "LAWS.bend",
+                    "sha256": "d7af4999cf8bea36ff198f9e73a124ea774d5a13cc3d5f434997eba09cc2c634"
+                }
+            },
+            "files": {
+                "BUILD.bazel": "65e3a1a4b65989d1207ae7cf6e123ba05ee326c5d874c3cefd39adcf292b04fe",
+                "bend2rattle.manifest.json": "558fbb0a4e432085e272fbf45961c07b05d8d129b6bbf11bdeda99766c6d2496",
+                "proofs/Invariants.antt": "eb626439f4addadf1d3a650ff9eff10c4ea263ae587ef2a731c1f8be8fe526ec",
+                "proofs/Lib.antt": "5130a6ff8402c16dde31d59bccd3ede90217c33bbd8a287baa31ca07fef133f3",
+                "roundtrip/Back.bend": "990700043939af3cfee9318aa2425ec45e326d364b17108fb69f5d2a67d69a0a",
+                "roundtrip/LawsCore.bend": "4f3e3da2fd8dacbb8164def4f591f67d9e53df2e57ff05252fcd77a1f90a3358",
+                "roundtrip/Original.bend": "130fdbe2f8fea40f443a19c04b5c1c2edef4e010d957b49e79c83ee757835e68",
+                "roundtrip/bin.bend": "6aef990fc51db18e5393215e083f5c54ea3dc28eb55bdcd56f006fee08367168",
+                "specs/Lib.antt": "c1cfdc727cf28f21cc9e56f320012d6d44352929477e49b55dd613c844bc7fb8",
+                "src/kernel.rt": "3e5dbefbffcc7277fedbdd18888fb8f25723c11a39db847da8d931e1fc27ff97",
+                "src/laws.rt": "e8d737db663856e701c5af80ca1019d92f09d261bd83534b8a9cf896aff0080c",
+                "src/lib.rt": "c3a447118d21e7adfaf45b80ab9c0bbc6f75657c0155fe763e2ed2b017487c34"
+            }
+        },
+        "requireCore": true,
+        "readBack": {
+            "functions": 11,
+            "equations": 25,
+            "confirmed": 25,
+            "unread": [],
+            "outside": [],
+            "checkedBy": {
+                "observe": "core",
+                "allSent": "core",
+                "reportSupportsAttempt": "core",
+                "exceptionalAttempt": "core",
+                "sameKey": "core",
+                "validMirror": "core",
+                "linkedFanout": "core",
+                "transport": "core",
+                "platformRecord": "core",
+                "confirmed": "core",
+                "account": "core"
+            },
+            "laws": 37,
+            "lawsCheckedBy": {
+                "payload_empty_incomplete": "core",
+                "payload_sent_first": "core",
+                "payload_sent_again": "core",
+                "payload_failure_absorbs": "core",
+                "payload_non_sent": "core",
+                "payload_bad_incomplete": "core",
+                "platform_gateway": "core",
+                "platform_claim_with_suffix": "core",
+                "platform_embedded_claim_rejected": "core",
+                "platform_missing_notice": "core",
+                "platform_no_payload": "core",
+                "platform_bad_payload": "core",
+                "platform_not_failed": "core",
+                "platform_not_sent": "core",
+                "platform_no_id": "core",
+                "platform_unknown_not_sent": "core",
+                "platform_other_status": "core",
+                "delivery_missing_time": "core",
+                "delivery_missing_id": "core",
+                "delivery_mirror_model": "core",
+                "delivery_mirror_lineage": "core",
+                "delivery_mirror_binding": "core",
+                "delivery_needs_mirror": "core",
+                "delivery_fanout_identified": "core",
+                "delivery_fanout_join": "core",
+                "delivery_no_recipients": "core",
+                "positive_keys_compare_by_value": "core",
+                "delivery_matching_timestamp": "core",
+                "delivery_group_and_fanout": "core",
+                "delivery_needs_transport": "core",
+                "endpoint_binds_attempt_and_scope": "core",
+                "delivery_needs_endpoint": "core",
+                "delivery_complete": "core",
+                "fanout_is_not_endpoint": "core",
+                "other_contents_fanout_held": "core",
+                "another_attempts_endpoint_held": "core",
+                "timed_accounting_rule": "core"
+            },
+            "fallback": [],
+            "expanded": []
+        },
+        "sourceProof": {
+            "status": "unproved-allowed",
+            "laws": "LAWS.bend",
+            "proof": null,
+            "allowUnprovedLaws": true
+        },
+        "omittedGenerics": [],
+        "antt": {
+            "spec": {
+                "ok": true,
+                "declarations": 25,
+                "verdict": "accepted"
+            },
+            "source": {
+                "kernel": "kernel.bend",
+                "laws": "LAWS.bend",
+                "checkedSpec": true,
+                "checkedLaws": true,
+                "summary": "compared specs/Lib.antt and law statements against kernel.bend and LAWS.bend as written by bend2rattle."
+            },
+            "trust": {
+                "nativeExtensions": ["nat"],
+                "nativeUsed": [
+                    "Prim.Native.Nat.compare",
+                    "Prim.Native.Nat.ℕ",
+                    "Prim.Native.Nat.◌%◌",
+                    "Prim.Native.Nat.◌*◌",
+                    "Prim.Native.Nat.◌+◌",
+                    "Prim.Native.Nat.◌-◌"
+                ],
+                "cacheUsed": false,
+                "axioms": [],
+                "holes": 0
+            },
+            "laws": [
+                {
+                    "name": "payload_empty_incomplete",
+                    "declName": "law-payload_empty_incomplete",
+                    "status": "proved"
+                },
+                {
+                    "name": "payload_sent_first",
+                    "declName": "law-payload_sent_first",
+                    "status": "proved"
+                },
+                {
+                    "name": "payload_sent_again",
+                    "declName": "law-payload_sent_again",
+                    "status": "proved"
+                },
+                {
+                    "name": "payload_failure_absorbs",
+                    "declName": "law-payload_failure_absorbs",
+                    "status": "proved"
+                },
+                {
+                    "name": "payload_non_sent",
+                    "declName": "law-payload_non_sent",
+                    "status": "proved"
+                },
+                {
+                    "name": "payload_bad_incomplete",
+                    "declName": "law-payload_bad_incomplete",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_gateway",
+                    "declName": "law-platform_gateway",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_claim_with_suffix",
+                    "declName": "law-platform_claim_with_suffix",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_embedded_claim_rejected",
+                    "declName": "law-platform_embedded_claim_rejected",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_missing_notice",
+                    "declName": "law-platform_missing_notice",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_no_payload",
+                    "declName": "law-platform_no_payload",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_bad_payload",
+                    "declName": "law-platform_bad_payload",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_not_failed",
+                    "declName": "law-platform_not_failed",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_not_sent",
+                    "declName": "law-platform_not_sent",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_no_id",
+                    "declName": "law-platform_no_id",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_unknown_not_sent",
+                    "declName": "law-platform_unknown_not_sent",
+                    "status": "proved"
+                },
+                {
+                    "name": "platform_other_status",
+                    "declName": "law-platform_other_status",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_missing_time",
+                    "declName": "law-delivery_missing_time",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_missing_id",
+                    "declName": "law-delivery_missing_id",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_mirror_model",
+                    "declName": "law-delivery_mirror_model",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_mirror_lineage",
+                    "declName": "law-delivery_mirror_lineage",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_mirror_binding",
+                    "declName": "law-delivery_mirror_binding",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_needs_mirror",
+                    "declName": "law-delivery_needs_mirror",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_fanout_identified",
+                    "declName": "law-delivery_fanout_identified",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_fanout_join",
+                    "declName": "law-delivery_fanout_join",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_no_recipients",
+                    "declName": "law-delivery_no_recipients",
+                    "status": "proved"
+                },
+                {
+                    "name": "positive_keys_compare_by_value",
+                    "declName": "law-positive_keys_compare_by_value",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_matching_timestamp",
+                    "declName": "law-delivery_matching_timestamp",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_group_and_fanout",
+                    "declName": "law-delivery_group_and_fanout",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_needs_transport",
+                    "declName": "law-delivery_needs_transport",
+                    "status": "proved"
+                },
+                {
+                    "name": "endpoint_binds_attempt_and_scope",
+                    "declName": "law-endpoint_binds_attempt_and_scope",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_needs_endpoint",
+                    "declName": "law-delivery_needs_endpoint",
+                    "status": "proved"
+                },
+                {
+                    "name": "delivery_complete",
+                    "declName": "law-delivery_complete",
+                    "status": "proved"
+                },
+                {
+                    "name": "fanout_is_not_endpoint",
+                    "declName": "law-fanout_is_not_endpoint",
+                    "status": "proved"
+                },
+                {
+                    "name": "other_contents_fanout_held",
+                    "declName": "law-other_contents_fanout_held",
+                    "status": "proved"
+                },
+                {
+                    "name": "another_attempts_endpoint_held",
+                    "declName": "law-another_attempts_endpoint_held",
+                    "status": "proved"
+                },
+                {
+                    "name": "timed_accounting_rule",
+                    "declName": "law-timed_accounting_rule",
+                    "status": "proved"
+                }
+            ],
+            "theorems": []
+        },
+        "coverage": [
+            {
+                "law": "payload_empty_incomplete",
+                "declaration": "law-payload_empty_incomplete",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "payload_sent_first",
+                "declaration": "law-payload_sent_first",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "payload_sent_again",
+                "declaration": "law-payload_sent_again",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "payload_failure_absorbs",
+                "declaration": "law-payload_failure_absorbs",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "payload_non_sent",
+                "declaration": "law-payload_non_sent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "payload_bad_incomplete",
+                "declaration": "law-payload_bad_incomplete",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_gateway",
+                "declaration": "law-platform_gateway",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_claim_with_suffix",
+                "declaration": "law-platform_claim_with_suffix",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_embedded_claim_rejected",
+                "declaration": "law-platform_embedded_claim_rejected",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_missing_notice",
+                "declaration": "law-platform_missing_notice",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_no_payload",
+                "declaration": "law-platform_no_payload",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_bad_payload",
+                "declaration": "law-platform_bad_payload",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_not_failed",
+                "declaration": "law-platform_not_failed",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_not_sent",
+                "declaration": "law-platform_not_sent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_no_id",
+                "declaration": "law-platform_no_id",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_unknown_not_sent",
+                "declaration": "law-platform_unknown_not_sent",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "platform_other_status",
+                "declaration": "law-platform_other_status",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_missing_time",
+                "declaration": "law-delivery_missing_time",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_missing_id",
+                "declaration": "law-delivery_missing_id",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_mirror_model",
+                "declaration": "law-delivery_mirror_model",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_mirror_lineage",
+                "declaration": "law-delivery_mirror_lineage",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_mirror_binding",
+                "declaration": "law-delivery_mirror_binding",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_needs_mirror",
+                "declaration": "law-delivery_needs_mirror",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_fanout_identified",
+                "declaration": "law-delivery_fanout_identified",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_fanout_join",
+                "declaration": "law-delivery_fanout_join",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_no_recipients",
+                "declaration": "law-delivery_no_recipients",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "positive_keys_compare_by_value",
+                "declaration": "law-positive_keys_compare_by_value",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_matching_timestamp",
+                "declaration": "law-delivery_matching_timestamp",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_group_and_fanout",
+                "declaration": "law-delivery_group_and_fanout",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_needs_transport",
+                "declaration": "law-delivery_needs_transport",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "endpoint_binds_attempt_and_scope",
+                "declaration": "law-endpoint_binds_attempt_and_scope",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_needs_endpoint",
+                "declaration": "law-delivery_needs_endpoint",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "delivery_complete",
+                "declaration": "law-delivery_complete",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "fanout_is_not_endpoint",
+                "declaration": "law-fanout_is_not_endpoint",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "other_contents_fanout_held",
+                "declaration": "law-other_contents_fanout_held",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "another_attempts_endpoint_held",
+                "declaration": "law-another_attempts_endpoint_held",
+                "readBack": "core",
+                "proof": "generated"
+            },
+            {
+                "law": "timed_accounting_rule",
+                "declaration": "law-timed_accounting_rule",
+                "readBack": "core",
+                "proof": "generated"
+            }
+        ],
+        "clients": [],
+        "clientsManifestSha256": null,
+        "mutations": {
+            "planSha256": "5bbaeeebf050ed6bc4e929bcd4b8799d9c031c7c3725028e7a7319a24ccb799c",
+            "results": [
+                {
+                    "name": "accept platform records without an endpoint confirmation",
+                    "target": {
+                        "kind": "law",
+                        "law": "fanout_is_not_endpoint"
+                    },
+                    "kernelSha256": "1cc7a3779113b8a7ad9372076fb25033347bcef6070698dcfd7821ffee4ad041",
+                    "specSha256": "d5566634b264d9df95ce5608df89f6350ccbcac2ee63c1d78ea4bbf855bb6c2f",
+                    "refuted": [
+                        {
+                            "name": "delivery_needs_endpoint",
+                            "declName": "law-delivery_needs_endpoint",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.account b2r_arg0 b2r_arg1 specs.NoConfirmation ≡ specs.Hold`, at `specs.account b2r_arg0 b2r_arg1 specs.NoConfirmation` = `specs.Advance`, `b2r_arg0` = `specs.Timed 1`, `b2r_arg1` = `specs.MkTrace (specs.MirrorEvent true true) (specs.MkRows 1 true 1 1 true)`"
+                        },
+                        {
+                            "name": "fanout_is_not_endpoint",
+                            "declName": "law-fanout_is_not_endpoint",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.account (specs.Timed 2) (specs.MkTrace (specs.MirrorEvent true true) (specs.MkRows 2 true 3 3 true)) specs.NoConfirmation ≡ specs.Hold`"
+                        }
+                    ]
+                },
+                {
+                    "name": "count recipients joined to a different content row",
+                    "target": {
+                        "kind": "law",
+                        "law": "other_contents_fanout_held"
+                    },
+                    "kernelSha256": "178067c5ae2726fb43da1bceefa63f680c2c25838afab33a4e96ba34e2f18f51",
+                    "specSha256": "de67df080bef6eeaa79dfe6192b4ee931ff2d7d40c2629dd853f3406434e2579",
+                    "refuted": [
+                        {
+                            "name": "delivery_fanout_identified",
+                            "declName": "law-delivery_fanout_identified",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.linkedFanout 0 b2r_arg0 b2r_arg1 ≡ false`, at `b2r_arg1` = `true`"
+                        },
+                        {
+                            "name": "delivery_fanout_join",
+                            "declName": "law-delivery_fanout_join",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.linkedFanout b2r_arg0 b2r_arg1 true ≡ specs.sameKey b2r_arg0 b2r_arg1`, at `specs.sameKey b2r_arg0 b2r_arg1` = `false`, `b2r_arg1` = `1`, `b2r_arg0` = `0`"
+                        },
+                        {
+                            "name": "other_contents_fanout_held",
+                            "declName": "law-other_contents_fanout_held",
+                            "status": "refuted",
+                            "detail": "`grind`: the goal does not follow. The hypotheses hold, and the goal fails, where it asks for `specs.account (specs.Timed 2) (specs.MkTrace (specs.MirrorEvent true true) (specs.MkRows 2 true 3 4 true)) (specs.EndpointAck 2 true) ≡ specs.Hold`"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comparison": null,
+        "wasm": {
+            "binary": "not-requested"
+        },
+        "rattle": "not-run",
+        "binaryEquivalence": "not-proved"
+    }
+}
