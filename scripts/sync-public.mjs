@@ -22,6 +22,8 @@ const PASSTHROUGH = [
     "favicon.ico",
     "favicon.svg",
     ".well-known",
+    "age.txt",
+    "pq-civic-ai-public-key.asc",
 ];
 
 const root = resolve(new URL("..", import.meta.url).pathname);
